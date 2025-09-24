@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
@@ -10,6 +10,7 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "
 import { Checkbox } from "@/components/ui/checkbox";
 import { useToast } from "@/hooks/use-toast";
 import { Mail, Phone, MapPin, Send } from "lucide-react";
+import { saveFormPreferences, getFormPreferences, getCookieConsent } from "@/lib/cookies";
 
 // Secure validation schema
 const contactSchema = z.object({
@@ -60,6 +61,20 @@ const ContactForm = () => {
     }
   });
 
+  // Load form preferences from cookies if consent given
+  useEffect(() => {
+    const consent = getCookieConsent();
+    if (consent?.functional) {
+      const prefs = getFormPreferences();
+      if (prefs.company) {
+        form.setValue('company', prefs.company);
+      }
+      if (prefs.equipmentType) {
+        form.setValue('equipmentType', prefs.equipmentType);
+      }
+    }
+  }, [form]);
+
   const onSubmit = async (data: ContactFormData) => {
     setIsSubmitting(true);
     
@@ -88,6 +103,15 @@ const ContactForm = () => {
 
       const mailtoLink = `mailto:contact@farmtech.ro?subject=${subject}&body=${body}`;
       window.open(mailtoLink, '_blank');
+
+      // Save form preferences if functional cookies are enabled
+      const cookieConsent = getCookieConsent();
+      if (cookieConsent?.functional && (sanitizedData.company || sanitizedData.equipmentType)) {
+        saveFormPreferences({
+          company: sanitizedData.company,
+          equipmentType: sanitizedData.equipmentType
+        });
+      }
 
       toast({
         title: "Mesaj trimis cu succes!",
