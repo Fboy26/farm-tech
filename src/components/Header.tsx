@@ -7,9 +7,9 @@ const Header = () => {
 
   const navigation = [
     { name: "Echipamente", href: "#equipment" },
+    { name: "Second Hand", href: "#used-equipment" },
     { name: "Servicii", href: "#services" },
     { name: "Parteneri", href: "#partners" },
-    { name: "Despre Noi", href: "#about" },
     { name: "Contact", href: "#contact" },
   ];
 

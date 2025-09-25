@@ -45,7 +45,7 @@ const Hero = () => {
               variant="outline" 
               size="xl" 
               className="bg-white/10 border-white/30 text-white hover:bg-white hover:text-primary backdrop-blur-sm"
-              onClick={() => window.open('https://www.youtube.com/watch?v=dQw4w9WgXcQ', '_blank')}
+              onClick={() => window.open('https://youtu.be/KTe8yeuO93o?si=Nd5C0v4KRC4ChKwG', '_blank')}
             >
               <Play className="w-5 h-5 mr-2" />
               Vezi Video
