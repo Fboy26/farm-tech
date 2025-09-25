@@ -54,7 +54,16 @@ const CookieConsent = () => {
   };
 
   const handleDecline = () => {
-    // Simply hide the banner without setting any cookies
+    // Set minimal consent to remember user's choice
+    const declineConsent: CookieConsentType = {
+      necessary: true,
+      functional: false,
+      analytics: false,
+      marketing: false,
+      timestamp: new Date().toISOString()
+    };
+    
+    setCookieConsent(declineConsent);
     setShowBanner(false);
     setShowSettings(false);
   };

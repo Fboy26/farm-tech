@@ -98,7 +98,9 @@ const BrandPartners = () => {
                     alt={`${partner.name} logo`}
                     className="max-h-8 max-w-full object-contain filter group-hover:scale-110 transition-smooth"
                     onError={(e) => {
-                      e.currentTarget.src = 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTAwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxyZWN0IHdpZHRoPSIxMDAiIGhlaWdodD0iNDAiIGZpbGw9IiNmM2Y0ZjYiIHN0cm9rZT0iI2Q0ZDRkOCIvPjx0ZXh0IHg9IjUwIiB5PSIyNSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmaWxsPSIjNjM2MzYzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4nICsgcGFydG5lci5uYW1lICsgJzwvdGV4dD48L3N2Zz4=';
+                      const target = e.currentTarget;
+                      const fallbackSvg = `data:image/svg+xml;base64,${btoa(`<svg width="100" height="40" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="40" fill="#f3f4f6" stroke="#d4d4d8"/><text x="50" y="25" font-family="Arial, sans-serif" font-size="12" fill="#636363" text-anchor="middle">${partner.name}</text></svg>`)}`;
+                      target.src = fallbackSvg;
                     }}
                   />
                 </div>
