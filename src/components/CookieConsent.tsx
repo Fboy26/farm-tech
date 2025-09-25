@@ -53,6 +53,12 @@ const CookieConsent = () => {
     setShowSettings(false);
   };
 
+  const handleDecline = () => {
+    // Simply hide the banner without setting any cookies
+    setShowBanner(false);
+    setShowSettings(false);
+  };
+
   const handleSavePreferences = () => {
     const newConsent: CookieConsentType = {
       ...consent,
@@ -105,48 +111,49 @@ const CookieConsent = () => {
     <>
       {/* Cookie Banner */}
       <div className="fixed bottom-0 left-0 right-0 z-50 p-4 bg-background/95 backdrop-blur-sm border-t border-border shadow-elegant">
-        <div className="container mx-auto max-w-6xl">
-          <div className="flex flex-col lg:flex-row items-start lg:items-center gap-4">
-            <div className="flex items-center space-x-3 flex-1">
-              <div className="bg-primary/10 p-2 rounded-lg flex-shrink-0">
+        <div className="container mx-auto max-w-4xl">
+          <div className="text-center space-y-4">
+            <div className="flex items-center justify-center space-x-2 mb-2">
+              <div className="bg-primary/10 p-2 rounded-lg">
                 <Cookie className="w-5 h-5 text-primary" />
-              </div>
-              <div className="flex-1">
-                <h3 className="font-semibold text-sm lg:text-base">
-                  Respectăm confidențialitatea ta
-                </h3>
-                <p className="text-xs lg:text-sm text-muted-foreground mt-1">
-                  Folosim cookie-uri pentru a îmbunătăți experiența ta pe site-ul nostru. 
-                  Poți alege ce tipuri de cookie-uri accepți.
-                </p>
               </div>
             </div>
             
-            <div className="flex flex-col sm:flex-row gap-2 w-full lg:w-auto">
+            <p className="text-sm text-muted-foreground leading-relaxed">
+              Website-ul www.farmtech.ro folosește fișiere de tip cookie. Prin 
+              continuarea navigării pe acest website vă exprimați 
+              consimțământul pentru utilizarea fișierelor de tip cookie. 
+              Puteți să refuzați folosirea anumitor fișiere cookie prin 
+              accesarea setărilor browserului. Pentru mai multe detalii 
+              privind folosirea fișierelor cookie vă rugăm să accesați 
+              Politica noastră de cookies.
+            </p>
+            
+            <div className="flex flex-col sm:flex-row gap-3 justify-center pt-2">
               <Button
                 variant="outline"
                 size="sm"
                 onClick={() => setShowSettings(true)}
-                className="text-xs"
+                className="text-xs order-3 sm:order-1"
               >
                 <Settings className="w-3 h-3 mr-2" />
-                Personalizează
+                Setări Cookie
               </Button>
               <Button
-                variant="ghost"
-                size="sm"
-                onClick={handleAcceptNecessary}
-                className="text-xs"
-              >
-                Doar necesare
-              </Button>
-              <Button
-                variant="modern"
+                variant="default"
                 size="sm"
                 onClick={handleAcceptAll}
-                className="text-xs"
+                className="text-xs bg-foreground text-background hover:bg-foreground/90 order-1 sm:order-2"
               >
-                Acceptă toate
+                Accept și merg mai departe
+              </Button>
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={handleDecline}
+                className="text-xs order-2 sm:order-3"
+              >
+                Închide
               </Button>
             </div>
           </div>

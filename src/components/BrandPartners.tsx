@@ -98,14 +98,9 @@ const BrandPartners = () => {
                     alt={`${partner.name} logo`}
                     className="max-h-8 max-w-full object-contain filter group-hover:scale-110 transition-smooth"
                     onError={(e) => {
-                      const target = e.target as HTMLImageElement;
-                      target.style.display = 'none';
-                      target.nextElementSibling?.classList.remove('hidden');
+                      e.currentTarget.src = 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTAwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxyZWN0IHdpZHRoPSIxMDAiIGhlaWdodD0iNDAiIGZpbGw9IiNmM2Y0ZjYiIHN0cm9rZT0iI2Q0ZDRkOCIvPjx0ZXh0IHg9IjUwIiB5PSIyNSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmaWxsPSIjNjM2MzYzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4nICsgcGFydG5lci5uYW1lICsgJzwvdGV4dD48L3N2Zz4=';
                     }}
                   />
-                  <div className="hidden text-2xl font-bold text-primary">
-                    {partner.name}
-                  </div>
                 </div>
                 <h3 className="font-bold text-foreground mb-2 group-hover:text-primary transition-smooth">
                   {partner.name}
