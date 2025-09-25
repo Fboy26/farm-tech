@@ -119,14 +119,22 @@ const BrandPartners = () => {
           <p className="text-muted-foreground mb-6">
             Interesează-te de produsele unui anumit brand?
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button variant="premium" size="lg">
-              Catalog Produse
-            </Button>
-            <Button variant="modern" size="lg">
-              Solicită Informații
-            </Button>
-          </div>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Button 
+                variant="premium" 
+                size="lg"
+                onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+              >
+                Catalog Produse
+              </Button>
+              <Button 
+                variant="modern" 
+                size="lg"
+                onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+              >
+                Solicită Informații
+              </Button>
+            </div>
         </div>
       </div>
     </section>

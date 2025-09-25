@@ -82,7 +82,11 @@ const Services = () => {
                   Facilități moderne și echipamente de ultimă generație pentru 
                   cele mai complexe reparații și revizii tehnice.
                 </p>
-                <Button variant="hero" size="lg">
+                <Button 
+                  variant="hero" 
+                  size="lg"
+                  onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                >
                   Programează o Vizită
                 </Button>
               </div>

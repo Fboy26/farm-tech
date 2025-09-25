@@ -79,7 +79,11 @@ const EquipmentShowcase = () => {
                     </li>
                   ))}
                 </ul>
-                <Button variant="modern" className="w-full group">
+                <Button 
+                  variant="modern" 
+                  className="w-full group"
+                  onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                >
                   Vezi Detalii
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </Button>

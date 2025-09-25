@@ -115,27 +115,27 @@ const Footer = () => {
               © 2024 Farmtech România. Toate drepturile rezervate.
             </div>
             <div className="flex items-center space-x-6">
-              <a
-                href="#"
+              <button
+                onClick={() => window.open('https://facebook.com', '_blank')}
                 className="text-white/60 hover:text-primary transition-smooth"
                 aria-label="Facebook"
               >
                 <Facebook className="w-5 h-5" />
-              </a>
-              <a
-                href="#"
+              </button>
+              <button
+                onClick={() => window.open('https://instagram.com', '_blank')}
                 className="text-white/60 hover:text-primary transition-smooth"
                 aria-label="Instagram"
               >
                 <Instagram className="w-5 h-5" />
-              </a>
-              <a
-                href="#"
+              </button>
+              <button
+                onClick={() => window.open('https://youtube.com', '_blank')}
                 className="text-white/60 hover:text-primary transition-smooth"
                 aria-label="YouTube"
               >
                 <Youtube className="w-5 h-5" />
-              </a>
+              </button>
             </div>
           </div>
         </div>
