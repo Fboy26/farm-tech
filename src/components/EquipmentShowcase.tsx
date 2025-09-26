@@ -10,21 +10,21 @@ const categories = [
       description: "Tractoare moderne și eficiente pentru toate nevoile agricole",
       icon: "🚜",
       features: ["Putere mare", "Consum redus", "Tehnologie avansată"],
-      link: "https://www.schaeffer.de/en/construction/"
+      link: "https://www.farmtech.ro/utilaje_second_hand.php"
     },
     {
       title: "Echipamente pentru Fân",
       description: "Cositori, andainătoare și balotiere de înaltă performanță",
       icon: "🌾",
       features: ["Productivitate mare", "Durabilitate", "Ușor de folosit"],
-      link: "https://www.farmtech.ro/utilaje_second_hand.php"
+      link: "https://www.schaeffer.de/en/construction/"
     },
     {
       title: "Utilaje pentru Cereale",
       description: "Tocătoare și echipamente pentru prelucrarea cerealelor",
       icon: "🌽",
       features: ["Eficiență maximă", "Calitate superioară", "Service rapid"],
-      link: "https://www.farmtech.ro/utilaje_second_hand.php"
+      link: "https://www.schaeffer.de/en/construction/"
     }
   ];
 

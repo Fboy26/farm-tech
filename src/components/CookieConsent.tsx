@@ -162,7 +162,7 @@ const CookieConsent = () => {
                 onClick={handleDecline}
                 className="text-xs order-2 sm:order-3"
               >
-                Închide
+                Refuz cookie-uri opționale
               </Button>
             </div>
           </div>
