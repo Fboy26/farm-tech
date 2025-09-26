@@ -69,10 +69,6 @@ const UsedEquipment = () => {
                     </div>
                   </div>
                   
-                  <div className="flex items-center mb-4">
-                    <Tag className="w-4 h-4 mr-2 text-primary" />
-                    <span className="text-2xl font-bold text-primary">{equipment.price}</span>
-                  </div>
                   
                   <p className="text-sm text-muted-foreground mb-6">
                     {equipment.status}
