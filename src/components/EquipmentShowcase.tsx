@@ -4,29 +4,6 @@ import { ArrowRight, Wrench, Shield, Award } from "lucide-react";
 import equipmentImage from "@/assets/equipment-showcase.jpg";
 
 const EquipmentShowcase = () => {
-const categories = [
-    {
-      title: "Tractoare",
-      description: "Tractoare moderne și eficiente pentru toate nevoile agricole",
-      icon: "🚜",
-      features: ["Putere mare", "Consum redus", "Tehnologie avansată"],
-      link: "https://www.farmtech.ro/utilaje_second_hand.php"
-    },
-    {
-      title: "Echipamente pentru Fân",
-      description: "Cositori, andainătoare și balotiere de înaltă performanță",
-      icon: "🌾",
-      features: ["Productivitate mare", "Durabilitate", "Ușor de folosit"],
-      link: "https://www.schaeffer.de/en/construction/"
-    },
-    {
-      title: "Utilaje pentru Cereale",
-      description: "Tocătoare și echipamente pentru prelucrarea cerealelor",
-      icon: "🌽",
-      features: ["Eficiență maximă", "Calitate superioară", "Service rapid"],
-      link: "https://www.schaeffer.de/en/construction/"
-    }
-  ];
 
   return (
     <section id="equipment" className="py-20 gradient-section">
@@ -62,37 +39,47 @@ const categories = [
           </div>
         </div>
 
-        {/* Equipment Categories */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-          {categories.map((category, index) => (
-            <Card key={category.title} className="shadow-card hover:shadow-elegant transition-smooth group animate-slide-up" style={{ animationDelay: `${index * 0.2}s` }}>
-              <CardContent className="p-8">
-                <div className="text-4xl mb-4">{category.icon}</div>
-                <h3 className="text-2xl font-bold mb-4 text-foreground group-hover:text-primary transition-smooth">
-                  {category.title}
-                </h3>
-                <p className="text-muted-foreground mb-6">
-                  {category.description}
-                </p>
-                <ul className="space-y-2 mb-6">
-                  {category.features.map((feature) => (
-                    <li key={feature} className="flex items-center text-sm">
-                      <div className="w-2 h-2 bg-primary rounded-full mr-2"></div>
-                      {feature}
-                    </li>
-                  ))}
-                </ul>
-                <Button 
-                  variant="modern" 
-                  className="w-full group"
-                  onClick={() => window.open(category.link, '_blank')}
-                >
-                  Vezi Detalii
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                </Button>
-              </CardContent>
-            </Card>
-          ))}
+        {/* Equipment Categories Links */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+          <Card className="shadow-card hover:shadow-elegant transition-smooth group animate-slide-up">
+            <CardContent className="p-8 text-center">
+              <div className="text-6xl mb-4">🚜</div>
+              <h3 className="text-2xl font-bold mb-4 text-foreground group-hover:text-primary transition-smooth">
+                Tractoare Second Hand
+              </h3>
+              <p className="text-muted-foreground mb-6">
+                Tractoare verificate și recondiționare cu prețuri competitive și garanție
+              </p>
+              <Button 
+                variant="modern" 
+                className="w-full group"
+                onClick={() => window.location.href = '/tractors'}
+              >
+                Vezi Tractoare
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </Button>
+            </CardContent>
+          </Card>
+          
+          <Card className="shadow-card hover:shadow-elegant transition-smooth group animate-slide-up">
+            <CardContent className="p-8 text-center">
+              <div className="text-6xl mb-4">🌾</div>
+              <h3 className="text-2xl font-bold mb-4 text-foreground group-hover:text-primary transition-smooth">
+                Echipamente Agricole
+              </h3>
+              <p className="text-muted-foreground mb-6">
+                Echipamente pentru fân, cereale și construcții agricole de înaltă calitate
+              </p>
+              <Button 
+                variant="modern" 
+                className="w-full group"
+                onClick={() => window.location.href = '/equipment'}
+              >
+                Vezi Echipamente
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </Button>
+            </CardContent>
+          </Card>
         </div>
 
         {/* Features */}

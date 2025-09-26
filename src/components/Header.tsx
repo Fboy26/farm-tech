@@ -6,8 +6,8 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navigation = [
-    { name: "Echipamente", href: "#equipment" },
-    { name: "Second Hand", href: "#used-equipment" },
+    { name: "Echipamente", href: "/equipment" },
+    { name: "Tractoare", href: "/tractors" },
     { name: "Servicii", href: "#services" },
     { name: "Parteneri", href: "#partners" },
     { name: "Contact", href: "#contact" },
