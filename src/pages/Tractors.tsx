@@ -6,6 +6,10 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Calendar, Clock, Euro, ArrowLeft } from "lucide-react";
 import { useNavigate } from "react-router-dom";
+import catTH407A from "@/assets/cat-th407a.jpg";
+import merlotP34 from "@/assets/merlot-p34.jpg";
+import johnDeere6420 from "@/assets/john-deere-6420.jpg";
+import caseIHMX270 from "@/assets/case-ih-mx270.jpg";
 
 const Tractors = () => {
   const navigate = useNavigate();
@@ -17,7 +21,7 @@ const Tractors = () => {
       hours: "6400 h",
       price: "25.000 Euro + TVA",
       status: "Stare perfectă de funcționare",
-      image: "/placeholder.svg",
+      image: catTH407A,
       category: "Încărcătoare telescopice",
       description: "Încărcător telescopic profesional cu capacitate mare de ridicare și stabilitate excelentă."
     },
@@ -27,7 +31,7 @@ const Tractors = () => {
       hours: "9000 h",
       price: "13.000 Euro + TVA",
       status: "Stare perfectă de funcționare",
-      image: "/placeholder.svg",
+      image: merlotP34,
       category: "Utilaje specializate",
       description: "Utilaj specializat pentru lucrări agricole diverse cu performanțe dovedite."
     },
@@ -37,7 +41,7 @@ const Tractors = () => {
       hours: "5200 h",
       price: "32.000 Euro + TVA",
       status: "Mentenanță completă efectuată",
-      image: "/placeholder.svg",
+      image: johnDeere6420,
       category: "Tractoare",
       description: "Tractor robust pentru toate lucrările agricole cu transmisie automată."
     },
@@ -47,7 +51,7 @@ const Tractors = () => {
       hours: "4800 h",
       price: "45.000 Euro + TVA",
       status: "Garanție 12 luni",
-      image: "/placeholder.svg",
+      image: caseIHMX270,
       category: "Tractoare",
       description: "Tractor de putere mare pentru ferme comerciale cu sistem hidraulic avansat."
     }

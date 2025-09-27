@@ -4,6 +4,7 @@ import { Menu, X, Phone, Mail } from "lucide-react";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [currentLanguage, setCurrentLanguage] = useState("RO");
 
   const navigation = [
     { name: "Echipamente", href: "/equipment" },
@@ -29,8 +30,20 @@ const Header = () => {
             </div>
           </div>
           <div className="hidden md:flex items-center space-x-4">
-            <Button variant="ghost" size="sm">RO</Button>
-            <Button variant="ghost" size="sm">EN</Button>
+            <Button 
+              variant={currentLanguage === "RO" ? "default" : "ghost"} 
+              size="sm"
+              onClick={() => setCurrentLanguage("RO")}
+            >
+              RO
+            </Button>
+            <Button 
+              variant={currentLanguage === "EN" ? "default" : "ghost"} 
+              size="sm"
+              onClick={() => setCurrentLanguage("EN")}
+            >
+              EN
+            </Button>
           </div>
         </div>
 
