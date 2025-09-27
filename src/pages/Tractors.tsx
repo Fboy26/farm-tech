@@ -6,6 +6,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Calendar, Clock, Euro, ArrowLeft } from "lucide-react";
 import { useNavigate } from "react-router-dom";
+import { useLanguage } from "@/contexts/LanguageContext";
 import catTH407A from "@/assets/cat-th407a.jpg";
 import merlotP34 from "@/assets/merlot-p34.jpg";
 import johnDeere6420 from "@/assets/john-deere-6420.jpg";
@@ -13,6 +14,7 @@ import caseIHMX270 from "@/assets/case-ih-mx270.jpg";
 
 const Tractors = () => {
   const navigate = useNavigate();
+  const { t } = useLanguage();
   
   const tractors = [
     {
@@ -71,17 +73,16 @@ const Tractors = () => {
                 className="text-foreground hover:text-primary"
               >
                 <ArrowLeft className="w-4 h-4 mr-2" />
-                Înapoi la pagina principală
+                {t('tractors.back')}
               </Button>
             </div>
             
             <div className="text-center animate-fade-in">
               <h1 className="text-4xl md:text-6xl font-bold mb-6 text-foreground">
-                Tractoare Second Hand
+                {t('tractors.title')}
               </h1>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Descoperă gama noastră completă de tractoare second hand, verificate și recondiționare profesional. 
-                Calitate garantată la prețuri competitive pentru fermele moderne.
+                {t('tractors.subtitle')}
               </p>
             </div>
           </div>
@@ -141,7 +142,7 @@ const Tractors = () => {
                         className="w-full"
                         onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
                       >
-                        Solicită Informații
+                        {t('tractors.request_info')}
                       </Button>
                     </div>
                   </CardContent>
@@ -155,10 +156,10 @@ const Tractors = () => {
         <section className="py-20 bg-muted/30">
           <div className="container mx-auto px-4 text-center">
             <h2 className="text-3xl font-bold mb-6 text-foreground">
-              Interesat de un tractor?
+              {t('tractors.interested.title')}
             </h2>
             <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
-              Contactează-ne pentru mai multe informații, programări pentru vizionare sau negocieri de preț.
+              {t('tractors.interested.subtitle')}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button 
@@ -166,14 +167,14 @@ const Tractors = () => {
                 size="lg"
                 onClick={() => navigate('/#contact')}
               >
-                Contactează-ne
+                {t('tractors.contact')}
               </Button>
               <Button 
                 variant="outline" 
                 size="lg"
                 onClick={() => window.open('tel:+40123456789')}
               >
-                Sună acum: +40 123 456 789
+                {t('tractors.call')}
               </Button>
             </div>
           </div>

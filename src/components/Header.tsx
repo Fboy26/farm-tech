@@ -1,17 +1,18 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X, Phone, Mail } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [currentLanguage, setCurrentLanguage] = useState("RO");
+  const { language, setLanguage, t } = useLanguage();
 
   const navigation = [
-    { name: "Echipamente", href: "/equipment" },
-    { name: "Tractoare", href: "/tractors" },
-    { name: "Servicii", href: "#services" },
-    { name: "Parteneri", href: "#partners" },
-    { name: "Contact", href: "#contact" },
+    { name: t('header.equipment'), href: "/equipment" },
+    { name: t('header.tractors'), href: "/tractors" },
+    { name: t('header.services'), href: "#services" },
+    { name: t('header.partners'), href: "#partners" },
+    { name: t('header.contact'), href: "#contact" },
   ];
 
   return (
@@ -22,25 +23,25 @@ const Header = () => {
           <div className="flex items-center space-x-6 text-sm text-muted-foreground">
             <div className="flex items-center space-x-2">
               <Phone className="w-4 h-4" />
-              <span>+40 123 456 789</span>
+              <span>{t('header.phone')}</span>
             </div>
             <div className="flex items-center space-x-2">
               <Mail className="w-4 h-4" />
-              <span>contact@farmtech.ro</span>
+              <span>{t('header.email')}</span>
             </div>
           </div>
           <div className="hidden md:flex items-center space-x-4">
             <Button 
-              variant={currentLanguage === "RO" ? "default" : "ghost"} 
+              variant={language === "RO" ? "default" : "ghost"} 
               size="sm"
-              onClick={() => setCurrentLanguage("RO")}
+              onClick={() => setLanguage("RO")}
             >
               RO
             </Button>
             <Button 
-              variant={currentLanguage === "EN" ? "default" : "ghost"} 
+              variant={language === "EN" ? "default" : "ghost"} 
               size="sm"
-              onClick={() => setCurrentLanguage("EN")}
+              onClick={() => setLanguage("EN")}
             >
               EN
             </Button>
@@ -73,7 +74,7 @@ const Header = () => {
 
           <div className="flex items-center space-x-4">
             <Button variant="modern" size="sm" className="hidden md:flex">
-              Cerere Ofertă
+              {t('header.quote')}
             </Button>
             
             {/* Mobile menu button */}
@@ -101,7 +102,7 @@ const Header = () => {
                 </a>
               ))}
               <Button variant="modern" size="sm" className="mt-4 self-start">
-                Cerere Ofertă
+                {t('header.quote')}
               </Button>
             </div>
           </nav>
