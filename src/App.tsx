@@ -8,6 +8,11 @@ import CookieConsent from "@/components/CookieConsent";
 import Index from "./pages/Index";
 import Tractors from "./pages/Tractors";
 import Equipment from "./pages/Equipment";
+import About from "./pages/About";
+import Services from "./pages/Services";
+import News from "./pages/News";
+import Contact from "./pages/Contact";
+import Dealers from "./pages/Dealers";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -24,7 +29,11 @@ const App = () => (
             <Route path="/" element={<Index />} />
             <Route path="/tractors" element={<Tractors />} />
             <Route path="/equipment" element={<Equipment />} />
-            {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+            <Route path="/about" element={<About />} />
+            <Route path="/services" element={<Services />} />
+            <Route path="/news" element={<News />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/dealers" element={<Dealers />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </BrowserRouter>
