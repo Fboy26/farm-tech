@@ -8,6 +8,11 @@ import CookieConsent from "@/components/CookieConsent";
 import Index from "./pages/Index";
 import Tractors from "./pages/Tractors";
 import Equipment from "./pages/Equipment";
+import Incarcatoare from "./pages/Incarcatoare";
+import Accesorii from "./pages/Accesorii";
+import Brosuri from "./pages/Brosuri";
+import Companie from "./pages/Companie";
+import Cariere from "./pages/Cariere";
 import About from "./pages/About";
 import Services from "./pages/Services";
 import News from "./pages/News";
@@ -29,6 +34,11 @@ const App = () => (
             <Route path="/" element={<Index />} />
             <Route path="/tractors" element={<Tractors />} />
             <Route path="/equipment" element={<Equipment />} />
+            <Route path="/incarcatoare" element={<Incarcatoare />} />
+            <Route path="/accesorii" element={<Accesorii />} />
+            <Route path="/brosuri" element={<Brosuri />} />
+            <Route path="/companie" element={<Companie />} />
+            <Route path="/cariere" element={<Cariere />} />
             <Route path="/about" element={<About />} />
             <Route path="/services" element={<Services />} />
             <Route path="/news" element={<News />} />
