@@ -8,11 +8,14 @@ const Header = () => {
   const { language, setLanguage, t } = useLanguage();
 
   const navigation = [
-    { name: t('header.equipment'), href: "/equipment" },
-    { name: t('header.tractors'), href: "/tractors" },
-    { name: t('header.services'), href: "#services" },
-    { name: t('header.partners'), href: "#partners" },
-    { name: t('header.contact'), href: "#contact" },
+    { name: "Acasă", href: "/" },
+    { name: "Încărcătoare", href: "/incarcatoare" },
+    { name: "Accesorii", href: "/accesorii" },
+    { name: "Brosuri / Produse", href: "/brosuri" },
+    { name: "Companie", href: "/companie" },
+    { name: "Contact", href: "/contact" },
+    { name: "Cariere", href: "/cariere" },
+    { name: "Utilaje Second-Hand", href: "https://buyback22.ro/", target: "_blank" },
   ];
 
   return (
@@ -60,12 +63,13 @@ const Header = () => {
           </div>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center space-x-8">
+          <nav className="hidden lg:flex items-center space-x-6">
             {navigation.map((item) => (
               <a
                 key={item.name}
                 href={item.href}
-                className="text-foreground hover:text-primary transition-smooth font-medium"
+                target={item.target}
+                className="text-foreground hover:text-primary transition-smooth font-medium text-sm whitespace-nowrap"
               >
                 {item.name}
               </a>
@@ -95,6 +99,7 @@ const Header = () => {
                 <a
                   key={item.name}
                   href={item.href}
+                  target={item.target}
                   className="text-foreground hover:text-primary transition-smooth font-medium py-2"
                   onClick={() => setIsMenuOpen(false)}
                 >
