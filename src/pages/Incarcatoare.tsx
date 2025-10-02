@@ -7,6 +7,9 @@ import { Badge } from "@/components/ui/badge";
 import { ArrowLeft, Settings, Zap, Shield } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { useLanguage } from "@/contexts/LanguageContext";
+import compactLoader from "@/assets/multiuse-loader.jpg";
+import wheelLoader from "@/assets/wheel-loader.jpg";
+import telescopicLoader from "@/assets/telescopic-loader.jpg";
 
 const Incarcatoare = () => {
   const navigate = useNavigate();
@@ -17,16 +20,16 @@ const Incarcatoare = () => {
       title: "Încărcătoare Compacte",
       subtitle: "2024 - 4250",
       description: "Încărcătoare compacte pentru spații mici și manevrabilitate excelentă",
-      image: "/placeholder.svg",
+      image: compactLoader,
       features: ["Manevrabilitate superioară", "Consumul redus de combustibil", "Ușor de operat"],
-      models: ["2024", "2024 SLT", "2032", "2034", "3545", "3550", "3550 SLT", "4250"],
+      models: ["2024", "2024 SLT", "2032", "2034", "+4 altele"],
       route: "/incarcatoare/compacte"
     },
     {
       title: "Încărcătoare cu Roți",
       subtitle: "4350 Z - 6680 Z", 
       description: "Încărcătoare articulate cu roți pentru aplicații agricole intensive",
-      image: "/placeholder.svg",
+      image: wheelLoader,
       features: ["Tracțiune pe 4 roți", "Sistem hidraulic avansat", "Cabină ergonomică"],
       models: ["4350 Z", "5650 Z", "5680 Z", "6680 Z"],
       route: "/incarcatoare/roti"
@@ -35,9 +38,9 @@ const Incarcatoare = () => {
       title: "Încărcătoare Telescopice",
       subtitle: "2345 T - 9660 T",
       description: "Încărcătoare telescopice pentru înălțimi mari și încărcări grele",
-      image: "/placeholder.svg", 
+      image: telescopicLoader, 
       features: ["Brațul telescopic extins", "Capacitate mare de ridicare", "Stabilitate maximă"],
-      models: ["2345 T", "2345 T SLT", "3550 T", "3550 T SLT", "5650 T", "5680 T", "6680 T", "8620 T", "9660 T"],
+      models: ["2345 T", "2345 T SLT", "3550 T", "3550 T SLT", "+5 altele"],
       route: "/incarcatoare/telescopice"
     }
   ];
@@ -101,9 +104,9 @@ const Incarcatoare = () => {
                       <img
                         src={category.image}
                         alt={category.title}
-                        className="w-full h-48 object-cover rounded-t-lg"
+                        className="w-full h-56 object-cover rounded-t-lg"
                       />
-                      <Badge className="absolute top-4 left-4 bg-primary text-primary-foreground">
+                      <Badge className="absolute top-4 left-4 bg-destructive text-destructive-foreground font-semibold">
                         {category.subtitle}
                       </Badge>
                     </div>
@@ -131,17 +134,12 @@ const Incarcatoare = () => {
 
                       <div className="mb-6">
                         <h4 className="font-semibold mb-2 text-foreground">Modele disponibile:</h4>
-                        <div className="flex flex-wrap gap-1">
-                          {category.models.slice(0, 4).map((model, idx) => (
-                            <Badge key={idx} variant="outline" className="text-xs">
+                        <div className="flex flex-wrap gap-1.5">
+                          {category.models.map((model, idx) => (
+                            <Badge key={idx} variant="outline" className="text-xs border-border/60">
                               {model}
                             </Badge>
                           ))}
-                          {category.models.length > 4 && (
-                            <Badge variant="outline" className="text-xs">
-                              +{category.models.length - 4} altele
-                            </Badge>
-                          )}
                         </div>
                       </div>
                       
