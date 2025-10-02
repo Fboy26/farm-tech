@@ -1,100 +1,112 @@
+import { Card } from "@/components/ui/card";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
-import { Calendar, Clock, Tag, Plus } from "lucide-react";
 
 const UsedEquipment = () => {
-  const usedEquipment = [
+  const equipment = [
     {
-      title: "CAT TH407A",
-      year: "2012",
-      hours: "6400 h",
-      price: "25.000 Euro + TVA",
-      status: "Stare perfectă de funcționare",
-      image: "/placeholder.svg",
-      category: "Încărcătoare telescopice"
+      image: "/src/assets/multiuse-loader.jpg",
+      brandLogo: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgwIiBoZWlnaHQ9IjYwIiB2aWV3Qm94PSIwIDAgMTgwIDYwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxyZWN0IHdpZHRoPSIxODAiIGhlaWdodD0iNjAiIGZpbGw9IiMyMzIzMjMiLz48dGV4dCB4PSI5MCIgeT0iMzUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNGRjUwNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNjaOKAucOkZmZlcjwvdGV4dD48L3N2Zz4=",
+      brandName: "Schäffer"
     },
     {
-      title: "MERLOT P34",
-      year: "2006", 
-      hours: "9000 h",
-      price: "13.000 Euro + TVA",
-      status: "Stare perfectă de funcționare",
-      image: "/placeholder.svg",
-      category: "Utilaje specializate"
+      image: "/src/assets/cereal-equipment.jpg",
+      brandLogo: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYwIiBoZWlnaHQ9IjYwIiB2aWV3Qm94PSIwIDAgMTYwIDYwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxyZWN0IHdpZHRoPSIxNjAiIGhlaWdodD0iNjAiIGZpbGw9IiMyMzIzMjMiLz48dGV4dCB4PSI4MCIgeT0iMzUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNEMEQwRDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkNoaW9kaTwvdGV4dD48L3N2Zz4=",
+      brandName: "Chiodi"
+    },
+    {
+      image: "/src/assets/hay-equipment.jpg",
+      brandLogo: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgwIiBoZWlnaHQ9IjYwIiB2aWV3Qm94PSIwIDAgMTgwIDYwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxyZWN0IHdpZHRoPSIxODAiIGhlaWdodD0iNjAiIGZpbGw9IiNGRkZGRkYiLz48dGV4dCB4PSI5MCIgeT0iNDAiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMyQTU5NzMiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmdhcmFudDwvdGV4dD48L3N2Zz4=",
+      brandName: "Garant"
+    },
+    {
+      image: "/src/assets/construction-equipment.jpg",
+      brandLogo: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgwIiBoZWlnaHQ9IjYwIiB2aWV3Qm94PSIwIDAgMTgwIDYwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxyZWN0IHdpZHRoPSIxODAiIGhlaWdodD0iNjAiIGZpbGw9IiNGRkMxMDciLz48dGV4dCB4PSI5MCIgeT0iMzgiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyOCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDAwMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk1DQ09OTkVMPC90ZXh0Pjwvc3ZnPg==",
+      brandName: "McConnel"
+    },
+    {
+      image: "/src/assets/equipment-showcase.jpg",
+      brandLogo: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgwIiBoZWlnaHQ9IjYwIiB2aWV3Qm94PSIwIDAgMTgwIDYwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxyZWN0IHdpZHRoPSIxODAiIGhlaWdodD0iNjAiIGZpbGw9IiNEQzI2MjYiLz48dGV4dCB4PSI5MCIgeT0iNDAiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNGRkZGRkYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNJUCBUTTwvdGV4dD48L3N2Zz4=",
+      brandName: "SIP"
+    },
+    {
+      image: "/src/assets/wheel-loader.jpg",
+      brandLogo: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYwIiBoZWlnaHQ9IjYwIiB2aWV3Qm94PSIwIDAgMTYwIDYwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxyZWN0IHdpZHRoPSIxNjAiIGhlaWdodD0iNjAiIGZpbGw9IiMwMDdBQzMiLz48dGV4dCB4PSI4MCIgeT0iMzUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNGRkZGRkYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkdvd2VpbDwvdGV4dD48L3N2Zz4=",
+      brandName: "Goweil"
+    },
+    {
+      image: "/src/assets/telescopic-loader.jpg",
+      brandLogo: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgwIiBoZWlnaHQ9IjYwIiB2aWV3Qm94PSIwIDAgMTgwIDYwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxyZWN0IHdpZHRoPSIxODAiIGhlaWdodD0iNjAiIGZpbGw9IiNGRkQ3MDAiLz48dGV4dCB4PSI5MCIgeT0iMzgiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyOCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDAwMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk1VUlNLQTwvdGV4dD48L3N2Zz4=",
+      brandName: "Murska"
+    },
+    {
+      image: "/src/assets/services-maintenance.jpg",
+      brandLogo: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgwIiBoZWlnaHQ9IjYwIiB2aWV3Qm94PSIwIDAgMTgwIDYwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxyZWN0IHdpZHRoPSIxODAiIGhlaWdodD0iNjAiIGZpbGw9IiNFMTAwMjciLz48dGV4dCB4PSI5MCIgeT0iNDAiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNGRkZGRkYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRlYWdsZTwvdGV4dD48L3N2Zz4=",
+      brandName: "Teagle"
+    },
+    {
+      image: "/src/assets/hero-farming-equipment.jpg",
+      brandLogo: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYwIiBoZWlnaHQ9IjYwIiB2aWV3Qm94PSIwIDAgMTYwIDYwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxyZWN0IHdpZHRoPSIxNjAiIGhlaWdodD0iNjAiIGZpbGw9IiMyMzI5M0IiLz48dGV4dCB4PSI4MCIgeT0iMzUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNGRkZGRkYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRFSE5PUzwvdGV4dD48L3N2Zz4=",
+      brandName: "Tehnos"
+    },
+    {
+      image: "/src/assets/john-deere-6420.jpg",
+      brandLogo: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYwIiBoZWlnaHQ9IjYwIiB2aWV3Qm94PSIwIDAgMTYwIDYwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxyZWN0IHdpZHRoPSIxNjAiIGhlaWdodD0iNjAiIGZpbGw9IiMxRTQwQUYiLz48dGV4dCB4PSI4MCIgeT0iMzUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNGRkZGRkYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRVQ0hFTDwvdGV4dD48L3N2Zz4=",
+      brandName: "Tuchel"
     }
   ];
 
   return (
-    <section id="used-equipment" className="py-20 bg-muted/30">
-      <div className="container mx-auto px-4">
+    <section className="py-20 bg-gradient-to-b from-background to-muted/20 relative overflow-hidden">
+      <div className="absolute inset-0 pattern-dots opacity-20"></div>
+      
+      <div className="container mx-auto px-4 relative">
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
-            Utilaje Second Hand
+            Investește în terenul și ferma ta!
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Echipamente agricole folosite, verificate și recondiționare profesional. 
-            Calitate garantată la prețuri competitive.
+            Profită de ofertele speciale la utilajele din stoc
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
-          {usedEquipment.map((equipment, index) => (
-            <Card key={equipment.title} className="shadow-card hover:shadow-elegant transition-smooth group animate-slide-up" style={{ animationDelay: `${index * 0.2}s` }}>
-              <CardContent className="p-0">
-                <div className="relative">
-                  <img
-                    src={equipment.image}
-                    alt={equipment.title}
-                    className="w-full h-48 object-cover rounded-t-lg"
-                  />
-                  <Badge className="absolute top-4 left-4 bg-primary text-primary-foreground">
-                    {equipment.category}
-                  </Badge>
-                </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 mb-8">
+          {equipment.map((item, index) => (
+            <Card 
+              key={index}
+              className="group relative overflow-hidden shadow-card hover:shadow-elegant transition-all duration-500 animate-scale-in cursor-pointer border-2 border-border/50 hover:border-primary/30"
+              style={{ animationDelay: `${index * 0.05}s` }}
+            >
+              <div className="aspect-[4/3] relative overflow-hidden">
+                <img
+                  src={item.image}
+                  alt={`${item.brandName} equipment`}
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent"></div>
                 
-                <div className="p-6">
-                  <h3 className="text-2xl font-bold mb-4 text-foreground group-hover:text-primary transition-smooth">
-                    {equipment.title}
-                  </h3>
-                  
-                  <div className="grid grid-cols-2 gap-4 mb-4">
-                    <div className="flex items-center text-sm text-muted-foreground">
-                      <Calendar className="w-4 h-4 mr-2" />
-                      An: {equipment.year}
-                    </div>
-                    <div className="flex items-center text-sm text-muted-foreground">
-                      <Clock className="w-4 h-4 mr-2" />
-                      {equipment.hours}
-                    </div>
-                  </div>
-                  
-                  
-                  <p className="text-sm text-muted-foreground mb-6">
-                    {equipment.status}
-                  </p>
-                  
-                  <Button 
-                    variant="modern" 
-                    className="w-full group"
-                    onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-                  >
-                    <Plus className="w-4 h-4 mr-2" />
-                    Solicită Informații
-                  </Button>
+                {/* Brand Logo */}
+                <div className="absolute bottom-4 left-1/2 -translate-x-1/2 w-[140px] opacity-95 group-hover:opacity-100 transition-opacity">
+                  <img
+                    src={item.brandLogo}
+                    alt={`${item.brandName} logo`}
+                    className="w-full drop-shadow-2xl"
+                  />
                 </div>
-              </CardContent>
+              </div>
             </Card>
           ))}
         </div>
 
-        <div className="text-center">
+        <div className="text-center animate-fade-in">
           <Button 
-            variant="outline" 
             size="lg"
-            onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+            variant="premium"
+            className="group"
+            onClick={() => window.open('https://buyback22.ro/', '_blank')}
           >
-            Vezi Toate Utilajele Second Hand
+            Vezi toate utilajele second-hand
+            <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
           </Button>
         </div>
       </div>

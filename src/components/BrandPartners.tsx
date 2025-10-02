@@ -75,12 +75,15 @@ const BrandPartners = () => {
     <section id="partners" className="py-20 bg-background">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 animate-fade-in">
+          <p className="text-primary text-sm font-semibold tracking-wide uppercase mb-4">
+            Parteneri Premium
+          </p>
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
-            Partenerii Noștri de Încredere
+            Branduri de <span className="text-primary">Excelență</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Colaborăm cu cei mai reputați producători de echipamente agricole din lume, 
-            pentru a-ți oferi cele mai bune soluții pentru ferma ta.
+            Colaborăm cu cei mai renumiti producători europeni pentru a vă oferi cele mai avansate 
+            soluții agricole
           </p>
         </div>
 
@@ -88,53 +91,24 @@ const BrandPartners = () => {
           {partners.map((partner, index) => (
             <Card 
               key={partner.name} 
-              className="shadow-card hover:shadow-elegant transition-smooth group cursor-pointer animate-scale-in" 
+              className="shadow-card hover:shadow-elegant transition-smooth group cursor-pointer animate-scale-in border-border/50" 
               style={{ animationDelay: `${index * 0.1}s` }}
             >
-              <CardContent className="p-6 text-center">
-                <div className="mb-4 h-12 flex items-center justify-center">
-                  <img
-                    src={partner.logo}
-                    alt={`${partner.name} logo`}
-                    className="max-h-8 max-w-full object-contain filter group-hover:scale-110 transition-smooth"
-                    onError={(e) => {
-                      const target = e.currentTarget;
-                      const fallbackSvg = `data:image/svg+xml;base64,${btoa(`<svg width="100" height="40" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="40" fill="#f3f4f6" stroke="#d4d4d8"/><text x="50" y="25" font-family="Arial, sans-serif" font-size="12" fill="#636363" text-anchor="middle">${partner.name}</text></svg>`)}`;
-                      target.src = fallbackSvg;
-                    }}
-                  />
+              <CardContent className="p-8 text-center">
+                <div className="mb-6 h-16 flex items-center justify-center bg-muted/30 rounded-lg">
+                  <div className={`px-4 py-2 rounded text-sm font-bold text-white ${partner.color}`}>
+                    {partner.name.toUpperCase()}
+                  </div>
                 </div>
-                <h3 className="font-bold text-foreground mb-2 group-hover:text-primary transition-smooth">
+                <h3 className="text-xl font-bold text-foreground mb-3 group-hover:text-primary transition-smooth">
                   {partner.name}
                 </h3>
-                <p className="text-sm text-muted-foreground">
+                <p className="text-sm text-muted-foreground leading-relaxed">
                   {partner.category}
                 </p>
               </CardContent>
             </Card>
           ))}
-        </div>
-
-        <div className="text-center mt-12">
-          <p className="text-muted-foreground mb-6">
-            Interesează-te de produsele unui anumit brand?
-          </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button 
-                variant="premium" 
-                size="lg"
-                onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-              >
-                Catalog Produse
-              </Button>
-              <Button 
-                variant="modern" 
-                size="lg"
-                onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-              >
-                Solicită Informații
-              </Button>
-            </div>
         </div>
       </div>
     </section>
