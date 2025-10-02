@@ -5,6 +5,14 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { ArrowLeft, Download, FileText, Eye } from "lucide-react";
 import { useNavigate } from "react-router-dom";
+import compactLoader from "@/assets/multiuse-loader.jpg";
+import wheelLoader from "@/assets/wheel-loader.jpg";
+import telescopicLoader from "@/assets/telescopic-loader.jpg";
+import cerealEquipment from "@/assets/cereal-equipment.jpg";
+import hayEquipment from "@/assets/hay-equipment.jpg";
+import constructionEquipment from "@/assets/construction-equipment.jpg";
+import johnDeere from "@/assets/john-deere-6420.jpg";
+import caseIH from "@/assets/case-ih-mx270.jpg";
 
 const Brosuri = () => {
   const navigate = useNavigate();
@@ -14,61 +22,75 @@ const Brosuri = () => {
       title: "ROBOCUT - Sistem Automat de Tuns",
       description: "Brochure completă pentru sistemul robotizat ROBOCUT 2025",
       category: "Echipamente Specializate",
-      image: "/placeholder.svg",
+      image: constructionEquipment,
       pdfUrl: "https://farmtech.ro/brosuri/Robocut%20brochure%202025-RO.pdf"
     },
     {
       title: "MURSKA - Zdrobirea Cerealelor",  
       description: "Ghid complet pentru utilajele MURSKA de zdrobire cereale",
       category: "Procesare Cereale",
-      image: "/placeholder.svg",
+      image: cerealEquipment,
       pdfUrl: "https://farmtech.ro/brosuri/MURSKA-Brochure.pdf"
     },
     {
       title: "Pachet Complet Utilaje Zootehnie",
       description: "Gama completă de utilaje pentru zootehnie și manipulare cereale",
       category: "Utilaje Complete",
-      image: "/placeholder.svg", 
+      image: hayEquipment, 
       pdfUrl: "https://farmtech.ro/brosuri/Farmtech_Pliante_2024.pdf"
     },
     {
       title: "Încărcătoare Compacte 2024-4670",
       description: "Specificații complete pentru seria de încărcătoare compacte",
       category: "Încărcătoare",
-      image: "/placeholder.svg",
+      image: compactLoader,
       pdfUrl: "https://farmtech.ro/brosuri/Hoflader_2000er_aktuell_rumaenisch_03.2019_20.03.pdf"
     },
     {
       title: "Încărcătoare cu Roți 4670Z-6680Z", 
       description: "Ghid tehnic pentru încărcătoarele cu roți din seria Z",
       category: "Încărcătoare",
-      image: "/placeholder.svg",
+      image: wheelLoader,
       pdfUrl: "https://farmtech.ro/brosuri/Radlader_Agrar_aktuell_rumaenisch_03.2019_20.03.pdf"
     },
     {
       title: "Încărcătoare Telescopice 2345T-9660T",
       description: "Specificații complete pentru gama telescopică",
-      category: "Încărcătoare Telescopice",
-      image: "/placeholder.svg",
+      category: "Încărcătoare",
+      image: telescopicLoader,
       pdfUrl: "https://farmtech.ro/brosuri/Teleradlader_Agrar_aktuell_rumaenisch_03.2019_WEB-Ablage_21.03.pdf"
     },
     {
       title: "Tomahawk Tocător 404-505 & 4040-5050",
       description: "Ghid pentru tocătoarele și împrăștiătoarele Teagle Tomahawk",
       category: "Echipamente Teagle", 
-      image: "/placeholder.svg",
+      image: hayEquipment,
       pdfUrl: "https://farmtech.ro/brosuri/201902_Tomahawk_Drum_Romanian_newstyle.pdf"
     },
     {
       title: "Mower 286 DC & 316 DC",
       description: "Specificații pentru cosițiile Teagle din seria DC",
       category: "Echipamente Teagle",
-      image: "/placeholder.svg",
+      image: constructionEquipment,
       pdfUrl: "https://farmtech.ro/brosuri/201902_Mower_286DC_316DC_Romanian_newstyle.pdf"
+    },
+    {
+      title: "John Deere 6420 - Tractor Agricol",
+      description: "Specificații tehnice complete pentru tractorul John Deere 6420",
+      category: "Tractoare",
+      image: johnDeere,
+      pdfUrl: "https://farmtech.ro/brosuri/john-deere-6420.pdf"
+    },
+    {
+      title: "Case IH MX270 - Tractor Premium",
+      description: "Ghid complet pentru tractorul de înaltă performanță Case IH MX270",
+      category: "Tractoare",
+      image: caseIH,
+      pdfUrl: "https://farmtech.ro/brosuri/case-ih-mx270.pdf"
     }
   ];
 
-  const categories = ["Toate", "Încărcătoare", "Echipamente Teagle", "Procesare Cereale", "Utilaje Complete", "Echipamente Specializate"];
+  const categories = ["Toate", "Încărcătoare", "Tractoare", "Echipamente Teagle", "Procesare Cereale", "Utilaje Complete", "Echipamente Specializate"];
   const [selectedCategory, setSelectedCategory] = React.useState("Toate");
 
   const filteredBrochures = selectedCategory === "Toate" 
@@ -134,10 +156,12 @@ const Brosuri = () => {
                       <img
                         src={brochure.image}
                         alt={brochure.title}
-                        className="w-full h-48 object-cover rounded-t-lg"
+                        className="w-full h-56 object-cover rounded-t-lg"
                       />
-                      <div className="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-smooth rounded-t-lg">
-                        <FileText className="w-12 h-12 text-white" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent flex items-end justify-center opacity-100 rounded-t-lg">
+                        <div className="p-4 text-center">
+                          <FileText className="w-10 h-10 text-white mx-auto mb-2 opacity-80" />
+                        </div>
                       </div>
                     </div>
                     
