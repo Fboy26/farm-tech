@@ -3,19 +3,20 @@ import { Card, CardContent } from "@/components/ui/card";
 import { ArrowRight, Wrench, Shield, Award } from "lucide-react";
 import equipmentImage from "@/assets/equipment-showcase.jpg";
 import constructionImage from "@/assets/construction-equipment.jpg";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const EquipmentShowcase = () => {
+  const { t } = useLanguage();
 
   return (
     <section id="equipment" className="py-20 gradient-section">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
-            Echipamentele Noastre
+            {t('showcase.title')}
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Descoperă gama completă de utilaje agricole moderne, concepute pentru 
-            a îți crește productivitatea și eficiența în fermă.
+            {t('showcase.subtitle')}
           </p>
         </div>
 
@@ -30,10 +31,10 @@ const EquipmentShowcase = () => {
             <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end">
               <div className="p-8 text-white">
                 <h3 className="text-2xl md:text-3xl font-bold mb-2">
-                  Showroom Modern
+                  {t('showcase.showroom')}
                 </h3>
                 <p className="text-white/90">
-                  Vizitează showroom-ul nostru pentru a vedea de aproape cele mai noi modele
+                  {t('showcase.showroom.desc')}
                 </p>
               </div>
             </div>
@@ -46,17 +47,17 @@ const EquipmentShowcase = () => {
             <CardContent className="p-8 text-center">
               <div className="text-6xl mb-4">🚜</div>
               <h3 className="text-2xl font-bold mb-4 text-foreground group-hover:text-primary transition-smooth">
-                Tractoare Second Hand
+                {t('showcase.tractors.title')}
               </h3>
               <p className="text-muted-foreground mb-6">
-                Tractoare verificate și recondiționare cu prețuri competitive și garanție
+                {t('showcase.tractors.desc')}
               </p>
               <Button 
                 variant="modern" 
                 className="w-full group"
                 onClick={() => window.location.href = '/tractors'}
               >
-                Vezi Tractoare
+                {t('showcase.tractors.btn')}
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Button>
             </CardContent>
@@ -74,17 +75,17 @@ const EquipmentShowcase = () => {
               </div>
               <div className="p-8 text-center">
                 <h3 className="text-2xl font-bold mb-4 text-foreground group-hover:text-primary transition-smooth">
-                  Echipamente Agricole
+                  {t('showcase.equipment.title')}
                 </h3>
                 <p className="text-muted-foreground mb-6">
-                  Echipamente pentru fân, cereale și construcții agricole de înaltă calitate
+                  {t('showcase.equipment.desc')}
                 </p>
                 <Button 
                   variant="modern" 
                   className="w-full group"
                   onClick={() => window.open('https://www.schaeffer.de/en/construction/', '_blank')}
                 >
-                  Vezi Echipamente
+                  {t('showcase.equipment.btn')}
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </Button>
               </div>
@@ -98,9 +99,9 @@ const EquipmentShowcase = () => {
             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
               <Award className="w-8 h-8 text-primary" />
             </div>
-            <h3 className="text-xl font-bold mb-2">Calitate Premium</h3>
+            <h3 className="text-xl font-bold mb-2">{t('showcase.quality.title')}</h3>
             <p className="text-muted-foreground">
-              Colaborăm doar cu branduri de renume mondial
+              {t('showcase.quality.desc')}
             </p>
           </div>
           
@@ -108,9 +109,9 @@ const EquipmentShowcase = () => {
             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
               <Wrench className="w-8 h-8 text-primary" />
             </div>
-            <h3 className="text-xl font-bold mb-2">Service Profesional</h3>
+            <h3 className="text-xl font-bold mb-2">{t('showcase.service.title')}</h3>
             <p className="text-muted-foreground">
-              Echipă de tehnicieni specializați disponibilă 24/7
+              {t('showcase.service.desc')}
             </p>
           </div>
           
@@ -118,9 +119,9 @@ const EquipmentShowcase = () => {
             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
               <Shield className="w-8 h-8 text-primary" />
             </div>
-            <h3 className="text-xl font-bold mb-2">Garanție Extinsă</h3>
+            <h3 className="text-xl font-bold mb-2">{t('showcase.warranty.title')}</h3>
             <p className="text-muted-foreground">
-              Protecție completă pentru investiția ta
+              {t('showcase.warranty.desc')}
             </p>
           </div>
         </div>

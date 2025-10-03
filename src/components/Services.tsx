@@ -2,8 +2,10 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Wrench, Shield, Truck, Phone, Clock, MapPin } from "lucide-react";
 import servicesImage from "@/assets/services-maintenance.jpg";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const Services = () => {
+  const { t } = useLanguage();
   const services = [
     {
       icon: Wrench,
@@ -30,11 +32,10 @@ const Services = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
-            Serviciile Noastre
+            {t('services.title')}
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Nu oferim doar echipamente de calitate, ci și servicii complete 
-            pentru a te asigura că investiția ta funcționează perfect pe termen lung.
+            {t('services.subtitle')}
           </p>
         </div>
 

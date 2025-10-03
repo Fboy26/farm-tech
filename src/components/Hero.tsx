@@ -1,8 +1,10 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Play } from "lucide-react";
 import heroImage from "@/assets/hero-farming-equipment.jpg";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const Hero = () => {
+  const { t } = useLanguage();
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image */}
@@ -19,15 +21,11 @@ const Hero = () => {
       <div className="relative z-10 container mx-auto px-4 text-center text-white">
         <div className="max-w-4xl mx-auto animate-fade-in">
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-            CONSTRUIT PENTRU
-            <span className="block text-6xl md:text-8xl bg-gradient-to-r from-white to-white/80 bg-clip-text text-transparent">
-              AGRICULTURĂ
-            </span>
+            {t('hero.title')}
           </h1>
           
           <p className="text-xl md:text-2xl mb-8 text-white/90 max-w-3xl mx-auto leading-relaxed">
-            Echipamente agricole de înaltă calitate pentru fermierii profesioniști. 
-            Descoperă gama noastră completă de utilaje moderne și servicii de încredere.
+            {t('hero.subtitle')}
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6 mb-12">
@@ -37,7 +35,7 @@ const Hero = () => {
               className="group"
               onClick={() => document.getElementById('equipment')?.scrollIntoView({ behavior: 'smooth' })}
             >
-              Descoperă Echipamentele
+              {t('hero.cta')}
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Button>
             
@@ -48,7 +46,7 @@ const Hero = () => {
               onClick={() => window.open('https://youtu.be/KTe8yeuO93o?si=Nd5C0v4KRC4ChKwG', '_blank')}
             >
               <Play className="w-5 h-5 mr-2" />
-              Vezi Video
+              {t('hero.learn')}
             </Button>
           </div>
 

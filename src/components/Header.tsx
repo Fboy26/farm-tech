@@ -8,14 +8,14 @@ const Header = () => {
   const { language, setLanguage, t } = useLanguage();
 
   const navigation = [
-    { name: "Acasă", href: "/" },
-    { name: "Încărcătoare", href: "/incarcatoare" },
-    { name: "Accesorii", href: "/accesorii" },
-    { name: "Brosuri / Produse", href: "/brosuri" },
-    { name: "Companie", href: "/companie" },
-    { name: "Contact", href: "/contact" },
-    { name: "Cariere", href: "/cariere" },
-    { name: "Utilaje Second-Hand", href: "https://buyback22.ro/", target: "_blank" },
+    { key: "header.home", href: "/" },
+    { key: "header.loaders", href: "/incarcatoare" },
+    { key: "header.accessories", href: "/accesorii" },
+    { key: "header.brochures", href: "/brosuri" },
+    { key: "header.company", href: "/companie" },
+    { key: "header.contact", href: "/contact" },
+    { key: "header.careers", href: "/cariere" },
+    { key: "header.used", href: "https://buyback22.ro/", target: "_blank" },
   ];
 
   return (
@@ -66,12 +66,12 @@ const Header = () => {
           <nav className="hidden lg:flex items-center space-x-6">
             {navigation.map((item) => (
               <a
-                key={item.name}
+                key={item.key}
                 href={item.href}
                 target={item.target}
                 className="text-foreground hover:text-primary transition-smooth font-medium text-sm whitespace-nowrap"
               >
-                {item.name}
+                {t(item.key)}
               </a>
             ))}
           </nav>
@@ -97,13 +97,13 @@ const Header = () => {
             <div className="flex flex-col space-y-4">
               {navigation.map((item) => (
                 <a
-                  key={item.name}
+                  key={item.key}
                   href={item.href}
                   target={item.target}
                   className="text-foreground hover:text-primary transition-smooth font-medium py-2"
                   onClick={() => setIsMenuOpen(false)}
                 >
-                  {item.name}
+                  {t(item.key)}
                 </a>
               ))}
               <Button variant="modern" size="sm" className="mt-4 self-start">

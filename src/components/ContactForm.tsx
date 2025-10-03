@@ -11,6 +11,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { useToast } from "@/hooks/use-toast";
 import { Mail, Phone, MapPin, Send } from "lucide-react";
 import { saveFormPreferences, getFormPreferences, getCookieConsent } from "@/lib/cookies";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 // Secure validation schema
 const contactSchema = z.object({
@@ -47,6 +48,7 @@ type ContactFormData = z.infer<typeof contactSchema>;
 const ContactForm = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const { toast } = useToast();
+  const { t } = useLanguage();
 
   const form = useForm<ContactFormData>({
     resolver: zodResolver(contactSchema),
@@ -114,7 +116,7 @@ const ContactForm = () => {
       }
 
       toast({
-        title: "Mesaj trimis cu succes!",
+        title: t('contact.success'),
         description: "Vă vom contacta în cel mai scurt timp posibil.",
       });
 
@@ -135,10 +137,10 @@ const ContactForm = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold mb-6 gradient-text">
-            Contactează-ne
+            {t('contact.title')}
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Suntem aici să te ajutăm cu cele mai bune soluții pentru agricultura ta
+            {t('contact.subtitle')}
           </p>
         </div>
 
@@ -224,7 +226,7 @@ const ContactForm = () => {
                     name="name"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Nume complet *</FormLabel>
+                        <FormLabel>{t('contact.name')} *</FormLabel>
                         <FormControl>
                           <Input placeholder="Ioan Popescu" {...field} />
                         </FormControl>
@@ -239,7 +241,7 @@ const ContactForm = () => {
                       name="email"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel>Email *</FormLabel>
+                          <FormLabel>{t('contact.email')} *</FormLabel>
                           <FormControl>
                             <Input type="email" placeholder="ioan@example.com" {...field} />
                           </FormControl>
@@ -253,7 +255,7 @@ const ContactForm = () => {
                       name="phone"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel>Telefon</FormLabel>
+                          <FormLabel>{t('contact.phone')}</FormLabel>
                           <FormControl>
                             <Input placeholder="+40 721 123 456" {...field} />
                           </FormControl>
@@ -309,7 +311,7 @@ const ContactForm = () => {
                     name="message"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Mesaj *</FormLabel>
+                        <FormLabel>{t('contact.message')} *</FormLabel>
                         <FormControl>
                           <Textarea 
                             placeholder="Descrie-ne cerințele tale..."
@@ -357,7 +359,7 @@ const ContactForm = () => {
                     ) : (
                       <>
                         <Send className="w-4 h-4 mr-2" />
-                        Trimite mesajul
+                        {t('contact.send')}
                       </>
                     )}
                   </Button>

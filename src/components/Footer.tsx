@@ -1,12 +1,14 @@
 import { Button } from "@/components/ui/button";
 import { Facebook, Instagram, Youtube, Mail, Phone, MapPin } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const Footer = () => {
+  const { t } = useLanguage();
   const quickLinks = [
-    { name: "Echipamente", href: "#equipment" },
-    { name: "Servicii", href: "#services" },
-    { name: "Parteneri", href: "#partners" },
-    { name: "Contact", href: "#contact" },
+    { key: "header.equipment", href: "#equipment" },
+    { key: "header.services", href: "#services" },
+    { key: "header.partners", href: "#partners" },
+    { key: "header.contact", href: "#contact" },
   ];
 
   const services = [
@@ -52,15 +54,15 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div>
-            <h3 className="text-xl font-bold mb-6">Navigare Rapidă</h3>
+            <h3 className="text-xl font-bold mb-6">{t('footer.quick')}</h3>
             <ul className="space-y-3">
               {quickLinks.map((link) => (
-                <li key={link.name}>
+                <li key={link.key}>
                   <a
                     href={link.href}
                     className="text-white/80 hover:text-primary transition-smooth"
                   >
-                    {link.name}
+                    {t(link.key)}
                   </a>
                 </li>
               ))}
