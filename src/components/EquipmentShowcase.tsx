@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { ArrowRight, Wrench, Shield, Award } from "lucide-react";
 import equipmentImage from "@/assets/equipment-showcase.jpg";
+import constructionImage from "@/assets/construction-equipment.jpg";
 
 const EquipmentShowcase = () => {
 
@@ -61,23 +62,32 @@ const EquipmentShowcase = () => {
             </CardContent>
           </Card>
           
-          <Card className="shadow-card hover:shadow-elegant transition-smooth group animate-slide-up">
-            <CardContent className="p-8 text-center">
-              <div className="text-6xl mb-4">🌾</div>
-              <h3 className="text-2xl font-bold mb-4 text-foreground group-hover:text-primary transition-smooth">
-                Echipamente Agricole
-              </h3>
-              <p className="text-muted-foreground mb-6">
-                Echipamente pentru fân, cereale și construcții agricole de înaltă calitate
-              </p>
-              <Button 
-                variant="modern" 
-                className="w-full group"
-                onClick={() => window.location.href = '/equipment'}
-              >
-                Vezi Echipamente
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-              </Button>
+          <Card className="shadow-card hover:shadow-elegant transition-smooth group animate-slide-up overflow-hidden">
+            <CardContent className="p-0">
+              <div className="relative h-48 overflow-hidden">
+                <img 
+                  src={constructionImage} 
+                  alt="Schäffer construction equipment"
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
+              </div>
+              <div className="p-8 text-center">
+                <h3 className="text-2xl font-bold mb-4 text-foreground group-hover:text-primary transition-smooth">
+                  Echipamente Agricole
+                </h3>
+                <p className="text-muted-foreground mb-6">
+                  Echipamente pentru fân, cereale și construcții agricole de înaltă calitate
+                </p>
+                <Button 
+                  variant="modern" 
+                  className="w-full group"
+                  onClick={() => window.open('https://www.schaeffer.de/en/construction/', '_blank')}
+                >
+                  Vezi Echipamente
+                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                </Button>
+              </div>
             </CardContent>
           </Card>
         </div>
