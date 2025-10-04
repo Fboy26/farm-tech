@@ -142,14 +142,6 @@ const Incarcatoare = () => {
                           ))}
                         </div>
                       </div>
-                      
-                      <Button 
-                        variant="modern" 
-                        className="w-full"
-                        onClick={() => navigate(category.route)}
-                      >
-                        Vezi Toate Modelele
-                      </Button>
                     </div>
                   </CardContent>
                 </Card>

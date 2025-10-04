@@ -2,6 +2,7 @@ import React from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
+import romaniaMap from "@/assets/romania-locations-map.png";
 import { Card, CardContent } from "@/components/ui/card";
 import { ArrowLeft, Users, Award, Target, Heart, Globe, Zap } from "lucide-react";
 import { useNavigate } from "react-router-dom";
@@ -157,7 +158,7 @@ const Companie = () => {
               </div>
               <div className="animate-slide-up" style={{ animationDelay: '0.2s' }}>
                 <img 
-                  src="/placeholder.svg" 
+                  src={romaniaMap} 
                   alt="FARMTECH România - Locații în toată țara"
                   className="w-full rounded-lg shadow-elegant"
                 />
