@@ -52,14 +52,6 @@ const EquipmentShowcase = () => {
               <p className="text-muted-foreground mb-6">
                 {t('showcase.tractors.desc')}
               </p>
-              <Button 
-                variant="modern" 
-                className="w-full group"
-                onClick={() => window.location.href = '/tractors'}
-              >
-                {t('showcase.tractors.btn')}
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-              </Button>
             </CardContent>
           </Card>
           

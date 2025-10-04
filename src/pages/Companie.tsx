@@ -158,7 +158,7 @@ const Companie = () => {
               <div className="animate-slide-up" style={{ animationDelay: '0.2s' }}>
                 <img 
                   src="/placeholder.svg" 
-                  alt="FARMTECH România - Compania noastră"
+                  alt="FARMTECH România - Locații în toată țara"
                   className="w-full rounded-lg shadow-elegant"
                 />
               </div>
