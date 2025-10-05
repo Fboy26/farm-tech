@@ -135,33 +135,24 @@ const Incarcatoare = () => {
                         </ul>
                       </div>
 
-                      <div className="mb-6">
+                      <div className="mb-4">
                         <h4 className="font-semibold mb-2 text-foreground">Modele disponibile:</h4>
                         <div className="flex flex-wrap gap-1.5">
                           {category.models.map((model, idx) => (
-                            model.startsWith('+') ? (
-                              <a 
-                                key={idx} 
-                                href={category.url} 
-                                target="_blank" 
-                                rel="noopener noreferrer"
-                                className="inline-block"
-                              >
-                                <Badge 
-                                  variant="outline" 
-                                  className="text-xs border-border/60 hover:bg-primary/10 hover:border-primary cursor-pointer transition-smooth"
-                                >
-                                  {model}
-                                </Badge>
-                              </a>
-                            ) : (
-                              <Badge key={idx} variant="outline" className="text-xs border-border/60">
-                                {model}
-                              </Badge>
-                            )
+                            <Badge key={idx} variant="outline" className="text-xs border-border/60">
+                              {model}
+                            </Badge>
                           ))}
                         </div>
                       </div>
+                      
+                      <Button 
+                        variant="outline" 
+                        className="w-full"
+                        onClick={() => window.open(category.url, '_blank')}
+                      >
+                        Vezi Detalii
+                      </Button>
                     </div>
                   </CardContent>
                 </Card>
