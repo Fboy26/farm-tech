@@ -9,6 +9,9 @@ import Index from "./pages/Index";
 import Tractors from "./pages/Tractors";
 import Equipment from "./pages/Equipment";
 import Incarcatoare from "./pages/Incarcatoare";
+import CompactLoaders from "./pages/CompactLoaders";
+import WheelLoaders from "./pages/WheelLoaders";
+import TelescopicLoaders from "./pages/TelescopicLoaders";
 import Accesorii from "./pages/Accesorii";
 import Brosuri from "./pages/Brosuri";
 import Companie from "./pages/Companie";
@@ -35,6 +38,9 @@ const App = () => (
             <Route path="/tractors" element={<Tractors />} />
             <Route path="/equipment" element={<Equipment />} />
             <Route path="/incarcatoare" element={<Incarcatoare />} />
+            <Route path="/incarcatoare/compacte" element={<CompactLoaders />} />
+            <Route path="/incarcatoare/roti" element={<WheelLoaders />} />
+            <Route path="/incarcatoare/telescopice" element={<TelescopicLoaders />} />
             <Route path="/accesorii" element={<Accesorii />} />
             <Route path="/brosuri" element={<Brosuri />} />
             <Route path="/companie" element={<Companie />} />

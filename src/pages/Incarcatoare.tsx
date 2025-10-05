@@ -149,7 +149,7 @@ const Incarcatoare = () => {
                       <Button 
                         variant="outline" 
                         className="w-full"
-                        onClick={() => window.open(category.url, '_blank')}
+                        onClick={() => navigate(category.route)}
                       >
                         Vezi Detalii
                       </Button>
