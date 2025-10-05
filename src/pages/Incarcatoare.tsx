@@ -23,7 +23,8 @@ const Incarcatoare = () => {
       image: compactLoader,
       features: ["Manevrabilitate superioară", "Consumul redus de combustibil", "Ușor de operat"],
       models: ["2024", "2024 SLT", "2032", "2034", "+4 altele"],
-      route: "/incarcatoare/compacte"
+      route: "/incarcatoare/compacte",
+      url: "https://farmtech.ro/compact_loaders.php"
     },
     {
       title: "Încărcătoare cu Roți",
@@ -32,7 +33,8 @@ const Incarcatoare = () => {
       image: wheelLoader,
       features: ["Tracțiune pe 4 roți", "Sistem hidraulic avansat", "Cabină ergonomică"],
       models: ["4350 Z", "5650 Z", "5680 Z", "6680 Z"],
-      route: "/incarcatoare/roti"
+      route: "/incarcatoare/roti",
+      url: "https://farmtech.ro/wheel_loaders.php"
     },
     {
       title: "Încărcătoare Telescopice",
@@ -41,7 +43,8 @@ const Incarcatoare = () => {
       image: telescopicLoader, 
       features: ["Brațul telescopic extins", "Capacitate mare de ridicare", "Stabilitate maximă"],
       models: ["2345 T", "2345 T SLT", "3550 T", "3550 T SLT", "+5 altele"],
-      route: "/incarcatoare/telescopice"
+      route: "/incarcatoare/telescopice",
+      url: "https://farmtech.ro/telescopic_loaders.php"
     }
   ];
 
@@ -136,9 +139,26 @@ const Incarcatoare = () => {
                         <h4 className="font-semibold mb-2 text-foreground">Modele disponibile:</h4>
                         <div className="flex flex-wrap gap-1.5">
                           {category.models.map((model, idx) => (
-                            <Badge key={idx} variant="outline" className="text-xs border-border/60">
-                              {model}
-                            </Badge>
+                            model.startsWith('+') ? (
+                              <a 
+                                key={idx} 
+                                href={category.url} 
+                                target="_blank" 
+                                rel="noopener noreferrer"
+                                className="inline-block"
+                              >
+                                <Badge 
+                                  variant="outline" 
+                                  className="text-xs border-border/60 hover:bg-primary/10 hover:border-primary cursor-pointer transition-smooth"
+                                >
+                                  {model}
+                                </Badge>
+                              </a>
+                            ) : (
+                              <Badge key={idx} variant="outline" className="text-xs border-border/60">
+                                {model}
+                              </Badge>
+                            )
                           ))}
                         </div>
                       </div>
