@@ -4,9 +4,11 @@ import { ArrowRight, Wrench, Shield, Award } from "lucide-react";
 import equipmentImage from "@/assets/equipment-showcase.jpg";
 import constructionImage from "@/assets/construction-equipment.jpg";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useNavigate } from "react-router-dom";
 
 const EquipmentShowcase = () => {
   const { t } = useLanguage();
+  const navigate = useNavigate();
 
   return (
     <section id="equipment" className="py-20 gradient-section">
@@ -52,6 +54,14 @@ const EquipmentShowcase = () => {
               <p className="text-muted-foreground mb-6">
                 {t('showcase.tractors.desc')}
               </p>
+              <Button 
+                variant="modern" 
+                className="w-full group"
+                onClick={() => navigate('/utilaje-second-hand')}
+              >
+                {t('showcase.tractors.btn')}
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </Button>
             </CardContent>
           </Card>
           
