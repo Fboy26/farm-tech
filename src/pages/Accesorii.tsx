@@ -6,9 +6,11 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { ArrowLeft, Wrench, Package, Star } from "lucide-react";
 import { useNavigate } from "react-router-dom";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const Accesorii = () => {
   const navigate = useNavigate();
+  const { t } = useLanguage();
   
   const accessories = [
     {
@@ -78,17 +80,16 @@ const Accesorii = () => {
                 className="text-foreground hover:text-primary"
               >
                 <ArrowLeft className="w-4 h-4 mr-2" />
-                Înapoi la pagina principală
+                {t('common.back')}
               </Button>
             </div>
             
             <div className="text-center animate-fade-in">
               <h1 className="text-4xl md:text-6xl font-bold mb-6 text-foreground">
-                Accesorii și Piese de Schimb
+                {t('accessories.title')}
               </h1>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Gama completă de accesorii originale și piese de schimb pentru toate echipamentele agricole. 
-                Calitate garantată și compatibilitate perfectă.
+                {t('accessories.subtitle')}
               </p>
             </div>
           </div>
@@ -133,10 +134,10 @@ const Accesorii = () => {
           <div className="container mx-auto px-4">
             <div className="text-center mb-16 animate-fade-in">
               <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
-                De Ce Să Alegi Accesoriile Noastre?
+                {t('accessories.why.title')}
               </h2>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Oferim doar accesorii originale cu garanție completă și suport tehnic specializat.
+                {t('accessories.why.subtitle')}
               </p>
             </div>
 

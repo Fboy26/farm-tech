@@ -6,9 +6,11 @@ import romaniaMap from "@/assets/romania-locations-map.png";
 import { Card, CardContent } from "@/components/ui/card";
 import { ArrowLeft, Users, Award, Target, Heart, Globe, Zap } from "lucide-react";
 import { useNavigate } from "react-router-dom";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const Companie = () => {
   const navigate = useNavigate();
+  const { t } = useLanguage();
   
   const values = [
     {
@@ -106,17 +108,16 @@ const Companie = () => {
                 className="text-foreground hover:text-primary"
               >
                 <ArrowLeft className="w-4 h-4 mr-2" />
-                Înapoi la pagina principală
+                {t('common.back')}
               </Button>
             </div>
             
             <div className="text-center animate-fade-in">
               <h1 className="text-4xl md:text-6xl font-bold mb-6 text-foreground">
-                Despre FARMTECH România
+                {t('company.title')}
               </h1>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                De peste 29 de ani, suntem liderul în furnizarea de echipamente agricole moderne în România. 
-                Pasiunea pentru inovație și excelență ne definește fiecare zi.
+                {t('company.subtitle')}
               </p>
             </div>
           </div>

@@ -17,52 +17,49 @@ const Incarcatoare = () => {
   
   const loaderCategories = [
     {
-      title: "Încărcătoare Compacte",
+      title: t('loaders.compact.title'),
       subtitle: "2024 - 4250",
-      description: "Încărcătoare compacte pentru spații mici și manevrabilitate excelentă",
+      description: t('loaders.compact.desc'),
       image: compactLoader,
-      features: ["Manevrabilitate superioară", "Consumul redus de combustibil", "Ușor de operat"],
+      features: [t('loaders.feature1'), t('loaders.feature2'), t('loaders.feature3')],
       models: ["2024", "2024 SLT", "2032", "2034", "+4 altele"],
-      route: "/incarcatoare/compacte",
-      url: "https://farmtech.ro/compact_loaders.php"
+      route: "/incarcatoare/compacte"
     },
     {
-      title: "Încărcătoare cu Roți",
+      title: t('loaders.wheel.title'),
       subtitle: "4350 Z - 6680 Z", 
-      description: "Încărcătoare articulate cu roți pentru aplicații agricole intensive",
+      description: t('loaders.wheel.desc'),
       image: wheelLoader,
-      features: ["Tracțiune pe 4 roți", "Sistem hidraulic avansat", "Cabină ergonomică"],
+      features: [t('loaders.feature4'), t('loaders.feature5'), t('loaders.feature6')],
       models: ["4350 Z", "5650 Z", "5680 Z", "6680 Z"],
-      route: "/incarcatoare/roti",
-      url: "https://farmtech.ro/wheel_loaders.php"
+      route: "/incarcatoare/roti"
     },
     {
-      title: "Încărcătoare Telescopice",
+      title: t('loaders.telescopic.title'),
       subtitle: "2345 T - 9660 T",
-      description: "Încărcătoare telescopice pentru înălțimi mari și încărcări grele",
+      description: t('loaders.telescopic.desc'),
       image: telescopicLoader, 
-      features: ["Brațul telescopic extins", "Capacitate mare de ridicare", "Stabilitate maximă"],
+      features: [t('loaders.feature7'), t('loaders.feature8'), t('loaders.feature9')],
       models: ["2345 T", "2345 T SLT", "3550 T", "3550 T SLT", "+5 altele"],
-      route: "/incarcatoare/telescopice",
-      url: "https://farmtech.ro/telescopic_loaders.php"
+      route: "/incarcatoare/telescopice"
     }
   ];
 
   const services = [
     {
       icon: Settings,
-      title: "Service Specializat",
-      description: "Mentenanță și reparații efectuate de tehnicieni autorizați"
+      title: t('loaders.service.title'),
+      description: t('loaders.service.desc')
     },
     {
       icon: Zap,
-      title: "Performanță Optimă",
-      description: "Echipamente testate pentru performanțe superioare în orice condiții"
+      title: t('loaders.performance.title'),
+      description: t('loaders.performance.desc')
     },
     {
       icon: Shield,
-      title: "Garanție Extinsă",
-      description: "Protecție completă cu garanție extinsă pentru toate modelele"
+      title: t('loaders.warranty.title'),
+      description: t('loaders.warranty.desc')
     }
   ];
 
@@ -70,7 +67,6 @@ const Incarcatoare = () => {
     <div className="min-h-screen bg-background">
       <Header />
       <main className="pt-20">
-        {/* Hero Section */}
         <section className="py-20 gradient-section">
           <div className="container mx-auto px-4">
             <div className="flex items-center gap-4 mb-8">
@@ -80,23 +76,21 @@ const Incarcatoare = () => {
                 className="text-foreground hover:text-primary"
               >
                 <ArrowLeft className="w-4 h-4 mr-2" />
-                Înapoi la pagina principală
+                {t('common.back')}
               </Button>
             </div>
             
             <div className="text-center animate-fade-in">
               <h1 className="text-4xl md:text-6xl font-bold mb-6 text-foreground">
-                Încărcătoare Profesionale
+                {t('loaders.title')}
               </h1>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Descoperă gama completă de încărcătoare SCHÄFFER - tehnologie germană de înaltă calitate 
-                pentru toate nevoile agricole și de construcții.
+                {t('loaders.subtitle')}
               </p>
             </div>
           </div>
         </section>
 
-        {/* Loader Categories */}
         <section className="py-20">
           <div className="container mx-auto px-4">
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
@@ -124,7 +118,7 @@ const Incarcatoare = () => {
                       </p>
 
                       <div className="mb-4">
-                        <h4 className="font-semibold mb-2 text-foreground">Caracteristici:</h4>
+                        <h4 className="font-semibold mb-2 text-foreground">{t('common.features')}</h4>
                         <ul className="space-y-1">
                           {category.features.map((feature, idx) => (
                             <li key={idx} className="text-sm text-muted-foreground flex items-center">
@@ -136,7 +130,7 @@ const Incarcatoare = () => {
                       </div>
 
                       <div className="mb-4">
-                        <h4 className="font-semibold mb-2 text-foreground">Modele disponibile:</h4>
+                        <h4 className="font-semibold mb-2 text-foreground">{t('common.available_models')}</h4>
                         <div className="flex flex-wrap gap-1.5">
                           {category.models.map((model, idx) => (
                             <Badge key={idx} variant="outline" className="text-xs border-border/60">
@@ -151,7 +145,7 @@ const Incarcatoare = () => {
                         className="w-full"
                         onClick={() => navigate(category.route)}
                       >
-                        Vezi Detalii
+                        {t('common.view_details')}
                       </Button>
                     </div>
                   </CardContent>
@@ -161,15 +155,14 @@ const Incarcatoare = () => {
           </div>
         </section>
 
-        {/* Services Section */}
         <section className="py-20 bg-muted/30">
           <div className="container mx-auto px-4">
             <div className="text-center mb-16 animate-fade-in">
               <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
-                Serviciile Noastre
+                {t('loaders.services_title')}
               </h2>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Oferim servicii complete pentru toate încărcătoarele, de la consultanță la întreținere și reparații specializate.
+                {t('loaders.services_subtitle')}
               </p>
             </div>
 
@@ -187,14 +180,13 @@ const Incarcatoare = () => {
           </div>
         </section>
 
-        {/* Contact CTA */}
         <section className="py-20 gradient-section">
           <div className="container mx-auto px-4 text-center">
             <h2 className="text-3xl font-bold mb-6 text-foreground">
-              Ai nevoie de încărcătoare profesionale?
+              {t('loaders.cta.title')}
             </h2>
             <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
-              Contactează-ne pentru consultanță gratuită și oferte personalizate pentru toate nevoile tale.
+              {t('loaders.cta.subtitle')}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button 
@@ -202,14 +194,14 @@ const Incarcatoare = () => {
                 size="lg"
                 onClick={() => navigate('/contact')}
               >
-                Contactează-ne
+                {t('common.contact')}
               </Button>
               <Button 
                 variant="outline" 
                 size="lg"
                 onClick={() => window.open('tel:+40123456789')}
               >
-                Sună Acum
+                {t('common.call_now')}
               </Button>
             </div>
           </div>

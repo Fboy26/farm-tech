@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { ArrowLeft, Download, FileText, Eye } from "lucide-react";
 import { useNavigate } from "react-router-dom";
+import { useLanguage } from "@/contexts/LanguageContext";
 import compactLoader from "@/assets/multiuse-loader.jpg";
 import wheelLoader from "@/assets/wheel-loader.jpg";
 import telescopicLoader from "@/assets/telescopic-loader.jpg";
@@ -16,6 +17,7 @@ import caseIH from "@/assets/case-ih-mx270.jpg";
 
 const Brosuri = () => {
   const navigate = useNavigate();
+  const { t } = useLanguage();
   
   const brochures = [
     {
@@ -111,17 +113,16 @@ const Brosuri = () => {
                 className="text-foreground hover:text-primary"
               >
                 <ArrowLeft className="w-4 h-4 mr-2" />
-                Înapoi la pagina principală
+                {t('common.back')}
               </Button>
             </div>
             
             <div className="text-center animate-fade-in">
               <h1 className="text-4xl md:text-6xl font-bold mb-6 text-foreground">
-                Broșuri și Documentație Tehnică
+                {t('brochures.title')}
               </h1>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Descarcă documentația completă pentru toate echipamentele noastre. 
-                Specificații tehnice, ghiduri de utilizare și manuale de întreținere.
+                {t('brochures.subtitle')}
               </p>
             </div>
           </div>
