@@ -2,9 +2,11 @@ import { Card } from "@/components/ui/card";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useNavigate } from "react-router-dom";
 
 const UsedEquipment = () => {
   const { t } = useLanguage();
+  const navigate = useNavigate();
   const equipment = [
     {
       image: "/src/assets/multiuse-loader.jpg",
@@ -105,7 +107,7 @@ const UsedEquipment = () => {
             size="lg"
             variant="premium"
             className="group"
-            onClick={() => window.open('https://buyback22.ro/', '_blank')}
+            onClick={() => navigate('/utilaje-second-hand')}
           >
             {t('used.btn')}
             <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />

@@ -12,6 +12,7 @@ import Incarcatoare from "./pages/Incarcatoare";
 import CompactLoaders from "./pages/CompactLoaders";
 import WheelLoaders from "./pages/WheelLoaders";
 import TelescopicLoaders from "./pages/TelescopicLoaders";
+import UsedEquipmentPage from "./pages/UsedEquipmentPage";
 import Accesorii from "./pages/Accesorii";
 import Brosuri from "./pages/Brosuri";
 import Companie from "./pages/Companie";
@@ -41,6 +42,7 @@ const App = () => (
             <Route path="/incarcatoare/compacte" element={<CompactLoaders />} />
             <Route path="/incarcatoare/roti" element={<WheelLoaders />} />
             <Route path="/incarcatoare/telescopice" element={<TelescopicLoaders />} />
+            <Route path="/utilaje-second-hand" element={<UsedEquipmentPage />} />
             <Route path="/accesorii" element={<Accesorii />} />
             <Route path="/brosuri" element={<Brosuri />} />
             <Route path="/companie" element={<Companie />} />

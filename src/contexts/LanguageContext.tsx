@@ -121,7 +121,24 @@ const translations = {
     'tractors.interested.title': 'Interesat de un tractor?',
     'tractors.interested.subtitle': 'Contactează-ne pentru mai multe informații, programări pentru vizionare sau negocieri de preț.',
     'tractors.contact': 'Contactează-ne',
-    'tractors.call': 'Sună acum: +40 123 456 789'
+    'tractors.call': 'Sună acum: +40 123 456 789',
+    
+    // Used Equipment Page
+    'usedpage.title': 'Utilaje Second Hand',
+    'usedpage.subtitle': 'Tractoare verificate și recondiționare cu prețuri competitive și garanție',
+    'usedpage.back': 'Înapoi la pagina principală',
+    'usedpage.year': 'An fabricație',
+    'usedpage.hours': 'Ore de funcționare',
+    'usedpage.perfect': 'Stare perfectă de funcționare',
+    'usedpage.feature1': 'Service complet efectuat',
+    'usedpage.feature2': 'Garanție inclusă',
+    'usedpage.feature3': 'Documentație la zi',
+    'usedpage.feature4': 'Verificat de specialiști',
+    'usedpage.contact_btn': 'Solicită Informații',
+    'usedpage.interested_title': 'Interesat de un utilaj?',
+    'usedpage.interested_subtitle': 'Contactează-ne pentru mai multe informații, programări pentru vizionare sau negocieri de preț.',
+    'usedpage.call': 'Sună acum: +40 123 456 789',
+    'usedpage.email': 'Trimite Email'
   },
   EN: {
     // Header
@@ -235,7 +252,24 @@ const translations = {
     'tractors.interested.title': 'Interested in a tractor?',
     'tractors.interested.subtitle': 'Contact us for more information, viewing appointments or price negotiations.',
     'tractors.contact': 'Contact Us',
-    'tractors.call': 'Call now: +40 123 456 789'
+    'tractors.call': 'Call now: +40 123 456 789',
+    
+    // Used Equipment Page
+    'usedpage.title': 'Used Equipment',
+    'usedpage.subtitle': 'Verified and reconditioned tractors with competitive prices and warranty',
+    'usedpage.back': 'Back to main page',
+    'usedpage.year': 'Year of manufacture',
+    'usedpage.hours': 'Operating hours',
+    'usedpage.perfect': 'Perfect working condition',
+    'usedpage.feature1': 'Full service completed',
+    'usedpage.feature2': 'Warranty included',
+    'usedpage.feature3': 'Up-to-date documentation',
+    'usedpage.feature4': 'Verified by specialists',
+    'usedpage.contact_btn': 'Request Information',
+    'usedpage.interested_title': 'Interested in equipment?',
+    'usedpage.interested_subtitle': 'Contact us for more information, viewing appointments or price negotiations.',
+    'usedpage.call': 'Call now: +40 123 456 789',
+    'usedpage.email': 'Send Email'
   }
 };
 
