@@ -209,14 +209,6 @@ const Cariere = () => {
     }
   ];
 
-  const values = [
-    "Pasiunea pentru excelență în tot ce facem",
-    "Respectul și aprecierea pentru fiecare membru al echipei",
-    "Inovația continuă și deschiderea către nou",
-    "Integritatea și transparența în toate relațiile",
-    "Dezvoltarea sustenabilă și responsabilitatea socială"
-  ];
-
   return (
     <div className="min-h-screen bg-background">
       <Header />
@@ -350,39 +342,6 @@ const Cariere = () => {
                   </CardContent>
                 </Card>
               ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Company Culture */}
-        <section className="py-20">
-          <div className="container mx-auto px-4">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-              <div className="animate-slide-up">
-                <h2 className="text-4xl font-bold mb-6 text-foreground">
-                  Cultura Noastră Organizațională
-                </h2>
-                <p className="text-muted-foreground mb-6 text-lg">
-                  La FARMTECH România, credem că succesul vine din oameni pasionați care lucrează împreună 
-                  pentru obiective comune. Cultura noastră se bazează pe respect mutual, inovație continuă 
-                  și excelență în tot ce facem.
-                </p>
-                <div className="space-y-3">
-                  {values.map((value, index) => (
-                    <div key={index} className="flex items-start">
-                      <div className="w-2 h-2 bg-primary rounded-full mr-3 mt-3 flex-shrink-0" />
-                      <p className="text-muted-foreground">{value}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-              <div className="animate-slide-up" style={{ animationDelay: '0.2s' }}>
-                <img 
-                  src="/placeholder.svg" 
-                  alt="Echipa FARMTECH România"
-                  className="w-full rounded-lg shadow-elegant"
-                />
-              </div>
             </div>
           </div>
         </section>
