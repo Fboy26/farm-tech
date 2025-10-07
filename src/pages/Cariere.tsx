@@ -6,9 +6,11 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { ArrowLeft, MapPin, Clock, Users, TrendingUp, Heart, Briefcase } from "lucide-react";
 import { useNavigate } from "react-router-dom";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const Cariere = () => {
   const navigate = useNavigate();
+  const { t } = useLanguage();
   
   const jobs = [
     {
@@ -189,23 +191,23 @@ const Cariere = () => {
   const benefits = [
     {
       icon: TrendingUp,
-      title: "Dezvoltare Profesională",
-      description: "Cursuri de specializare, certificări internaționale și oportunități de avansare rapidă"
+      title: t('careers.benefit1.title'),
+      description: t('careers.benefit1.desc')
     },
     {
       icon: Heart,
-      title: "Pachet de Beneficii",
-      description: "Asigurare medicală, tichete de masă, bonusuri de performanță și zile libere suplimentare"
+      title: t('careers.benefit2.title'),
+      description: t('careers.benefit2.desc')
     },
     {
       icon: Users,
-      title: "Echipă Unită",
-      description: "Lucrezi alături de profesioniști pasionați într-un mediu colaborativ și prietenos"
+      title: t('careers.benefit3.title'),
+      description: t('careers.benefit3.desc')
     },
     {
       icon: Briefcase,
-      title: "Tehnologie de Vârf",
-      description: "Acces la cele mai moderne echipamente și tehnologii din industrie"
+      title: t('careers.benefit4.title'),
+      description: t('careers.benefit4.desc')
     }
   ];
 
@@ -223,16 +225,16 @@ const Cariere = () => {
                 className="text-foreground hover:text-primary"
               >
                 <ArrowLeft className="w-4 h-4 mr-2" />
-                Înapoi la pagina principală
+                {t('careers.back')}
               </Button>
             </div>
             
             <div className="text-center animate-fade-in">
               <h1 className="text-4xl md:text-6xl font-bold mb-6 text-foreground">
-                Cariere
+                {t('careers.title')}
               </h1>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Dacă îți dorești o carieră de succes la FARM TECH SRL, primul pas este să ne trimiți CV-ul la adresa <strong>cv@farmtech.ro</strong>
+                {t('careers.subtitle')} <strong>cv@farmtech.ro</strong>
               </p>
             </div>
           </div>
@@ -243,10 +245,10 @@ const Cariere = () => {
           <div className="container mx-auto px-4">
             <div className="text-center mb-16 animate-fade-in">
               <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
-                Pozițiile Deschise
+                {t('careers.openings.title')}
               </h2>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Explorează oportunitățile de carieră disponibile și găsește poziția perfectă pentru tine.
+                {t('careers.openings.subtitle')}
               </p>
             </div>
 
@@ -273,7 +275,7 @@ const Cariere = () => {
                         </div>
                       </div>
                       <Button variant="modern">
-                        Aplică Acum
+                        {t('careers.apply')}
                       </Button>
                     </div>
                   </CardHeader>
@@ -284,7 +286,7 @@ const Cariere = () => {
                     
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                       <div>
-                        <h4 className="font-semibold mb-3 text-foreground">Cerințe:</h4>
+                        <h4 className="font-semibold mb-3 text-foreground">{t('careers.requirements')}</h4>
                         <ul className="space-y-2">
                           {job.requirements.map((req, idx) => (
                             <li key={idx} className="text-sm text-muted-foreground flex items-start">
@@ -296,7 +298,7 @@ const Cariere = () => {
                       </div>
                       
                       <div>
-                        <h4 className="font-semibold mb-3 text-foreground">Beneficii:</h4>
+                        <h4 className="font-semibold mb-3 text-foreground">{t('careers.benefits')}</h4>
                         <ul className="space-y-2">
                           {job.benefits.map((benefit, idx) => (
                             <li key={idx} className="text-sm text-muted-foreground flex items-start">
@@ -319,10 +321,10 @@ const Cariere = () => {
           <div className="container mx-auto px-4">
             <div className="text-center mb-16 animate-fade-in">
               <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
-                De Ce FARMTECH România?
+                {t('careers.why.title')}
               </h2>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Descoperă avantajele de a fi parte din echipa noastră de profesioniști dedicați.
+                {t('careers.why.subtitle')}
               </p>
             </div>
 
@@ -351,19 +353,19 @@ const Cariere = () => {
           <div className="container mx-auto px-4">
             <div className="text-center mb-16 animate-fade-in">
               <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
-                Procesul de Aplicare
+                {t('careers.process.title')}
               </h2>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Pasii simpli pentru a te alătura echipei FARMTECH România.
+                {t('careers.process.subtitle')}
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
               {[
-                { step: "1", title: "Aplică Online", description: "Trimite CV-ul și scrisoarea de intenție pentru poziția dorită" },
-                { step: "2", title: "Evaluare Dosare", description: "Echipa HR evaluează aplicațiile și selectează candidații potriviți" },
-                { step: "3", title: "Interviu", description: "Discuție cu managerii de departament despre experiență și obiective" },
-                { step: "4", title: "Decizie", description: "Comunicarea rezultatului și, pentru candidații selectați, începerea colaborării" }
+                { step: "1", title: t('careers.process.step1'), description: t('careers.process.step1.desc') },
+                { step: "2", title: t('careers.process.step2'), description: t('careers.process.step2.desc') },
+                { step: "3", title: t('careers.process.step3'), description: t('careers.process.step3.desc') },
+                { step: "4", title: t('careers.process.step4'), description: t('careers.process.step4.desc') }
               ].map((phase, index) => (
                 <Card key={phase.step} className="shadow-card hover:shadow-elegant transition-smooth animate-slide-up text-center" style={{ animationDelay: `${index * 0.1}s` }}>
                   <CardContent className="p-6">
@@ -387,10 +389,10 @@ const Cariere = () => {
         <section className="py-20 gradient-section">
           <div className="container mx-auto px-4 text-center">
             <h2 className="text-3xl font-bold mb-6 text-foreground">
-              Ești gata să îți începi cariera cu noi?
+              {t('careers.cta.title')}
             </h2>
             <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
-              Nu vezi o poziție potrivită acum? Trimite-ne CV-ul tău și te vom contacta când se va deschide o oportunitate care ți se potrivește.
+              {t('careers.cta.subtitle')}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button 
@@ -398,7 +400,7 @@ const Cariere = () => {
                 size="lg"
                 onClick={() => navigate('/contact')}
               >
-                Trimite CV-ul Tău
+                {t('careers.cta.send')}
               </Button>
               <Button 
                 variant="outline" 
