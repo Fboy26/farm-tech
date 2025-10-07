@@ -2,10 +2,17 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X, Phone, Mail } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useLocation } from "react-router-dom";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const { language, setLanguage, t } = useLanguage();
+  const location = useLocation();
+
+  const isActive = (href: string) => {
+    if (href === "/") return location.pathname === "/";
+    return location.pathname.startsWith(href);
+  };
 
   const navigation = [
     { key: "header.home", href: "/" },
@@ -69,7 +76,11 @@ const Header = () => {
                 key={item.key}
                 href={item.href}
                 target={item.target}
-                className="text-foreground hover:text-primary transition-smooth font-medium text-sm whitespace-nowrap"
+                className={`text-foreground hover:text-primary transition-smooth font-medium text-sm whitespace-nowrap px-4 py-2 rounded-md ${
+                  isActive(item.href) && !item.target
+                    ? 'bg-primary text-primary-foreground'
+                    : 'hover:bg-accent'
+                }`}
               >
                 {t(item.key)}
               </a>
@@ -96,7 +107,11 @@ const Header = () => {
                   key={item.key}
                   href={item.href}
                   target={item.target}
-                  className="text-foreground hover:text-primary transition-smooth font-medium py-2"
+                  className={`text-foreground hover:text-primary transition-smooth font-medium py-2 px-4 rounded-md ${
+                    isActive(item.href) && !item.target
+                      ? 'bg-primary text-primary-foreground'
+                      : 'hover:bg-accent'
+                  }`}
                   onClick={() => setIsMenuOpen(false)}
                 >
                   {t(item.key)}
