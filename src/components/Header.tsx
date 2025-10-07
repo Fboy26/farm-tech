@@ -77,10 +77,6 @@ const Header = () => {
           </nav>
 
           <div className="flex items-center space-x-4">
-            <Button variant="modern" size="sm" className="hidden md:flex">
-              {t('header.quote')}
-            </Button>
-            
             {/* Mobile menu button */}
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
@@ -106,9 +102,6 @@ const Header = () => {
                   {t(item.key)}
                 </a>
               ))}
-              <Button variant="modern" size="sm" className="mt-4 self-start">
-                {t('header.quote')}
-              </Button>
             </div>
           </nav>
         )}
