@@ -12,63 +12,176 @@ const Cariere = () => {
   
   const jobs = [
     {
-      title: "Tehnician Service Echipamente Agricole", 
+      title: "AREA SALES MANAGER (ASM)",
+      department: "Vânzări",
+      location: "România",
+      type: "Full-time",
+      experience: "Min. 1 an",
+      description: "Ești o persoană comunicativă, ai entuziasm, spirit de echipă și inițiativă? Ești mândru de rezultatele obținute împreună cu echipele pe care le-ai coordonat până acum? Îți place să te asiguri de realizarea obiectivelor stabilite de companie împreună cu echipa pe care o conduci?",
+      requirements: [
+        "Studii superioare (în domeniul agricol sau tehnic constituie avantaj)",
+        "Experiență într-o poziție similară minim 1 an",
+        "Spirit de inițiativă și cooperare, de lucru în echipă",
+        "Capacitate de analiză și sinteză",
+        "Disponibilitate la program de lucru prelungit",
+        "Disponibilitate de deplasare la clienții în zona de activitate",
+        "Cunoștințe bune de limbă engleză (cunoașterea limbii germane constituie avantaj)",
+        "Posesor permis de conducere categoria B"
+      ],
+      benefits: [
+        "Salariu motivant și bonusuri de performanță",
+        "Autoturism de serviciu (poate fi folosit și în interes personal)",
+        "Training de specialitate în țară și în țările firmelor partenere"
+      ]
+    },
+    {
+      title: "REPREZENTANT VÂNZĂRI",
+      department: "Comercial",
+      location: "România",
+      type: "Full-time",
+      experience: "Experiență în vânzări - avantaj",
+      description: "De la emiterea ofertei inițiale pentru vânzarea de utilaje agricole și până la plata integrală a lor, vei fi imaginea companiei și ne bazăm pe tine să oferim cele mai bune servicii clienților. Postul presupune activități de consultanță și vânzare directă la client.",
+      requirements: [
+        "Studii superioare (în domeniul agricol sau tehnic constituie avantaj)",
+        "Experiență într-o poziție similară – reprezintă un avantaj",
+        "Orientare către client",
+        "Spirit de inițiativă și cooperare, de lucru în echipă",
+        "Disponibilitate de deplasare la clienții în zona de activitate",
+        "Cunoașterea limbii engleze sau germane constituie avantaj",
+        "Permis de conducere auto categoria B"
+      ],
+      benefits: [
+        "Salariu motivant și bonusuri de performanță",
+        "Lucrul într-o echipă de profesioniști, dinamică și bine pregătită",
+        "Laptop și mașină de serviciu",
+        "Training de specialitate în țară și în Germania la firmele partenere"
+      ]
+    },
+    {
+      title: "ASISTENT MANAGER GENERAL",
+      department: "Management",
+      location: "România",
+      type: "Full-time",
+      experience: "Experiență similară - avantaj",
+      description: "Postul presupune activități de suport acordate Managerului general. Comunicarea trebuie să fie atuul tău principal în contextul în care vei fi un reper important de contact între manageri, angajați și clienți.",
+      requirements: [
+        "Studii superioare (domeniul agricol constituie avantaj)",
+        "Experiență într-o poziție similară – reprezintă un avantaj",
+        "Bună cunoaștere a limbii engleze",
+        "Bune cunoștințe de operare a calculatorului (Word și Excel)",
+        "Abilități de organizare și prioritizare",
+        "Excelente abilități de comunicare și muncă în echipă",
+        "Persoană ambițioasă, creativă, proactivă"
+      ],
+      benefits: [
+        "Salariu motivant",
+        "Training de specialitate",
+        "Echipă mare și tânără care te așteaptă cu brațele deschise",
+        "Echipamente de lucru noi și facilități excelente"
+      ]
+    },
+    {
+      title: "MECANIC",
       department: "Service",
-      location: "București",
+      location: "România",
       type: "Full-time",
-      experience: "2-5 ani",
-      description: "Căutăm un tehnician experimentat pentru diagnoza, repararea și întreținerea echipamentelor agricole. Experiența cu motoare diesel și sisteme hidraulice este esențială.",
+      experience: "Experiență în reparații utilaje agricole",
+      description: "Postul presupune activități specifice la utilajele agricole comercializate de firma noastră: demonstrații de funcționare a utilajelor la sediul clientului; punere în funcțiune, reviziile tehnice și reparațiile ulterioare a utilajelor.",
       requirements: [
-        "Diplomă în mecanică/electronică sau echivalent",
-        "Experiență în repararea utilajelor agricole",
-        "Cunoștințe sisteme hidraulice și electrice",
-        "Permis de conducere categoria B"
+        "Studii tehnice (Mecanică, Mecanică Agricolă, Agronomie sau Electromecanică)",
+        "Experiență în reparații de utilaje agricole sau tractoare",
+        "Interes pentru echipamentele agricole",
+        "Spirit de inițiativă și cooperare",
+        "Disponibilitate de deplasare la clienții care solicită reparații",
+        "Permis de conducere categ. B"
       ],
       benefits: [
-        "Salariu competitiv + bonusuri",
-        "Asigurare medicală privată",
-        "Cursuri de specializare",
-        "Mașină de serviciu"
+        "Salariu motivant și bonusuri de performanță",
+        "Lucrul într-o echipă de profesioniști cu scule de lucru de ultimă generație",
+        "Laptop și mașină de serviciu",
+        "Training de specialitate în țară și în Germania la firmele partenere"
       ]
     },
     {
-      title: "Consultant Vânzări Echipamente",
-      department: "Comercial", 
-      location: "Cluj-Napoca",
+      title: "SECRETARĂ RECEPȚIE",
+      department: "Administrativ",
+      location: "România",
       type: "Full-time",
-      experience: "1-3 ani",
-      description: "Poziție pentru o persoană motivată să dezvolte relații cu clienții și să ofere soluții tehnice personalizate pentru echipamente agricole.",
+      experience: "Experiență similară - avantaj",
+      description: "Postul presupune activități de suport acordat departamentului Vânzări.",
       requirements: [
-        "Studii superioare (preferabil tehnică/agricolă)",
-        "Experiență în vânzări B2B",
-        "Cunoștințe de agricultură/mecanizație",
-        "Abilități excelente de comunicare"
+        "Studii medii (studii superioare reprezintă un avantaj)",
+        "Experiență într-o poziție similară – reprezintă un avantaj",
+        "Orientare către client",
+        "Cunoașterea limbii engleze sau germane constituie avantaj",
+        "Bune cunoștințe de operare a calculatorului (Word și Excel)"
       ],
       benefits: [
-        "Salariu de bază + comisioane atractive",
-        "Plan de bonusuri anuale",
-        "Training specializat",
-        "Oportunități de avansare"
+        "Salariu motivant",
+        "Lucrul într-o echipă de profesioniști, dinamică și bine pregătită",
+        "Training de specialitate"
       ]
     },
     {
-      title: "Inginer Proiectare Soluții Tehnice",
-      department: "Tehnică",
-      location: "Timișoara", 
+      title: "ASISTENT VÂNZĂRI",
+      department: "Vânzări",
+      location: "România",
       type: "Full-time",
-      experience: "3-7 ani",
-      description: "Responsabil pentru proiectarea și dezvoltarea de soluții tehnice personalizate pentru clienți, adaptarea echipamentelor la cerințe specifice.",
+      experience: "Experiență similară - avantaj",
+      description: "Postul presupune activități de suport acordat către Area Sales Manager și Reprezentantul de vânzări, precum și de gestionare a ofertelor și a contractelor de vânzări.",
       requirements: [
-        "Diplomă de inginer mecanic/agricol",
-        "Experiență în proiectare CAD",
-        "Cunoștințe avansate sisteme hidraulice",
-        "Creativitate și gândire analitică"
+        "Studii medii (domeniul agricol, constituie avantaj)",
+        "Experiență într-o poziție similară – reprezintă un avantaj",
+        "Orientare către client",
+        "Cunoașterea limbii engleze sau germane constituie avantaj",
+        "Bune cunoștințe de operare a calculatorului (pachet Office)"
       ],
       benefits: [
-        "Salariu foarte competitiv",
-        "Proiecte internaționale",
-        "Echipamente moderne de lucru",
-        "Dezvoltare profesională continuă"
+        "Salariu motivant și bonusuri de performanță",
+        "Lucrul într-o echipă de profesioniști, dinamică și bine pregătită",
+        "Training de specialitate"
+      ]
+    },
+    {
+      title: "COORDONATOR / SPECIALIST ACHIZIȚII",
+      department: "Achiziții",
+      location: "România",
+      type: "Full-time",
+      experience: "Min. 1 an experiență în achiziții",
+      description: "Asigurarea achizițiilor de piese de schimb pentru mașinile și utilajele comercializate de compania noastră.",
+      requirements: [
+        "Minim 1 an experiență în domeniul de achiziții",
+        "Cunoștințe bune de limba engleză",
+        "Cunoștințe de limba germană - reprezintă avantaj",
+        "Cunoștințe foarte bune în domeniul pachetului MS-Office",
+        "Persoană organizată, cu bune abilități de prioritizare",
+        "Capacitate de a respecta termenele limită și de a acorda atenție către detalii"
+      ],
+      benefits: [
+        "Salariu motivant",
+        "Transportul asigurat",
+        "Lucrul într-o echipă de profesioniști, dinamică și bine pregătită"
+      ]
+    },
+    {
+      title: "CONTABIL JUNIOR",
+      department: "Financiar-Contabil",
+      location: "România",
+      type: "Full-time",
+      experience: "Min. 1 an experiență în contabilitate",
+      description: "Asigurarea evidenței contabile conform normelor profesionale.",
+      requirements: [
+        "Minim 1 an experiență în domeniul financiar-contabil",
+        "Cunoștințe de contabilitate și de legislație contabilă",
+        "Abilități foarte bune de operare pe calculator – pachetul Microsoft Office, programe de contabilitate",
+        "Limba engleză - nivel mediu",
+        "Persoană organizată, cu bune abilități de prioritizare",
+        "Capacitate de a respecta termenele limită și de a acorda atenție către detalii"
+      ],
+      benefits: [
+        "Salariu motivant",
+        "Transportul asigurat",
+        "Lucrul într-o echipă de profesioniști, dinamică și bine pregătită"
       ]
     }
   ];
@@ -124,11 +237,10 @@ const Cariere = () => {
             
             <div className="text-center animate-fade-in">
               <h1 className="text-4xl md:text-6xl font-bold mb-6 text-foreground">
-                Cariere FARMTECH România
+                Cariere
               </h1>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Alătură-te echipei de profesioniști care transformă agricultura românească prin tehnologie și inovație. 
-                Descoperă o carieră plină de provocări și oportunități de dezvoltare.
+                Dacă îți dorești o carieră de succes la FARM TECH SRL, primul pas este să ne trimiți CV-ul la adresa <strong>cv@farmtech.ro</strong>
               </p>
             </div>
           </div>
@@ -332,9 +444,9 @@ const Cariere = () => {
               <Button 
                 variant="outline" 
                 size="lg"
-                onClick={() => window.open('mailto:cariere@farmtech.ro')}
+                onClick={() => window.open('mailto:cv@farmtech.ro')}
               >
-                📧 cariere@farmtech.ro
+                📧 cv@farmtech.ro
               </Button>
             </div>
           </div>
