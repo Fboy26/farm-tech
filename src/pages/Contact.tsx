@@ -6,6 +6,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   MapPin, 
   Phone, 
@@ -19,100 +20,101 @@ import {
 } from "lucide-react";
 
 const Contact = () => {
+  const { t } = useLanguage();
   const contactMethods = [
     {
       icon: <Phone className="w-6 h-6" />,
-      title: "Telefon",
+      title: t('contact.method.phone'),
       details: ["+40 21 123 456 789", "+40 21 987 654 321"],
-      description: "Luni - Vineri: 08:00 - 18:00",
-      action: "Sună Acum"
+      description: t('contact.method.phone.desc'),
+      action: t('contact.method.phone.action')
     },
     {
       icon: <Mail className="w-6 h-6" />,
-      title: "Email",
+      title: t('contact.method.email'),
       details: ["contact@farmtech.ro", "service@farmtech.ro"],
-      description: "Răspundem în max 2 ore",
-      action: "Trimite Email"
+      description: t('contact.method.email.desc'),
+      action: t('contact.method.email.action')
     },
     {
       icon: <MessageSquare className="w-6 h-6" />,
-      title: "WhatsApp",
+      title: t('contact.method.whatsapp'),
       details: ["+40 723 456 789"],
-      description: "Chat în timp real",
-      action: "Deschide Chat"
+      description: t('contact.method.whatsapp.desc'),
+      action: t('contact.method.whatsapp.action')
     },
     {
       icon: <Calendar className="w-6 h-6" />,
-      title: "Programare", 
-      details: ["Online sau telefonic"],
-      description: "Consultanță personalizată",
-      action: "Programează"
+      title: t('contact.method.schedule'), 
+      details: [t('contact.method.schedule.details')],
+      description: t('contact.method.schedule.desc'),
+      action: t('contact.method.schedule.action')
     }
   ];
 
   const locations = [
     {
-      name: "Sediul Central București",
-      address: "Str. Agricultorilor Nr. 123, Sector 1, București",
+      name: t('contact.location.bucharest'),
+      address: t('contact.location.bucharest.address'),
       phone: "+40 21 123 456 789",
       email: "bucuresti@farmtech.ro",
-      hours: "Luni - Vineri: 08:00 - 18:00, Sâmbătă: 09:00 - 14:00",
-      services: ["Vânzări", "Service", "Showroom", "Piese de schimb"],
-      manager: "Ing. Alexandru Popescu"
+      hours: t('contact.location.bucharest.hours'),
+      services: [t('contact.service.sales'), t('contact.service.service'), t('contact.service.showroom'), t('contact.service.parts')],
+      manager: t('contact.location.bucharest.manager')
     },
     {
-      name: "Centrul Regional Cluj",
-      address: "Str. Industriei Nr. 45, Cluj-Napoca",
+      name: t('contact.location.cluj'),
+      address: t('contact.location.cluj.address'),
       phone: "+40 264 123 456",
       email: "cluj@farmtech.ro", 
-      hours: "Luni - Vineri: 08:00 - 17:00",
-      services: ["Vânzări", "Service", "Consultanță"],
-      manager: "Ing. Maria Ionescu"
+      hours: t('contact.location.cluj.hours'),
+      services: [t('contact.service.sales'), t('contact.service.service'), t('contact.service.consulting')],
+      manager: t('contact.location.cluj.manager')
     },
     {
-      name: "Centrul Regional Timișoara", 
-      address: "Calea Aradului Nr. 78, Timișoara",
+      name: t('contact.location.timisoara'), 
+      address: t('contact.location.timisoara.address'),
       phone: "+40 256 789 123",
       email: "timisoara@farmtech.ro",
-      hours: "Luni - Vineri: 08:00 - 17:00",
-      services: ["Vânzări", "Service", "Training"],
-      manager: "Ing. Gheorghe Radu"
+      hours: t('contact.location.timisoara.hours'),
+      services: [t('contact.service.sales'), t('contact.service.service'), t('contact.service.training')],
+      manager: t('contact.location.timisoara.manager')
     },
     {
-      name: "Centrul Regional Constanța",
-      address: "Șos. Națională Nr. 156, Constanța", 
+      name: t('contact.location.constanta'),
+      address: t('contact.location.constanta.address'), 
       phone: "+40 241 654 321",
       email: "constanta@farmtech.ro",
-      hours: "Luni - Vineri: 08:00 - 17:00",
-      services: ["Vânzări", "Service"],
-      manager: "Ing. Elena Marin"
+      hours: t('contact.location.constanta.hours'),
+      services: [t('contact.service.sales'), t('contact.service.service')],
+      manager: t('contact.location.constanta.manager')
     }
   ];
 
   const departments = [
     {
-      name: "Vânzări & Consultanță",
+      name: t('contact.dept.sales'),
       email: "sales@farmtech.ro",
       phone: "+40 21 123 456 789",
-      description: "Pentru informații despre produse și oferte personalizate"
+      description: t('contact.dept.sales.desc')
     },
     {
-      name: "Service & Suport Tehnic", 
+      name: t('contact.dept.service'), 
       email: "service@farmtech.ro",
       phone: "+40 21 123 456 790",
-      description: "Pentru programări service și asistență tehnică"
+      description: t('contact.dept.service.desc')
     },
     {
-      name: "Piese de Schimb",
+      name: t('contact.dept.parts'),
       email: "parts@farmtech.ro", 
       phone: "+40 21 123 456 791",
-      description: "Pentru comenzi piese originale și compatibile"
+      description: t('contact.dept.parts.desc')
     },
     {
-      name: "Financiar & Facturare",
+      name: t('contact.dept.finance'),
       email: "finance@farmtech.ro",
       phone: "+40 21 123 456 792", 
-      description: "Pentru aspecte financiare și opțiuni de plată"
+      description: t('contact.dept.finance.desc')
     }
   ];
 
@@ -126,14 +128,13 @@ const Contact = () => {
         <div className="container mx-auto px-4 relative">
           <div className="max-w-4xl mx-auto text-center animate-fade-in">
             <Badge className="mb-6 bg-primary/10 text-primary">
-              Să Vorbim
+              {t('contact.badge')}
             </Badge>
             <h1 className="text-5xl md:text-6xl font-bold mb-8 text-foreground">
-              Contactează <span className="text-primary">Experții</span>
+              {t('contact.hero.title')} <span className="text-primary">{t('contact.hero.title.highlight')}</span>
             </h1>
             <p className="text-xl text-muted-foreground leading-relaxed">
-              Echipa noastră de specialiști este gata să vă ofere consultanță profesională 
-              și să găsească soluția perfectă pentru nevoile fermei dumneavoastră.
+              {t('contact.hero.subtitle')}
             </p>
           </div>
         </div>
@@ -175,60 +176,60 @@ const Contact = () => {
               <Card className="shadow-hero">
                 <CardContent className="p-8">
                   <h2 className="text-3xl font-bold mb-6 text-foreground">
-                    Trimite-ne un <span className="text-primary">Mesaj</span>
+                    {t('contact.form.title')} <span className="text-primary">{t('contact.form.title.highlight')}</span>
                   </h2>
                   
                   <form className="space-y-6">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       <div>
                         <label className="block text-sm font-medium text-foreground mb-2">
-                          Nume *
+                          {t('contact.form.firstname')} *
                         </label>
-                        <Input placeholder="Numele dumneavoastră" />
+                        <Input placeholder={t('contact.form.firstname.placeholder')} />
                       </div>
                       <div>
                         <label className="block text-sm font-medium text-foreground mb-2">
-                          Prenume *
+                          {t('contact.form.lastname')} *
                         </label>
-                        <Input placeholder="Prenumele dumneavoastră" />
+                        <Input placeholder={t('contact.form.lastname.placeholder')} />
                       </div>
                     </div>
                     
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       <div>
                         <label className="block text-sm font-medium text-foreground mb-2">
-                          Email *
+                          {t('contact.email')} *
                         </label>
-                        <Input type="email" placeholder="email@exemplu.ro" />
+                        <Input type="email" placeholder={t('contact.form.email.placeholder')} />
                       </div>
                       <div>
                         <label className="block text-sm font-medium text-foreground mb-2">
-                          Telefon *
+                          {t('contact.phone')} *
                         </label>
-                        <Input type="tel" placeholder="+40 123 456 789" />
+                        <Input type="tel" placeholder={t('contact.form.phone.placeholder')} />
                       </div>
                     </div>
                     
                     <div>
                       <label className="block text-sm font-medium text-foreground mb-2">
-                        Compania
+                        {t('contact.form.company')}
                       </label>
-                      <Input placeholder="Numele companiei (opțional)" />
+                      <Input placeholder={t('contact.form.company.placeholder')} />
                     </div>
                     
                     <div>
                       <label className="block text-sm font-medium text-foreground mb-2">
-                        Subiect *
+                        {t('contact.form.subject')} *
                       </label>
-                      <Input placeholder="Subiectul mesajului" />
+                      <Input placeholder={t('contact.form.subject.placeholder')} />
                     </div>
                     
                     <div>
                       <label className="block text-sm font-medium text-foreground mb-2">
-                        Mesaj *
+                        {t('contact.message')} *
                       </label>
                       <Textarea 
-                        placeholder="Descrieți nevoile dumneavoastră..."
+                        placeholder={t('contact.form.message.placeholder')}
                         rows={5}
                       />
                     </div>
@@ -236,13 +237,13 @@ const Contact = () => {
                     <div className="flex items-center gap-3">
                       <input type="checkbox" id="privacy" className="rounded border-border" />
                       <label htmlFor="privacy" className="text-sm text-muted-foreground">
-                        Sunt de acord cu procesarea datelor personale conform GDPR
+                        {t('contact.form.gdpr')}
                       </label>
                     </div>
                     
                     <Button className="w-full bg-primary hover:bg-primary-hover text-primary-foreground">
                       <Send className="w-4 h-4 mr-2" />
-                      Trimite Mesajul
+                      {t('contact.form.submit')}
                     </Button>
                   </form>
                 </CardContent>
@@ -256,15 +257,15 @@ const Contact = () => {
                   <div className="h-64 bg-gradient-to-br from-primary/10 to-primary/5 rounded-t-lg flex items-center justify-center">
                     <div className="text-center">
                       <MapPin className="w-16 h-16 text-primary mx-auto mb-4" />
-                      <h3 className="text-xl font-bold text-foreground">Hartă Interactivă</h3>
-                      <p className="text-muted-foreground">Vezi toate locațiile noastre</p>
+                      <h3 className="text-xl font-bold text-foreground">{t('contact.map.title')}</h3>
+                      <p className="text-muted-foreground">{t('contact.map.subtitle')}</p>
                     </div>
                   </div>
                   <div className="p-6">
-                    <h3 className="font-bold mb-4 text-foreground">Sediul Central București</h3>
+                    <h3 className="font-bold mb-4 text-foreground">{t('contact.headquarters')}</h3>
                     <div className="space-y-2 text-sm text-muted-foreground">
-                      <p>📍 Str. Agricultorilor Nr. 123, Sector 1</p>
-                      <p>🕒 Luni - Vineri: 08:00 - 18:00</p>
+                      <p>📍 {t('contact.headquarters.address')}</p>
+                      <p>🕒 {t('contact.headquarters.hours')}</p>
                       <p>📞 +40 21 123 456 789</p>
                     </div>
                   </div>
@@ -274,15 +275,15 @@ const Contact = () => {
               <Card className="shadow-card">
                 <CardContent className="p-6">
                   <h3 className="text-xl font-bold mb-4 text-foreground">
-                    De ce să ne <span className="text-primary">Alegeți?</span>
+                    {t('contact.why.title')} <span className="text-primary">{t('contact.why.title.highlight')}</span>
                   </h3>
                   <div className="space-y-4">
                     {[
-                      "Răspuns rapid în max 2 ore",
-                      "Consultanță gratuită și personalizată", 
-                      "25+ ani experiență în domeniu",
-                      "Echipă de experți certificați",
-                      "Suport tehnic permanent"
+                      t('contact.why.benefit1'),
+                      t('contact.why.benefit2'), 
+                      t('contact.why.benefit3'),
+                      t('contact.why.benefit4'),
+                      t('contact.why.benefit5')
                     ].map((benefit, idx) => (
                       <div key={idx} className="flex items-center text-sm">
                         <CheckCircle className="w-4 h-4 mr-3 text-primary flex-shrink-0" />
@@ -301,12 +302,12 @@ const Contact = () => {
       <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16 animate-fade-in">
-            <Badge className="mb-4 bg-primary/10 text-primary">Rețeaua Națională</Badge>
+            <Badge className="mb-4 bg-primary/10 text-primary">{t('contact.locations.badge')}</Badge>
             <h2 className="text-4xl font-bold mb-6 text-foreground">
-              Locațiile <span className="text-primary">Noastre</span>
+              {t('contact.locations.title')} <span className="text-primary">{t('contact.locations.title.highlight')}</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Prezență națională cu centre specializate în toate regiunile țării
+              {t('contact.locations.subtitle')}
             </p>
           </div>
           
@@ -326,11 +327,11 @@ const Contact = () => {
                   
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
                     <div>
-                      <div className="text-sm font-medium text-foreground mb-1">Telefon</div>
+                      <div className="text-sm font-medium text-foreground mb-1">{t('contact.location.phone')}</div>
                       <div className="text-sm text-muted-foreground">{location.phone}</div>
                     </div>
                     <div>
-                      <div className="text-sm font-medium text-foreground mb-1">Email</div>
+                      <div className="text-sm font-medium text-foreground mb-1">{t('contact.location.email')}</div>
                       <div className="text-sm text-muted-foreground">{location.email}</div>
                     </div>
                   </div>
@@ -338,13 +339,13 @@ const Contact = () => {
                   <div className="mb-6">
                     <div className="text-sm font-medium text-foreground mb-2 flex items-center">
                       <Clock className="w-4 h-4 mr-2" />
-                      Program de Lucru
+                      {t('contact.location.hours')}
                     </div>
                     <div className="text-sm text-muted-foreground">{location.hours}</div>
                   </div>
                   
                   <div className="mb-6">
-                    <div className="text-sm font-medium text-foreground mb-3">Servicii Disponibile</div>
+                    <div className="text-sm font-medium text-foreground mb-3">{t('contact.location.services')}</div>
                     <div className="flex flex-wrap gap-2">
                       {location.services.map((service, idx) => (
                         <Badge key={idx} variant="secondary" className="text-xs">
@@ -356,10 +357,10 @@ const Contact = () => {
                   
                   <div className="flex items-center justify-between pt-4 border-t border-border/30">
                     <div className="text-sm text-muted-foreground">
-                      Manager: <span className="font-medium text-foreground">{location.manager}</span>
+                      {t('contact.location.manager')}: <span className="font-medium text-foreground">{location.manager}</span>
                     </div>
                     <Button variant="outline" size="sm">
-                      Contactează
+                      {t('contact.location.action')}
                     </Button>
                   </div>
                 </CardContent>
@@ -374,10 +375,10 @@ const Contact = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16 animate-fade-in">
             <h2 className="text-3xl font-bold mb-6 text-foreground">
-              Departamente <span className="text-primary">Specializate</span>
+              {t('contact.departments.title')} <span className="text-primary">{t('contact.departments.title.highlight')}</span>
             </h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              Contactați direct departamentul potrivit pentru o rezolvare rapidă
+              {t('contact.departments.subtitle')}
             </p>
           </div>
           
