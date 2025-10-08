@@ -7,10 +7,8 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
-import catTH407A from "@/assets/cat-th407a.jpg";
-import merlotP34 from "@/assets/merlot-p34.jpg";
-import johnDeere6420 from "@/assets/john-deere-6420.jpg";
-import caseIHMX270 from "@/assets/case-ih-mx270.jpg";
+import catTH407A from "@/assets/cat-th407a-new.jpg";
+import merlotP34 from "@/assets/merlot-p34-new.png";
 
 const UsedEquipmentPage = () => {
   const navigate = useNavigate();
@@ -45,36 +43,6 @@ const UsedEquipmentPage = () => {
         t('usedpage.feature1'),
         t('usedpage.feature2'),
         t('usedpage.feature4')
-      ]
-    },
-    {
-      id: 3,
-      name: "John Deere 6420",
-      brand: "John Deere",
-      image: johnDeere6420,
-      year: "2008",
-      hours: "7500 h",
-      price: "28.500 Euro + TVA",
-      condition: t('usedpage.perfect'),
-      features: [
-        t('usedpage.feature1'),
-        t('usedpage.feature2'),
-        t('usedpage.feature3')
-      ]
-    },
-    {
-      id: 4,
-      name: "Case IH MX270",
-      brand: "Case IH",
-      image: caseIHMX270,
-      year: "2010",
-      hours: "8200 h",
-      price: "32.000 Euro + TVA",
-      condition: t('usedpage.perfect'),
-      features: [
-        t('usedpage.feature1'),
-        t('usedpage.feature2'),
-        t('usedpage.feature3')
       ]
     }
   ];

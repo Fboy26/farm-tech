@@ -7,9 +7,9 @@ import { Badge } from "@/components/ui/badge";
 import { ArrowLeft, Settings, Zap, Shield } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { useLanguage } from "@/contexts/LanguageContext";
-import compactLoader from "@/assets/multiuse-loader.jpg";
-import wheelLoader from "@/assets/wheel-loader.jpg";
-import telescopicLoader from "@/assets/telescopic-loader.jpg";
+import compactLoader from "@/assets/compact-loader-nav.jpg";
+import wheelLoader from "@/assets/wheel-loader-nav.jpg";
+import telescopicLoader from "@/assets/telescopic-loader-nav.jpg";
 
 const Incarcatoare = () => {
   const navigate = useNavigate();
