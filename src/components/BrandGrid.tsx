@@ -17,67 +17,67 @@ const BrandGrid = () => {
       name: "Schaffer",
       category: t('brands.schaffer'),
       badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
-      link: "#"
+      link: "https://www.schaeffer.de/"
     },
     {
       name: "Strautmann",
       category: t('brands.strautmann'),
       badgeColor: "bg-[#2e7d32] hover:bg-[#1b5e20]",
-      link: "#"
+      link: "https://strautmann.com/"
     },
     {
       name: "Teagle",
       category: t('brands.teagle'),
       badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
-      link: "#"
+      link: "https://www.teagle.co.uk/en-us"
     },
     {
       name: "Kotte Garant",
       category: t('brands.kotte'),
       badgeColor: "bg-[#1565c0] hover:bg-[#0d47a1]",
-      link: "#"
+      link: "https://www.garant-kotte.de/"
     },
     {
       name: "Chiodi",
       category: t('brands.chiodi'),
       badgeColor: "bg-[#212121] hover:bg-[#000000]",
-      link: "#"
+      link: "https://chioda-italy.com/"
     },
     {
       name: "Goweil",
       category: t('brands.goweil'),
       badgeColor: "bg-[#1565c0] hover:bg-[#0d47a1]",
-      link: "#"
+      link: "https://www.goeweil.com/en/product-world/"
     },
     {
       name: "STP",
       category: t('brands.stp'),
       badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
-      link: "#"
+      link: "https://www.sip.si/"
     },
     {
       name: "Tehnos",
       category: t('brands.tehnos'),
       badgeColor: "bg-[#212121] hover:bg-[#000000]",
-      link: "#"
+      link: "https://www.tehnos.si/en"
     },
     {
       name: "Tuchel",
       category: t('brands.tuchel'),
       badgeColor: "bg-[#1565c0] hover:bg-[#0d47a1]",
-      link: "#"
+      link: "https://www.tuchel.com/en/company/philosophie"
     },
     {
       name: "McConnel",
       category: t('brands.mcconnel'),
       badgeColor: "bg-[#212121] hover:bg-[#000000]",
-      link: "#"
+      link: "https://www.mcconnel.com/"
     },
     {
       name: "Murska",
       category: t('brands.murska'),
       badgeColor: "bg-[#f9a825] hover:bg-[#f57f17]",
-      link: "#"
+      link: "https://murska.fi/en/"
     }
   ];
 
