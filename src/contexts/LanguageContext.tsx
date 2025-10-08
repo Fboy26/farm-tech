@@ -11,8 +11,8 @@ interface LanguageContextType {
 const translations = {
   RO: {
     // Header
-    'header.phone': '+40 123 456 789',
-    'header.email': 'contact@farmtech.ro',
+    'header.phone': '0727554554',
+    'header.email': 'office@farmtech.ro',
     'header.quote': 'Cerere Ofertă',
     'header.home': 'Acasă',
     'header.loaders': 'Încărcătoare',
@@ -365,8 +365,8 @@ const translations = {
   },
   EN: {
     // Header
-    'header.phone': '+40 123 456 789',
-    'header.email': 'contact@farmtech.ro',
+    'header.phone': '0727554554',
+    'header.email': 'office@farmtech.ro',
     'header.quote': 'Request Quote',
     'header.home': 'Home',
     'header.loaders': 'Loaders',
