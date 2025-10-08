@@ -13,6 +13,21 @@ const translations = {
     // Header
     'header.phone': '0727554554',
     'header.email': 'office@farmtech.ro',
+    
+    // Brand Partners
+    'brands.title': 'Partenerii Noștri',
+    'brands.subtitle': 'Lucrăm cu cei mai importanți producători de echipamente agricole din lume pentru a vă oferi soluțiile cele mai bune și fiabile.',
+    'brands.schaffer': 'Încărcătoare Frontale',
+    'brands.strautmann': 'Remorci Agricole',
+    'brands.teagle': 'Tocătoare și Distribuitor',
+    'brands.kotte': 'Cisterne și Tancuri',
+    'brands.chiodi': 'Echipamente Forestiere',
+    'brands.goweil': 'Balotiere',
+    'brands.stp': 'Piese de Schimb',
+    'brands.tehnos': 'Protecția Plantelor',
+    'brands.tuchel': 'Echipamente Speciale',
+    'brands.mcconnel': 'Cositori și Mulcitori',
+    'brands.murska': 'Echipamente de Procesare',
     'header.quote': 'Cerere Ofertă',
     'header.home': 'Acasă',
     'header.loaders': 'Încărcătoare',
@@ -46,11 +61,6 @@ const translations = {
     'showcase.service.desc': 'Echipă de tehnicieni specializați disponibilă 24/7',
     'showcase.warranty.title': 'Garanție Extinsă',
     'showcase.warranty.desc': 'Protecție completă pentru investiția ta',
-    
-    // Brand Partners
-    'brands.title': 'Partenerii Noștri',
-    'brands.subtitle': 'Reprezentăm cele mai prestigioase branduri',
-    'brands.desc': 'Lucrăm cu cei mai importanți producători de echipamente agricole din lume pentru a vă oferi soluțiile cele mai bune și fiabile.',
     
     // Used Equipment
     'used.title': 'Utilaje Second Hand',
@@ -367,6 +377,21 @@ const translations = {
     // Header
     'header.phone': '0727554554',
     'header.email': 'office@farmtech.ro',
+    
+    // Brand Partners
+    'brands.title': 'Our Partners',
+    'brands.subtitle': 'We work with the most important agricultural equipment manufacturers in the world to offer you the best and most reliable solutions.',
+    'brands.schaffer': 'Wheel Loaders',
+    'brands.strautmann': 'Agricultural Trailers',
+    'brands.teagle': 'Shredders and Distributors',
+    'brands.kotte': 'Tanks and Cisterns',
+    'brands.chiodi': 'Forestry Equipment',
+    'brands.goweil': 'Balers',
+    'brands.stp': 'Spare Parts',
+    'brands.tehnos': 'Plant Protection',
+    'brands.tuchel': 'Special Equipment',
+    'brands.mcconnel': 'Mowers and Mulchers',
+    'brands.murska': 'Processing Equipment',
     'header.quote': 'Request Quote',
     'header.home': 'Home',
     'header.loaders': 'Loaders',
@@ -400,11 +425,6 @@ const translations = {
     'showcase.service.desc': 'Team of specialized technicians available 24/7',
     'showcase.warranty.title': 'Extended Warranty',
     'showcase.warranty.desc': 'Complete protection for your investment',
-    
-    // Brand Partners
-    'brands.title': 'Our Partners',
-    'brands.subtitle': 'We represent the most prestigious brands',
-    'brands.desc': 'We work with the most important agricultural equipment manufacturers in the world to offer you the best and most reliable solutions.',
     
     // Used Equipment
     'used.title': 'Used Equipment',
