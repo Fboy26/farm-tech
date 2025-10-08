@@ -25,21 +25,21 @@ const Contact = () => {
     {
       icon: <Phone className="w-6 h-6" />,
       title: t('contact.method.phone'),
-      details: ["+40 21 123 456 789", "+40 21 987 654 321"],
+      details: ["0727 554 554", "0786 552 873"],
       description: t('contact.method.phone.desc'),
       action: t('contact.method.phone.action')
     },
     {
       icon: <Mail className="w-6 h-6" />,
       title: t('contact.method.email'),
-      details: ["contact@farmtech.ro", "service@farmtech.ro"],
+      details: ["office@farmtech.ro", "tehnic@farmtech.ro"],
       description: t('contact.method.email.desc'),
       action: t('contact.method.email.action')
     },
     {
       icon: <MessageSquare className="w-6 h-6" />,
       title: t('contact.method.whatsapp'),
-      details: ["+40 723 456 789"],
+      details: ["0727 554 554"],
       description: t('contact.method.whatsapp.desc'),
       action: t('contact.method.whatsapp.action')
     },
@@ -54,67 +54,85 @@ const Contact = () => {
 
   const locations = [
     {
-      name: t('contact.location.bucharest'),
-      address: t('contact.location.bucharest.address'),
-      phone: "+40 21 123 456 789",
-      email: "bucuresti@farmtech.ro",
-      hours: t('contact.location.bucharest.hours'),
+      name: "Saftica (Ilfov)",
+      address: "Str. Calea Bucuresti, nr. 115B, Saftica, Judet Ilfov",
+      phone: "0727 554 554",
+      email: "office@farmtech.ro",
+      hours: t('contact.location.hours'),
       services: [t('contact.service.sales'), t('contact.service.service'), t('contact.service.showroom'), t('contact.service.parts')],
-      manager: t('contact.location.bucharest.manager')
+      manager: t('contact.location.manager')
     },
     {
-      name: t('contact.location.cluj'),
-      address: t('contact.location.cluj.address'),
-      phone: "+40 264 123 456",
+      name: "Cluj",
+      address: "Str. Principala, nr 19, Loc. Jucu Herghelie, Com. Jucu, Jud. Cluj",
+      phone: "0720 030 357",
       email: "cluj@farmtech.ro", 
-      hours: t('contact.location.cluj.hours'),
+      hours: t('contact.location.hours'),
       services: [t('contact.service.sales'), t('contact.service.service'), t('contact.service.consulting')],
-      manager: t('contact.location.cluj.manager')
+      manager: t('contact.location.manager')
     },
     {
-      name: t('contact.location.timisoara'), 
-      address: t('contact.location.timisoara.address'),
-      phone: "+40 256 789 123",
-      email: "timisoara@farmtech.ro",
-      hours: t('contact.location.timisoara.hours'),
+      name: "Timisoara", 
+      address: "Ghiroda, Calea Lugojului, nr 67, Jud. Timis",
+      phone: "0726 221 335",
+      email: "timis@farmtech.ro",
+      hours: t('contact.location.hours'),
       services: [t('contact.service.sales'), t('contact.service.service'), t('contact.service.training')],
-      manager: t('contact.location.timisoara.manager')
+      manager: t('contact.location.manager')
     },
     {
-      name: t('contact.location.constanta'),
-      address: t('contact.location.constanta.address'), 
-      phone: "+40 241 654 321",
+      name: "Ovidiu (Constanta)",
+      address: "Str. Tulcei, nr. 1B, oras Ovidiu, judet Constanta", 
+      phone: "0722 546 894",
       email: "constanta@farmtech.ro",
-      hours: t('contact.location.constanta.hours'),
+      hours: t('contact.location.hours'),
       services: [t('contact.service.sales'), t('contact.service.service')],
-      manager: t('contact.location.constanta.manager')
+      manager: t('contact.location.manager')
+    },
+    {
+      name: "Drajna (Calarasi)",
+      address: "Strada Soarelui nr. 32 bis, Sat. Drajna Noua, Com. Dragalina, Jud. Calarasi",
+      phone: "0786 552 875",
+      email: "calarasi@farmtech.ro",
+      hours: t('contact.location.hours'),
+      services: [t('contact.service.sales'), t('contact.service.service')],
+      manager: t('contact.location.manager')
+    },
+    {
+      name: "Roman (Neamt)",
+      address: "Sat Traian, comuna Sabaoani, judetul Neamt, strada Calea Romanului, numarul 25",
+      phone: "0784 821 823",
+      email: "roman@farmtech.ro",
+      hours: t('contact.location.hours'),
+      services: [t('contact.service.sales'), t('contact.service.service')],
+      manager: t('contact.location.manager')
     }
   ];
 
   const departments = [
     {
       name: t('contact.dept.sales'),
-      email: "sales@farmtech.ro",
-      phone: "+40 21 123 456 789",
+      email: "vanzari@farmtech.ro",
+      phone: "0786 552 873",
       description: t('contact.dept.sales.desc')
     },
     {
       name: t('contact.dept.service'), 
-      email: "service@farmtech.ro",
-      phone: "+40 21 123 456 790",
+      email: "tehnic@farmtech.ro",
+      phone: "0752 202 837",
       description: t('contact.dept.service.desc')
     },
     {
       name: t('contact.dept.parts'),
-      email: "parts@farmtech.ro", 
-      phone: "+40 21 123 456 791",
+      email: "piese@farmtech.ro", 
+      phone: "0728 997 175",
       description: t('contact.dept.parts.desc')
     },
     {
-      name: t('contact.dept.finance'),
-      email: "finance@farmtech.ro",
-      phone: "+40 21 123 456 792", 
-      description: t('contact.dept.finance.desc')
+      name: t('contact.dept.careers'),
+      email: "cv@farmtech.ro",
+      phone: "0727 554 554", 
+      description: t('contact.dept.careers.desc')
     }
   ];
 
@@ -264,9 +282,11 @@ const Contact = () => {
                   <div className="p-6">
                     <h3 className="font-bold mb-4 text-foreground">{t('contact.headquarters')}</h3>
                     <div className="space-y-2 text-sm text-muted-foreground">
-                      <p>📍 {t('contact.headquarters.address')}</p>
+                      <p>📍 Str. Calea Bucuresti, nr. 115B, Saftica, Judet Ilfov</p>
                       <p>🕒 {t('contact.headquarters.hours')}</p>
-                      <p>📞 +40 21 123 456 789</p>
+                      <p>📞 0727 554 554</p>
+                      <p>✉️ office@farmtech.ro</p>
+                      <p>🏢 C.U.I.: RO 17618570</p>
                     </div>
                   </div>
                 </CardContent>

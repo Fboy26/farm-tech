@@ -165,8 +165,8 @@ const translations = {
     'contact.dept.service.desc': 'Pentru programări service și asistență tehnică',
     'contact.dept.parts': 'Piese de Schimb',
     'contact.dept.parts.desc': 'Pentru comenzi piese originale și compatibile',
-    'contact.dept.finance': 'Financiar & Facturare',
-    'contact.dept.finance.desc': 'Pentru aspecte financiare și opțiuni de plată',
+    'contact.dept.careers': 'Cariere',
+    'contact.dept.careers.desc': 'Pentru oportunități de angajare și CV-uri',
     
     // Footer
     'footer.about': 'Despre FarmTech',
@@ -519,8 +519,8 @@ const translations = {
     'contact.dept.service.desc': 'For service appointments and technical assistance',
     'contact.dept.parts': 'Spare Parts',
     'contact.dept.parts.desc': 'For orders of original and compatible parts',
-    'contact.dept.finance': 'Finance & Billing',
-    'contact.dept.finance.desc': 'For financial aspects and payment options',
+    'contact.dept.careers': 'Careers',
+    'contact.dept.careers.desc': 'For employment opportunities and CVs',
     
     // Footer
     'footer.about': 'About FarmTech',
