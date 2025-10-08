@@ -3,7 +3,6 @@ import { Button } from "@/components/ui/button";
 import { Menu, X, Phone, Mail } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocation } from "react-router-dom";
-import farmtechLogo from "@/assets/farmtech-logo.png";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -61,13 +60,14 @@ const Header = () => {
 
         {/* Main navigation */}
         <div className="flex items-center justify-between py-4">
-          <a href="/" className="flex items-center">
-            <img 
-              src={farmtechLogo} 
-              alt="FarmTech Romania" 
-              className="h-12 w-auto object-contain"
-            />
-          </a>
+          <div className="flex items-center">
+            <div className="text-2xl font-bold text-primary">
+              FARM<span className="text-foreground">TECH</span>
+            </div>
+            <div className="ml-4 text-sm text-muted-foreground hidden md:block">
+              Romania
+            </div>
+          </div>
 
           {/* Desktop Navigation */}
           <nav className="hidden lg:flex items-center space-x-6">
