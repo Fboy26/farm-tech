@@ -6,6 +6,7 @@ import BrandPartners from "@/components/BrandPartners";
 import Services from "@/components/Services";
 import ContactForm from "@/components/ContactForm";
 import Footer from "@/components/Footer";
+import brandLogosGrid from "@/assets/brand-logos-grid.png";
 
 const Index = () => {
   return (
@@ -13,6 +14,15 @@ const Index = () => {
       <Header />
       <main>
         <Hero />
+        <section className="py-12 bg-background">
+          <div className="container mx-auto px-4">
+            <img 
+              src={brandLogosGrid} 
+              alt="Brand Partners Logos" 
+              className="w-full max-w-6xl mx-auto rounded-lg shadow-lg"
+            />
+          </div>
+        </section>
         <EquipmentShowcase />
         <BrandPartners />
         <Services />
