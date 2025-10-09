@@ -116,7 +116,7 @@ const BrandGrid = () => {
                 className="relative p-6 text-center hover:shadow-lg transition-all duration-300 hover:-translate-y-1 h-full flex flex-col items-center justify-center overflow-hidden bg-cover bg-center bg-no-repeat"
                 style={{ backgroundImage: `url(${brand.image})` }}
               >
-                <div className="absolute inset-0 bg-background/90 backdrop-blur-sm"></div>
+                <div className="absolute inset-0 bg-background/30"></div>
                 <div className="relative z-10 flex flex-col items-center">
                   <button className={`${brand.badgeColor} text-white px-4 py-2 rounded font-semibold text-sm uppercase mb-4 transition-colors`}>
                     {brand.name}
