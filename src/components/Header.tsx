@@ -46,7 +46,7 @@ const Header = () => {
             <img 
               src={farmtechLogo} 
               alt="Farmtech Logo" 
-              className="h-8 w-auto"
+              className="h-12 w-auto md:h-14"
             />
           </div>
           <div className="hidden md:flex items-center space-x-4">
