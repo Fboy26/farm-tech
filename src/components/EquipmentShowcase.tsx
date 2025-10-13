@@ -56,7 +56,6 @@ const EquipmentShowcase = () => {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
               </div>
               <div className="p-8">
-                <div className="text-6xl mb-6">🚜</div>
                 <h3 className="text-2xl font-bold mb-4 text-foreground group-hover:text-primary transition-smooth">
                   {t('showcase.tractors.title')}
                 </h3>
