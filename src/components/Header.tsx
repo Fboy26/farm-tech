@@ -44,22 +44,22 @@ const Header = () => {
           </div>
           
           <div className="flex-1 flex justify-center mx-8">
-            <div className="flex items-center bg-primary px-6 py-2 rounded-sm gap-4">
+            <div className="flex items-center bg-primary px-8 py-3 rounded-sm gap-6">
               {/* Left Logo */}
               <img 
                 src={farmtechLogo} 
                 alt="Farm Tech Romania" 
-                className="h-10 w-auto"
+                className="h-16 w-auto"
               />
               
               {/* Center Text */}
-              <span className="text-2xl font-bold text-white tracking-wide">Schäffer</span>
+              <span className="text-3xl font-bold text-white tracking-wide">Schäffer</span>
               
               {/* Right Logo */}
               <img 
                 src={farmtechLogo} 
                 alt="Farm Tech Romania" 
-                className="h-10 w-auto"
+                className="h-16 w-auto"
               />
             </div>
           </div>
@@ -88,7 +88,7 @@ const Header = () => {
             <img 
               src={farmtechLogo} 
               alt="Farm Tech Romania" 
-              className="h-8 w-auto md:hidden"
+              className="h-10 w-auto md:hidden"
             />
             <div className="hidden md:block text-xl md:text-2xl font-bold text-primary">
               FARM<span className="text-foreground">TECH</span>
