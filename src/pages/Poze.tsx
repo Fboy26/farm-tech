@@ -49,31 +49,31 @@ const Poze = () => {
   const galleries = [
     {
       name: "Schaffer",
-      image: "https://farmtech.ro/schaffer/1.jpg",
+      image: "https://farmtech.ro/promotion/offerta/Schaeffer.webp",
     },
     {
       name: "Strautmann",
-      image: "https://farmtech.ro/staurmann/1.jpg",
+      image: "https://farmtech.ro/promotion/offerta/Strautmann.webp",
     },
     {
       name: "Teagle",
-      image: "https://farmtech.ro/teagle/1.jpg",
+      image: "https://farmtech.ro/promotion/offerta/Teagle.webp",
     },
     {
       name: "Goweil",
-      image: "https://farmtech.ro/goweil/1.jpg",
+      image: "https://farmtech.ro/promotion/offerta/Goweil.webp",
     },
     {
       name: "SIP",
-      image: "https://farmtech.ro/sip/1.jpg",
+      image: "https://farmtech.ro/promotion/offerta/SIP.webp",
     },
     {
       name: "Chioda",
-      image: "https://farmtech.ro/chioda/1.jpg",
+      image: "https://farmtech.ro/promotion/offerta/Chioda.webp",
     },
     {
       name: "Garant",
-      image: "https://farmtech.ro/garrant/1.jpg",
+      image: "https://farmtech.ro/promotion/offerta/Garant.webp",
     },
   ];
 
