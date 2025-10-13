@@ -36,6 +36,7 @@ const translations = {
     'header.company': 'Companie',
     'header.contact': 'Contact',
     'header.careers': 'Cariere',
+    'header.photos': 'Poze',
     'header.used': 'Utilaje Second-Hand',
     
     // Hero
@@ -400,6 +401,7 @@ const translations = {
     'header.company': 'Company',
     'header.contact': 'Contact',
     'header.careers': 'Careers',
+    'header.photos': 'Photos',
     'header.used': 'Used Equipment',
     
     // Hero

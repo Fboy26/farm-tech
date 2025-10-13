@@ -22,6 +22,7 @@ const Header = () => {
     { key: "header.company", href: "/companie" },
     { key: "header.contact", href: "/contact" },
     { key: "header.careers", href: "/cariere" },
+    { key: "header.photos", href: "/poze" },
     { key: "header.used", href: "https://buyback22.ro/", target: "_blank" },
   ];
 
