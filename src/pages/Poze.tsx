@@ -109,12 +109,17 @@ const Poze = () => {
               {brandLogos.map((brand, index) => (
                 <div
                   key={index}
-                  className="relative aspect-[2/1] rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer hover:scale-105"
+                  className="relative aspect-[2/1] rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer hover:scale-105 group"
                 >
                   <div
                     className="w-full h-full bg-cover bg-center"
                     style={{ backgroundImage: `url(${brand.image})` }}
                   />
+                  <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-background/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                    <span className="text-lg font-bold p-3 text-foreground w-full text-center">
+                      {brand.name}
+                    </span>
+                  </div>
                 </div>
               ))}
             </div>
@@ -126,30 +131,25 @@ const Poze = () => {
           <h1 className="text-4xl md:text-5xl font-bold mb-12">POZE</h1>
 
           {/* Gallery Grid */}
-          <div className="space-y-12">
-            {galleries.map((gallery, galleryIndex) => (
-              <div key={galleryIndex} className="space-y-4">
-                <h2 className="text-2xl font-bold text-foreground mb-4">
-                  {gallery.name}
-                </h2>
-                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4">
-                  {gallery.images.map((image, imageIndex) => (
-                    <div
-                      key={imageIndex}
-                      className="relative aspect-square rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer group"
-                    >
-                      <div
-                        className="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-110"
-                        style={{ backgroundImage: `url(${image})` }}
-                      />
-                      <div className="absolute top-2 left-2 bg-background/80 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-semibold">
-                        {gallery.name}
-                      </div>
-                    </div>
-                  ))}
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4">
+            {galleries.map((gallery) =>
+              gallery.images.map((image, imageIndex) => (
+                <div
+                  key={`${gallery.name}-${imageIndex}`}
+                  className="relative aspect-square rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer group"
+                >
+                  <div
+                    className="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-110"
+                    style={{ backgroundImage: `url(${image})` }}
+                  />
+                  <div className="absolute top-0 left-0 right-0 bg-gradient-to-b from-background/80 to-transparent p-3">
+                    <span className="text-sm font-bold text-foreground">
+                      {gallery.name}
+                    </span>
+                  </div>
                 </div>
-              </div>
-            ))}
+              ))
+            )}
           </div>
         </div>
       </main>
