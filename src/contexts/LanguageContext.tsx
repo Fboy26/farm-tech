@@ -11,7 +11,7 @@ interface LanguageContextType {
 const translations = {
   RO: {
     // Header
-    'header.phone': '0727554554',
+    'header.phone': '+40 727 554 554',
     'header.email': 'office@farmtech.ro',
     
     // Brand Partners
@@ -380,7 +380,7 @@ const translations = {
   },
   EN: {
     // Header
-    'header.phone': '0727554554',
+    'header.phone': '+40 727 554 554',
     'header.email': 'office@farmtech.ro',
     
     // Brand Partners
