@@ -120,6 +120,8 @@ const Poze = () => {
                 onClick={() => {
                   if (gallery.name === "Schaffer") {
                     navigate("/poze/schaffer");
+                  } else if (gallery.name === "Strautmann") {
+                    navigate("/poze/strautmann");
                   }
                 }}
                 className="relative aspect-square rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer group"
