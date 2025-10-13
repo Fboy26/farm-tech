@@ -49,52 +49,31 @@ const Poze = () => {
   const galleries = [
     {
       name: "Schaffer",
-      images: [
-        "https://farmtech.ro/schaffer/1.jpg",
-        "https://farmtech.ro/schaffer/2.jpg",
-      ],
+      image: "https://farmtech.ro/schaffer/1.jpg",
     },
     {
       name: "Strautmann",
-      images: [
-        "https://farmtech.ro/staurmann/1.jpg",
-        "https://farmtech.ro/staurmann/2.jpg",
-      ],
+      image: "https://farmtech.ro/staurmann/1.jpg",
     },
     {
       name: "Teagle",
-      images: [
-        "https://farmtech.ro/teagle/1.jpg",
-        "https://farmtech.ro/teagle/2.jpg",
-      ],
+      image: "https://farmtech.ro/teagle/1.jpg",
     },
     {
       name: "Goweil",
-      images: [
-        "https://farmtech.ro/goweil/1.jpg",
-        "https://farmtech.ro/goweil/2.jpg",
-      ],
+      image: "https://farmtech.ro/goweil/1.jpg",
     },
     {
       name: "SIP",
-      images: [
-        "https://farmtech.ro/sip/1.jpg",
-        "https://farmtech.ro/sip/2.jpg",
-      ],
+      image: "https://farmtech.ro/sip/1.jpg",
     },
     {
       name: "Chioda",
-      images: [
-        "https://farmtech.ro/chioda/1.jpg",
-        "https://farmtech.ro/chioda/2.jpg",
-      ],
+      image: "https://farmtech.ro/chioda/1.jpg",
     },
     {
       name: "Garant",
-      images: [
-        "https://farmtech.ro/garrant/1.jpg",
-        "https://farmtech.ro/garrant/2.jpg",
-      ],
+      image: "https://farmtech.ro/garrant/1.jpg",
     },
   ];
 
@@ -132,24 +111,22 @@ const Poze = () => {
 
           {/* Gallery Grid */}
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4">
-            {galleries.map((gallery) =>
-              gallery.images.map((image, imageIndex) => (
+            {galleries.map((gallery, index) => (
+              <div
+                key={index}
+                className="relative aspect-square rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer group"
+              >
                 <div
-                  key={`${gallery.name}-${imageIndex}`}
-                  className="relative aspect-square rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer group"
-                >
-                  <div
-                    className="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-110"
-                    style={{ backgroundImage: `url(${image})` }}
-                  />
-                  <div className="absolute top-0 left-0 right-0 bg-gradient-to-b from-background/80 to-transparent p-3">
-                    <span className="text-sm font-bold text-foreground">
-                      {gallery.name}
-                    </span>
-                  </div>
+                  className="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-110"
+                  style={{ backgroundImage: `url(${gallery.image})` }}
+                />
+                <div className="absolute top-0 left-0 right-0 bg-gradient-to-b from-background/80 to-transparent p-3">
+                  <span className="text-sm font-bold text-foreground">
+                    {gallery.name}
+                  </span>
                 </div>
-              ))
-            )}
+              </div>
+            ))}
           </div>
         </div>
       </main>
