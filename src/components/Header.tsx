@@ -93,12 +93,12 @@ const Header = () => {
       <div className="container mx-auto px-4">
 
         {/* Main navigation */}
-        <div className="flex items-center justify-between py-3 md:py-4">
+        <div className="flex items-center justify-between py-2 md:py-3">
           <div className="flex items-center">
             <img 
               src={farmtechLogo} 
               alt="Farm Tech Romania" 
-              className="h-16 md:h-20 w-auto"
+              className="h-20 md:h-24 w-auto"
             />
           </div>
 
