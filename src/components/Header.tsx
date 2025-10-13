@@ -30,39 +30,39 @@ const Header = () => {
   return (
     <header className="bg-background/95 backdrop-blur-sm border-b border-border sticky top-0 z-50 shadow-sm">
       <div className="container mx-auto px-4">
-        {/* Top bar with banner styling and contact info */}
-        <div className="hidden md:flex items-center justify-between py-3 border-b border-border/50 bg-gradient-to-r from-background via-muted/20 to-background">
-          <div className="flex items-center space-x-8 text-sm text-muted-foreground">
-            <a href="tel:0727554554" className="flex items-center space-x-2 hover:text-primary transition-colors">
+        {/* Top bar with red background and larger logos */}
+        <div className="hidden md:flex items-center justify-between py-4 border-b border-border/50 bg-primary">
+          <div className="flex items-center space-x-8 text-sm text-white/90">
+            <a href="tel:0727554554" className="flex items-center space-x-2 hover:text-white transition-colors">
               <Phone className="w-4 h-4" />
               <span className="font-medium">{t('header.phone')}</span>
             </a>
-            <a href="mailto:office@farmtech.ro" className="flex items-center space-x-2 hover:text-primary transition-colors">
+            <a href="mailto:office@farmtech.ro" className="flex items-center space-x-2 hover:text-white transition-colors">
               <Mail className="w-4 h-4" />
               <span className="font-medium">{t('header.email')}</span>
             </a>
           </div>
           
           <div className="flex-1 flex justify-center mx-8">
-            <div className="flex items-center bg-gradient-to-r from-primary via-primary/95 to-primary px-8 py-4 rounded shadow-lg gap-8 border border-primary/20">
-              {/* Left Logo */}
-              <div className="bg-white rounded px-2 py-1 shadow-sm">
+            <div className="flex items-center px-10 py-4 gap-12">
+              {/* Left Logo - Bigger */}
+              <div className="bg-white rounded px-3 py-2 shadow-lg">
                 <img 
                   src={farmtechLogo} 
                   alt="Farm Tech Romania" 
-                  className="h-14 w-auto"
+                  className="h-20 w-auto"
                 />
               </div>
               
               {/* Center Text */}
-              <span className="text-3xl font-bold text-white tracking-wider drop-shadow-md">Schäffer</span>
+              <span className="text-4xl font-bold text-white tracking-wider drop-shadow-md">Schäffer</span>
               
-              {/* Right Logo */}
-              <div className="bg-white rounded px-2 py-1 shadow-sm">
+              {/* Right Logo - Bigger */}
+              <div className="bg-white rounded px-3 py-2 shadow-lg">
                 <img 
                   src={farmtechLogo} 
                   alt="Farm Tech Romania" 
-                  className="h-14 w-auto"
+                  className="h-20 w-auto"
                 />
               </div>
             </div>
@@ -70,18 +70,18 @@ const Header = () => {
           
           <div className="flex items-center space-x-3">
             <Button 
-              variant={language === "RO" ? "default" : "outline"} 
+              variant={language === "RO" ? "secondary" : "outline"} 
               size="sm"
               onClick={() => setLanguage("RO")}
-              className="font-semibold min-w-[60px]"
+              className="font-semibold min-w-[60px] bg-white text-primary hover:bg-white/90"
             >
               RO
             </Button>
             <Button 
-              variant={language === "EN" ? "default" : "outline"} 
+              variant={language === "EN" ? "secondary" : "outline"} 
               size="sm"
               onClick={() => setLanguage("EN")}
-              className="font-semibold min-w-[60px]"
+              className="font-semibold min-w-[60px] bg-white text-primary hover:bg-white/90"
             >
               EN
             </Button>
