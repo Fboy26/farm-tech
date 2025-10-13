@@ -2,9 +2,11 @@ import React from "react";
 import { useNavigate } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const Poze = () => {
   const navigate = useNavigate();
+  const { t } = useLanguage();
 
   const brandLogos = [
     {
@@ -110,7 +112,7 @@ const Poze = () => {
 
         {/* Photos Section */}
         <div className="container mx-auto px-4 py-16">
-          <h1 className="text-4xl md:text-5xl font-bold mb-12">POZE</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-12">{t('poze.title')}</h1>
 
           {/* Gallery Grid */}
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4">

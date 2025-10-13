@@ -39,6 +39,10 @@ const translations = {
     'header.photos': 'Poze',
     'header.used': 'Utilaje Second-Hand',
     
+    // Poze Page
+    'poze.title': 'POZE',
+    'poze.back': 'Înapoi la Poze',
+    
     // Hero
     'hero.title': 'Echipamente Agricole Premium',
     'hero.subtitle': 'Descoperă cele mai performante utilaje agricole pentru ferma ta. Tehnologie de ultimă generație pentru rezultate excepționale.',
@@ -403,6 +407,10 @@ const translations = {
     'header.careers': 'Careers',
     'header.photos': 'Photos',
     'header.used': 'Used Equipment',
+    
+    // Poze Page
+    'poze.title': 'PHOTOS',
+    'poze.back': 'Back to Photos',
     
     // Hero
     'hero.title': 'Premium Agricultural Equipment',

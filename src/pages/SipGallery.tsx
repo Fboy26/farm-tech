@@ -4,9 +4,11 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const SipGallery = () => {
   const navigate = useNavigate();
+  const { t } = useLanguage();
 
   const images = [
     "https://farmtech.ro/img/sip/disc_ower.jpg",
@@ -27,7 +29,7 @@ const SipGallery = () => {
               className="mb-6"
             >
               <ArrowLeft className="mr-2 h-4 w-4" />
-              Înapoi la Poze
+              {t('poze.back')}
             </Button>
             <h1 className="text-4xl md:text-5xl font-bold mb-4">
               SIP Gallery
