@@ -88,7 +88,7 @@ const Header = () => {
             <img 
               src={farmtechLogo} 
               alt="Farm Tech Romania" 
-              className="h-10 w-auto md:hidden"
+              className="h-14 w-auto md:hidden"
             />
             <div className="hidden md:block text-xl md:text-2xl font-bold text-primary">
               FARM<span className="text-foreground">TECH</span>
