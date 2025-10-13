@@ -28,54 +28,60 @@ const Header = () => {
   ];
 
   return (
-    <header className="bg-background/95 backdrop-blur-sm border-b border-border sticky top-0 z-50">
+    <header className="bg-background/95 backdrop-blur-sm border-b border-border sticky top-0 z-50 shadow-sm">
       <div className="container mx-auto px-4">
         {/* Top bar with banner styling and contact info */}
-        <div className="hidden md:flex items-center justify-between py-2 border-b border-border/50">
-          <div className="flex items-center space-x-6 text-sm text-muted-foreground">
-            <div className="flex items-center space-x-2">
+        <div className="hidden md:flex items-center justify-between py-3 border-b border-border/50 bg-gradient-to-r from-background via-muted/20 to-background">
+          <div className="flex items-center space-x-8 text-sm text-muted-foreground">
+            <a href="tel:0727554554" className="flex items-center space-x-2 hover:text-primary transition-colors">
               <Phone className="w-4 h-4" />
-              <span>{t('header.phone')}</span>
-            </div>
-            <div className="flex items-center space-x-2">
+              <span className="font-medium">{t('header.phone')}</span>
+            </a>
+            <a href="mailto:office@farmtech.ro" className="flex items-center space-x-2 hover:text-primary transition-colors">
               <Mail className="w-4 h-4" />
-              <span>{t('header.email')}</span>
-            </div>
+              <span className="font-medium">{t('header.email')}</span>
+            </a>
           </div>
           
           <div className="flex-1 flex justify-center mx-8">
-            <div className="flex items-center bg-primary px-8 py-3 rounded-sm gap-6">
+            <div className="flex items-center bg-gradient-to-r from-primary via-primary/95 to-primary px-8 py-4 rounded shadow-lg gap-8 border border-primary/20">
               {/* Left Logo */}
-              <img 
-                src={farmtechLogo} 
-                alt="Farm Tech Romania" 
-                className="h-16 w-auto"
-              />
+              <div className="bg-white rounded px-2 py-1 shadow-sm">
+                <img 
+                  src={farmtechLogo} 
+                  alt="Farm Tech Romania" 
+                  className="h-14 w-auto"
+                />
+              </div>
               
               {/* Center Text */}
-              <span className="text-3xl font-bold text-white tracking-wide">Schäffer</span>
+              <span className="text-3xl font-bold text-white tracking-wider drop-shadow-md">Schäffer</span>
               
               {/* Right Logo */}
-              <img 
-                src={farmtechLogo} 
-                alt="Farm Tech Romania" 
-                className="h-16 w-auto"
-              />
+              <div className="bg-white rounded px-2 py-1 shadow-sm">
+                <img 
+                  src={farmtechLogo} 
+                  alt="Farm Tech Romania" 
+                  className="h-14 w-auto"
+                />
+              </div>
             </div>
           </div>
           
-          <div className="flex items-center space-x-4">
+          <div className="flex items-center space-x-3">
             <Button 
-              variant={language === "RO" ? "default" : "ghost"} 
+              variant={language === "RO" ? "default" : "outline"} 
               size="sm"
               onClick={() => setLanguage("RO")}
+              className="font-semibold min-w-[60px]"
             >
               RO
             </Button>
             <Button 
-              variant={language === "EN" ? "default" : "ghost"} 
+              variant={language === "EN" ? "default" : "outline"} 
               size="sm"
               onClick={() => setLanguage("EN")}
+              className="font-semibold min-w-[60px]"
             >
               EN
             </Button>
