@@ -1,8 +1,11 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 const Poze = () => {
+  const navigate = useNavigate();
+
   const brandLogos = [
     {
       name: "Strautmann",
@@ -114,6 +117,11 @@ const Poze = () => {
             {galleries.map((gallery, index) => (
               <div
                 key={index}
+                onClick={() => {
+                  if (gallery.name === "Schaffer") {
+                    navigate("/poze/schaffer");
+                  }
+                }}
                 className="relative aspect-square rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer group"
               >
                 <div
