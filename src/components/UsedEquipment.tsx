@@ -61,57 +61,70 @@ const UsedEquipment = () => {
   ];
 
   return (
-    <section className="py-20 bg-gradient-to-b from-background to-muted/20 relative overflow-hidden">
-      <div className="absolute inset-0 pattern-dots opacity-20"></div>
+    <section className="py-24 bg-gradient-to-b from-background via-muted/10 to-background relative overflow-hidden">
+      {/* Background Elements */}
+      <div className="absolute inset-0 pattern-dots opacity-10"></div>
+      <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary to-transparent"></div>
       
       <div className="container mx-auto px-4 relative">
-        <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
+        <div className="text-center mb-20 animate-fade-in">
+          <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-6">
+            <svg className="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h2 className="text-5xl md:text-6xl font-bold mb-6 text-foreground bg-gradient-to-r from-foreground to-foreground/80 bg-clip-text">
             {t('used.title')}
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto leading-relaxed">
             {t('used.subtitle')}
           </p>
+          <div className="mt-8 w-24 h-1 bg-gradient-to-r from-transparent via-primary to-transparent mx-auto"></div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 mb-8">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 mb-12">
           {equipment.map((item, index) => (
             <Card 
               key={index}
-              className="group relative overflow-hidden shadow-card hover:shadow-elegant transition-all duration-500 animate-scale-in cursor-pointer border-2 border-border/50 hover:border-primary/30"
+              className="group relative overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 animate-scale-in cursor-pointer border border-border/30 hover:border-primary/40 bg-card hover:bg-card/95"
               style={{ animationDelay: `${index * 0.05}s` }}
             >
               <div className="aspect-[4/3] relative overflow-hidden">
                 <img
                   src={item.image}
                   alt={`${item.brandName} equipment`}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent group-hover:from-black/90 transition-all duration-500"></div>
                 
                 {/* Brand Logo */}
-                <div className="absolute bottom-4 left-1/2 -translate-x-1/2 w-[140px] opacity-95 group-hover:opacity-100 transition-opacity">
+                <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-[160px] opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500">
                   <img
                     src={item.brandLogo}
                     alt={`${item.brandName} logo`}
-                    className="w-full drop-shadow-2xl"
+                    className="w-full drop-shadow-2xl filter group-hover:brightness-110"
                   />
                 </div>
+                
+                {/* Overlay effect */}
+                <div className="absolute inset-0 border-2 border-transparent group-hover:border-primary/20 transition-all duration-500 pointer-events-none"></div>
               </div>
             </Card>
           ))}
         </div>
 
-        <div className="text-center animate-fade-in">
-          <Button 
-            size="lg"
-            variant="premium"
-            className="group"
-            onClick={() => navigate('/utilaje-second-hand')}
-          >
-            {t('used.btn')}
-            <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-          </Button>
+        <div className="text-center animate-fade-in mt-16">
+          <div className="inline-block">
+            <Button 
+              size="lg"
+              variant="premium"
+              className="group text-lg px-10 py-6 shadow-lg hover:shadow-xl transition-all duration-300"
+              onClick={() => navigate('/utilaje-second-hand')}
+            >
+              {t('used.btn')}
+              <ArrowRight className="ml-3 h-6 w-6 group-hover:translate-x-2 transition-transform duration-300" />
+            </Button>
+          </div>
         </div>
       </div>
     </section>
