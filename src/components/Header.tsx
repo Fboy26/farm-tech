@@ -1,9 +1,8 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Phone, Mail } from "lucide-react";
+import { Menu, X, Phone, Mail, Settings } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocation } from "react-router-dom";
-import farmtechLogo from "@/assets/farmtech-logo.png";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -42,12 +41,13 @@ const Header = () => {
               <span>{t('header.email')}</span>
             </div>
           </div>
-          <div className="flex items-center">
-            <img 
-              src={farmtechLogo} 
-              alt="Farmtech Logo" 
-              className="h-12 w-auto md:h-14"
-            />
+          <div className="flex items-center gap-2">
+            <Settings className="w-6 h-6 text-primary" />
+            <div className="flex flex-col leading-tight">
+              <span className="text-lg font-bold text-primary">FARM</span>
+              <span className="text-lg font-bold text-primary">TECH</span>
+            </div>
+            <span className="text-xs font-semibold text-primary">ROMANIA</span>
           </div>
           <div className="hidden md:flex items-center space-x-4">
             <Button 
