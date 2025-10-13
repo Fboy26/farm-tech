@@ -30,61 +30,62 @@ const Header = () => {
   return (
     <header className="bg-background/95 backdrop-blur-sm border-b border-border sticky top-0 z-50 shadow-sm">
       <div className="container mx-auto px-4">
-        {/* Top bar with red background and larger logos */}
-        <div className="hidden md:flex items-center justify-between py-4 border-b border-border/50 bg-primary">
-          <div className="flex items-center space-x-8 text-sm text-white/90">
-            <a href="tel:0727554554" className="flex items-center space-x-2 hover:text-white transition-colors">
-              <Phone className="w-4 h-4" />
-              <span className="font-medium">{t('header.phone')}</span>
-            </a>
-            <a href="mailto:office@farmtech.ro" className="flex items-center space-x-2 hover:text-white transition-colors">
-              <Mail className="w-4 h-4" />
-              <span className="font-medium">{t('header.email')}</span>
-            </a>
-          </div>
-          
-          <div className="flex-1 flex justify-center mx-8">
-            <div className="flex items-center px-10 py-4 gap-12">
-              {/* Left Logo - Bigger */}
-              <div className="bg-white rounded px-3 py-2 shadow-lg">
-                <img 
-                  src={farmtechLogo} 
-                  alt="Farm Tech Romania" 
-                  className="h-20 w-auto"
-                />
-              </div>
-              
-              {/* Center Text */}
-              <span className="text-4xl font-bold text-white tracking-wider drop-shadow-md">Schäffer</span>
-              
-              {/* Right Logo - Bigger */}
-              <div className="bg-white rounded px-3 py-2 shadow-lg">
-                <img 
-                  src={farmtechLogo} 
-                  alt="Farm Tech Romania" 
-                  className="h-20 w-auto"
-                />
-              </div>
+        {/* Professional top bar with centered branding */}
+        <div className="hidden md:block py-5 border-b border-border/50 bg-primary">
+          <div className="flex items-center justify-center gap-3 mb-4">
+            {/* Left Logo */}
+            <div className="bg-white rounded-sm px-4 py-3 shadow-lg">
+              <img 
+                src={farmtechLogo} 
+                alt="Farm Tech Romania" 
+                className="h-20 w-auto"
+              />
+            </div>
+            
+            {/* Center Text */}
+            <span className="text-5xl font-bold text-white tracking-wider drop-shadow-lg px-6">Schäffer</span>
+            
+            {/* Right Logo */}
+            <div className="bg-white rounded-sm px-4 py-3 shadow-lg">
+              <img 
+                src={farmtechLogo} 
+                alt="Farm Tech Romania" 
+                className="h-20 w-auto"
+              />
             </div>
           </div>
           
-          <div className="flex items-center space-x-3">
-            <Button 
-              variant={language === "RO" ? "secondary" : "outline"} 
-              size="sm"
-              onClick={() => setLanguage("RO")}
-              className="font-semibold min-w-[60px] bg-white text-primary hover:bg-white/90"
-            >
-              RO
-            </Button>
-            <Button 
-              variant={language === "EN" ? "secondary" : "outline"} 
-              size="sm"
-              onClick={() => setLanguage("EN")}
-              className="font-semibold min-w-[60px] bg-white text-primary hover:bg-white/90"
-            >
-              EN
-            </Button>
+          {/* Bottom info bar */}
+          <div className="flex items-center justify-between max-w-4xl mx-auto px-4">
+            <div className="flex items-center gap-6 text-sm text-white/95">
+              <a href="tel:0727554554" className="flex items-center gap-2 hover:text-white transition-colors font-medium">
+                <Phone className="w-4 h-4" />
+                <span>{t('header.phone')}</span>
+              </a>
+              <a href="mailto:office@farmtech.ro" className="flex items-center gap-2 hover:text-white transition-colors font-medium">
+                <Mail className="w-4 h-4" />
+                <span>{t('header.email')}</span>
+              </a>
+            </div>
+            
+            <div className="flex items-center gap-2">
+              <Button 
+                variant={language === "RO" ? "secondary" : "ghost"} 
+                size="sm"
+                onClick={() => setLanguage("RO")}
+                className={language === "RO" ? "font-semibold min-w-[60px] bg-white text-primary hover:bg-white/90" : "font-semibold min-w-[60px] text-white border-white/50 hover:bg-white/10"}
+              >
+                RO
+              </Button>
+              <Button 
+                variant={language === "EN" ? "secondary" : "ghost"} 
+                size="sm"
+                onClick={() => setLanguage("EN")}
+                className={language === "EN" ? "font-semibold min-w-[60px] bg-white text-primary hover:bg-white/90" : "font-semibold min-w-[60px] text-white border-white/50 hover:bg-white/10"}
+              >
+                EN
+              </Button>
+            </div>
           </div>
         </div>
 
