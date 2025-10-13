@@ -39,36 +39,31 @@ const ChiodaGallery = () => {
         {/* Documentation Section */}
         <div className="container mx-auto px-4 py-8">
           <div className="bg-muted/30 rounded-lg p-6 border border-border">
-            <h2 className="text-2xl font-bold mb-4">Documentație</h2>
+            <h2 className="text-2xl font-bold mb-4 flex items-center gap-2">
+              <FileText className="h-6 w-6" />
+              Documentație
+            </h2>
             <a
               href="https://farmtech.ro/promotion/tb/chioda/Chioda%20CD%208.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-primary hover:underline"
+              className="block"
             >
-              <FileText className="h-5 w-5" />
-              <span className="font-semibold">Chioda CD 8 - Catalog PDF</span>
-            </a>
-          </div>
-        </div>
-
-        {/* Gallery Grid */}
-        <div className="container mx-auto px-4 py-16">
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-            {images.map((image, index) => (
-              <div
-                key={index}
-                className="relative aspect-[4/3] rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 cursor-pointer group"
-              >
+              <div className="relative aspect-[4/3] rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 cursor-pointer group max-w-md">
                 <img
-                  src={image}
-                  alt={`Chioda ${index + 1}`}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  src="https://farmtech.ro/promotion/tb/chioda/Chioda.png"
+                  alt="Chioda CD 8 - Catalog PDF"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   loading="lazy"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent flex items-end justify-center p-4">
+                  <span className="text-lg font-bold text-foreground drop-shadow-lg flex items-center gap-2">
+                    <FileText className="h-5 w-5" />
+                    Chioda CD 8 - Catalog PDF
+                  </span>
+                </div>
               </div>
-            ))}
+            </a>
           </div>
         </div>
       </main>
