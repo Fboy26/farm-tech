@@ -29,34 +29,34 @@ const Header = () => {
 
   return (
     <header className="bg-background/95 backdrop-blur-sm border-b border-border sticky top-0 z-50 shadow-sm">
-      <div className="container mx-auto px-4">
-        {/* Professional top bar with centered branding */}
-        <div className="hidden md:block py-2 border-b border-border/50 bg-primary">
-          <div className="flex items-center justify-center gap-2 mb-2">
-            {/* Left Logo */}
-            <div className="bg-white rounded-sm px-3 py-1.5 shadow-lg">
+      {/* Full width red top bar */}
+      <div className="hidden md:block py-1.5 border-b border-border/50 bg-primary w-full">
+        <div className="container mx-auto px-4">
+          <div className="flex items-center justify-center gap-3 mb-1.5">
+            {/* Left Logo - Wider */}
+            <div className="bg-white rounded-sm px-6 py-1.5 shadow-lg">
               <img 
                 src={farmtechLogo} 
                 alt="Farm Tech Romania" 
-                className="h-14 w-auto"
+                className="h-12 w-auto"
               />
             </div>
             
             {/* Center Text */}
-            <span className="text-3xl font-bold text-white tracking-wider drop-shadow-lg px-4">Schäffer</span>
+            <span className="text-3xl font-bold text-white tracking-wider drop-shadow-lg px-6">Schäffer</span>
             
-            {/* Right Logo */}
-            <div className="bg-white rounded-sm px-3 py-1.5 shadow-lg">
+            {/* Right Logo - Wider */}
+            <div className="bg-white rounded-sm px-6 py-1.5 shadow-lg">
               <img 
                 src={farmtechLogo} 
                 alt="Farm Tech Romania" 
-                className="h-14 w-auto"
+                className="h-12 w-auto"
               />
             </div>
           </div>
           
           {/* Bottom info bar */}
-          <div className="flex items-center justify-between max-w-4xl mx-auto px-4">
+          <div className="flex items-center justify-between max-w-4xl mx-auto px-4 pb-1">
             <div className="flex items-center gap-6 text-sm text-white/95">
               <a href="tel:0727554554" className="flex items-center gap-2 hover:text-white transition-colors font-medium">
                 <Phone className="w-4 h-4" />
@@ -88,6 +88,9 @@ const Header = () => {
             </div>
           </div>
         </div>
+      </div>
+      
+      <div className="container mx-auto px-4">
 
         {/* Main navigation */}
         <div className="flex items-center justify-between py-3 md:py-4">
