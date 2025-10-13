@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Menu, X, Phone, Mail } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocation } from "react-router-dom";
+import farmtechLogo from "@/assets/farmtech-logo.png";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -40,6 +41,13 @@ const Header = () => {
               <Mail className="w-4 h-4" />
               <span>{t('header.email')}</span>
             </div>
+          </div>
+          <div className="flex items-center">
+            <img 
+              src={farmtechLogo} 
+              alt="Farmtech Logo" 
+              className="h-8 w-auto"
+            />
           </div>
           <div className="hidden md:flex items-center space-x-4">
             <Button 
