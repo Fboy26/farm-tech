@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Menu, X, Phone, Mail, Settings } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useLocation } from "react-router-dom";
+import farmtechLogo from "@/assets/farmtech-logo-red.png";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -45,27 +46,21 @@ const Header = () => {
           <div className="flex-1 flex justify-center mx-8">
             <div className="flex items-center bg-primary px-6 py-2 rounded-sm gap-4">
               {/* Left Logo */}
-              <div className="flex items-center gap-2 bg-white px-3 py-2 rounded-sm">
-                <Settings className="w-5 h-5 text-primary" />
-                <div className="flex flex-col leading-tight">
-                  <span className="text-sm font-bold text-primary">FARM</span>
-                  <span className="text-sm font-bold text-primary">TECH</span>
-                </div>
-                <span className="text-xs font-semibold text-primary">ROMANIA</span>
-              </div>
+              <img 
+                src={farmtechLogo} 
+                alt="Farm Tech Romania" 
+                className="h-10 w-auto"
+              />
               
               {/* Center Text */}
               <span className="text-2xl font-bold text-white tracking-wide">Schäffer</span>
               
               {/* Right Logo */}
-              <div className="flex items-center gap-2 bg-white px-3 py-2 rounded-sm">
-                <Settings className="w-5 h-5 text-primary" />
-                <div className="flex flex-col leading-tight">
-                  <span className="text-sm font-bold text-primary">FARM</span>
-                  <span className="text-sm font-bold text-primary">TECH</span>
-                </div>
-                <span className="text-xs font-semibold text-primary">ROMANIA</span>
-              </div>
+              <img 
+                src={farmtechLogo} 
+                alt="Farm Tech Romania" 
+                className="h-10 w-auto"
+              />
             </div>
           </div>
           
@@ -90,11 +85,15 @@ const Header = () => {
         {/* Main navigation */}
         <div className="flex items-center justify-between py-3 md:py-4">
           <div className="flex items-center gap-2">
-            <Settings className="w-5 h-5 md:hidden text-primary" />
-            <div className="text-xl md:text-2xl font-bold text-primary">
+            <img 
+              src={farmtechLogo} 
+              alt="Farm Tech Romania" 
+              className="h-8 w-auto md:hidden"
+            />
+            <div className="hidden md:block text-xl md:text-2xl font-bold text-primary">
               FARM<span className="text-foreground">TECH</span>
             </div>
-            <div className="ml-2 md:ml-4 text-xs md:text-sm text-muted-foreground">
+            <div className="ml-2 md:ml-4 text-xs md:text-sm text-muted-foreground hidden md:block">
               Romania
             </div>
           </div>
