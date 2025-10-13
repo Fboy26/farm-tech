@@ -5,6 +5,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { LanguageProvider } from "@/contexts/LanguageContext";
 import CookieConsent from "@/components/CookieConsent";
+import ScrollToTop from "@/components/ScrollToTop";
 import Index from "./pages/Index";
 import Tractors from "./pages/Tractors";
 import Equipment from "./pages/Equipment";
@@ -42,6 +43,7 @@ const App = () => (
         <Sonner />
         <CookieConsent />
         <BrowserRouter>
+          <ScrollToTop />
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/tractors" element={<Tractors />} />
