@@ -103,7 +103,7 @@ const Services = () => {
                 <Phone className="w-8 h-8 text-primary" />
               </div>
               <h3 className="text-xl font-bold mb-2">Urgențe 24/7</h3>
-              <p className="text-muted-foreground mb-2">+40 123 456 789</p>
+              <p className="text-muted-foreground mb-2">+40 727 554 554</p>
               <p className="text-sm text-muted-foreground">
                 Disponibil non-stop pentru situații de urgență
               </p>

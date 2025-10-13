@@ -161,7 +161,7 @@ const ContactForm = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold">Telefon</h3>
-                    <p className="text-muted-foreground">+40 123 456 789</p>
+                    <p className="text-muted-foreground">+40 727 554 554</p>
                   </div>
                 </div>
                 

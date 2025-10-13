@@ -119,7 +119,7 @@ const translations = {
     'contact.form.lastname': 'Prenume',
     'contact.form.lastname.placeholder': 'Prenumele dumneavoastră',
     'contact.form.email.placeholder': 'email@exemplu.ro',
-    'contact.form.phone.placeholder': '+40 123 456 789',
+    'contact.form.phone.placeholder': '+40 727 554 554',
     'contact.form.company': 'Compania',
     'contact.form.company.placeholder': 'Numele companiei (opțional)',
     'contact.form.subject': 'Subiect',
@@ -225,7 +225,7 @@ const translations = {
     'tractors.interested.title': 'Interesat de un tractor?',
     'tractors.interested.subtitle': 'Contactează-ne pentru mai multe informații, programări pentru vizionare sau negocieri de preț.',
     'tractors.contact': 'Contactează-ne',
-    'tractors.call': 'Sună acum: +40 123 456 789',
+    'tractors.call': 'Sună acum: +40 727 554 554',
     
     // Used Equipment Page
     'usedpage.title': 'Utilaje Second Hand',
@@ -241,7 +241,7 @@ const translations = {
     'usedpage.contact_btn': 'Solicită Informații',
     'usedpage.interested_title': 'Interesat de un utilaj?',
     'usedpage.interested_subtitle': 'Contactează-ne pentru mai multe informații, programări pentru vizionare sau negocieri de preț.',
-    'usedpage.call': 'Sună acum: +40 123 456 789',
+    'usedpage.call': 'Sună acum: +40 727 554 554',
     'usedpage.email': 'Trimite Email',
 
     // Common
@@ -488,7 +488,7 @@ const translations = {
     'contact.form.lastname': 'Last Name',
     'contact.form.lastname.placeholder': 'Your last name',
     'contact.form.email.placeholder': 'email@example.com',
-    'contact.form.phone.placeholder': '+40 123 456 789',
+    'contact.form.phone.placeholder': '+40 727 554 554',
     'contact.form.company': 'Company',
     'contact.form.company.placeholder': 'Company name (optional)',
     'contact.form.subject': 'Subject',
@@ -594,7 +594,7 @@ const translations = {
     'tractors.interested.title': 'Interested in a tractor?',
     'tractors.interested.subtitle': 'Contact us for more information, viewing appointments or price negotiations.',
     'tractors.contact': 'Contact Us',
-    'tractors.call': 'Call now: +40 123 456 789',
+    'tractors.call': 'Call now: +40 727 554 554',
     
     // Used Equipment Page
     'usedpage.title': 'Used Equipment',
@@ -610,7 +610,7 @@ const translations = {
     'usedpage.contact_btn': 'Request Information',
     'usedpage.interested_title': 'Interested in equipment?',
     'usedpage.interested_subtitle': 'Contact us for more information, viewing appointments or price negotiations.',
-    'usedpage.call': 'Call now: +40 123 456 789',
+    'usedpage.call': 'Call now: +40 727 554 554',
     'usedpage.email': 'Send Email',
 
     // Common
