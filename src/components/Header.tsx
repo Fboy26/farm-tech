@@ -29,7 +29,7 @@ const Header = () => {
   return (
     <header className="bg-background/95 backdrop-blur-sm border-b border-border sticky top-0 z-50">
       <div className="container mx-auto px-4">
-        {/* Top bar with contact info - hidden on mobile */}
+        {/* Top bar with banner styling and contact info */}
         <div className="hidden md:flex items-center justify-between py-2 border-b border-border/50">
           <div className="flex items-center space-x-6 text-sm text-muted-foreground">
             <div className="flex items-center space-x-2">
@@ -41,14 +41,34 @@ const Header = () => {
               <span>{t('header.email')}</span>
             </div>
           </div>
-          <div className="flex items-center gap-2">
-            <Settings className="w-6 h-6 text-primary" />
-            <div className="flex flex-col leading-tight">
-              <span className="text-lg font-bold text-primary">FARM</span>
-              <span className="text-lg font-bold text-primary">TECH</span>
+          
+          <div className="flex-1 flex justify-center mx-8">
+            <div className="flex items-center bg-primary px-6 py-2 rounded-sm gap-4">
+              {/* Left Logo */}
+              <div className="flex items-center gap-2 bg-white px-3 py-2 rounded-sm">
+                <Settings className="w-5 h-5 text-primary" />
+                <div className="flex flex-col leading-tight">
+                  <span className="text-sm font-bold text-primary">FARM</span>
+                  <span className="text-sm font-bold text-primary">TECH</span>
+                </div>
+                <span className="text-xs font-semibold text-primary">ROMANIA</span>
+              </div>
+              
+              {/* Center Text */}
+              <span className="text-2xl font-bold text-white tracking-wide">Schäffer</span>
+              
+              {/* Right Logo */}
+              <div className="flex items-center gap-2 bg-white px-3 py-2 rounded-sm">
+                <Settings className="w-5 h-5 text-primary" />
+                <div className="flex flex-col leading-tight">
+                  <span className="text-sm font-bold text-primary">FARM</span>
+                  <span className="text-sm font-bold text-primary">TECH</span>
+                </div>
+                <span className="text-xs font-semibold text-primary">ROMANIA</span>
+              </div>
             </div>
-            <span className="text-xs font-semibold text-primary">ROMANIA</span>
           </div>
+          
           <div className="flex items-center space-x-4">
             <Button 
               variant={language === "RO" ? "default" : "ghost"} 
