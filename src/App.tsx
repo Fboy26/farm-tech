@@ -22,6 +22,7 @@ import SchafferGallery from "./pages/SchafferGallery";
 import StrautmannGallery from "./pages/StrautmannGallery";
 import TeagleGallery from "./pages/TeagleGallery";
 import GoweilGallery from "./pages/GoweilGallery";
+import SipGallery from "./pages/SipGallery";
 import About from "./pages/About";
 import Services from "./pages/Services";
 import News from "./pages/News";
@@ -57,6 +58,7 @@ const App = () => (
             <Route path="/poze/strautmann" element={<StrautmannGallery />} />
             <Route path="/poze/teagle" element={<TeagleGallery />} />
             <Route path="/poze/goweil" element={<GoweilGallery />} />
+            <Route path="/poze/sip" element={<SipGallery />} />
             <Route path="/about" element={<About />} />
             <Route path="/services" element={<Services />} />
             <Route path="/news" element={<News />} />

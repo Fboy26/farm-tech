@@ -126,6 +126,8 @@ const Poze = () => {
                     navigate("/poze/teagle");
                   } else if (gallery.name === "Goweil") {
                     navigate("/poze/goweil");
+                  } else if (gallery.name === "SIP") {
+                    navigate("/poze/sip");
                   }
                 }}
                 className="relative aspect-square rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer group"
