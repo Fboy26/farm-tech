@@ -46,8 +46,8 @@ const EquipmentShowcase = () => {
         {/* Equipment Categories Links */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
           <Card className="shadow-card hover:shadow-elegant transition-smooth group animate-slide-up">
-            <CardContent className="p-8 text-center">
-              <div className="text-6xl mb-4">🚜</div>
+            <CardContent className="p-8">
+              <div className="text-6xl mb-6">🚜</div>
               <h3 className="text-2xl font-bold mb-4 text-foreground group-hover:text-primary transition-smooth">
                 {t('showcase.tractors.title')}
               </h3>
@@ -56,11 +56,11 @@ const EquipmentShowcase = () => {
               </p>
               <Button 
                 variant="modern" 
-                className="w-full group"
+                className="w-full group justify-start"
                 onClick={() => navigate('/utilaje-second-hand')}
               >
                 {t('showcase.tractors.btn')}
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                <ArrowRight className="w-4 h-4 ml-auto group-hover:translate-x-1 transition-transform" />
               </Button>
             </CardContent>
           </Card>
@@ -75,7 +75,7 @@ const EquipmentShowcase = () => {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
               </div>
-              <div className="p-8 text-center">
+              <div className="p-8">
                 <h3 className="text-2xl font-bold mb-4 text-foreground group-hover:text-primary transition-smooth">
                   {t('showcase.equipment.title')}
                 </h3>
@@ -84,11 +84,11 @@ const EquipmentShowcase = () => {
                 </p>
                 <Button 
                   variant="modern" 
-                  className="w-full group"
+                  className="w-full group justify-start"
                   onClick={() => window.open('https://www.schaeffer.de/en/construction/', '_blank')}
                 >
                   {t('showcase.equipment.btn')}
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                  <ArrowRight className="w-4 h-4 ml-auto group-hover:translate-x-1 transition-transform" />
                 </Button>
               </div>
             </CardContent>
