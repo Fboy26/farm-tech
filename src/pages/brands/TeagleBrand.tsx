@@ -201,30 +201,14 @@ const TeagleBrand = () => {
         <section className="py-16 bg-muted/30">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-bold text-foreground mb-8 text-center">Brochures & Resources</h2>
-            <div className="flex justify-center gap-6 mb-12">
+            <div className="flex justify-center mb-12">
               <a
-                href="/pdfs/teagle/product-catalog.pdf"
+                href="/pdfs/teagle/brochure.pdf"
                 download
                 className="flex items-center gap-2 px-6 py-3 bg-background rounded-lg shadow-sm hover:shadow-md transition-all"
               >
                 <FileText className="w-5 h-5 text-destructive" />
-                <span className="font-medium text-foreground">Product Catalog</span>
-              </a>
-              <a
-                href="/pdfs/teagle/spreaders.pdf"
-                download
-                className="flex items-center gap-2 px-6 py-3 bg-background rounded-lg shadow-sm hover:shadow-md transition-all"
-              >
-                <FileText className="w-5 h-5 text-destructive" />
-                <span className="font-medium text-foreground">Spreaders</span>
-              </a>
-              <a
-                href="/pdfs/teagle/bale-shredders.pdf"
-                download
-                className="flex items-center gap-2 px-6 py-3 bg-background rounded-lg shadow-sm hover:shadow-md transition-all"
-              >
-                <FileText className="w-5 h-5 text-destructive" />
-                <span className="font-medium text-foreground">Bale Shredders</span>
+                <span className="font-medium text-foreground">Download Brochure</span>
               </a>
             </div>
 
