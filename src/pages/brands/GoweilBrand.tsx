@@ -215,7 +215,7 @@ const GoweilBrand = () => {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              {[johnDeere, caseIH, telescopicLoader].map((img, i) => (
+              {["https://farmtech.ro/img/goweil/g1015-1.jpg", "https://farmtech.ro/img/goweil/gombi_f125-g5040.jpg", "https://farmtech.ro/img/goweil/ltmaster.jpg"].map((img, i) => (
                 <div key={i} className="aspect-[4/3] bg-muted rounded-lg overflow-hidden shadow-card hover:shadow-elegant transition-all">
                   <img
                     src={img}

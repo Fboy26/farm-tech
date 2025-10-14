@@ -223,7 +223,7 @@ const StrautmannBrand = () => {
 
             {/* Gallery */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              {[telescopicLoader, multiuseLoader, equipmentShowcase].map((img, i) => (
+              {["https://farmtech.ro/img/strautmann/HQ-1750.jpg", "https://farmtech.ro/img/strautmann/mega_vitesse_3401.jpg", "https://farmtech.ro/img/strautmann/sherpa140.jpg"].map((img, i) => (
                 <div key={i} className="aspect-[4/3] bg-muted rounded-lg overflow-hidden shadow-card hover:shadow-elegant transition-all">
                   <img
                     src={img}

@@ -215,7 +215,7 @@ const GarantKotteBrand = () => {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              {[catTH407a, wheelLoader, compactLoader].map((img, i) => (
+              {["https://farmtech.ro/img/garrant/garrant_d_axles.jpg", "https://farmtech.ro/img/garrant/garrant_patru_axles.jpg", "https://farmtech.ro/img/garrant/garrant_trei_axles.jpg"].map((img, i) => (
                 <div key={i} className="aspect-[4/3] bg-muted rounded-lg overflow-hidden shadow-card hover:shadow-elegant transition-all">
                   <img
                     src={img}

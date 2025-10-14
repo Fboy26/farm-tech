@@ -215,7 +215,7 @@ const TeagleBrand = () => {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              {[hayEquipment, cerealEquipment, constructionEquipment].map((img, i) => (
+              {["https://farmtech.ro/img/teagle/c12.jpg", "https://farmtech.ro/img/teagle/t505_xlm.jpg", "https://farmtech.ro/img/teagle/tomahawk_1010.jpg"].map((img, i) => (
                 <div key={i} className="aspect-[4/3] bg-muted rounded-lg overflow-hidden shadow-card hover:shadow-elegant transition-all">
                   <img
                     src={img}
