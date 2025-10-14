@@ -209,16 +209,30 @@ const StrautmannBrand = () => {
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-bold text-foreground mb-8 text-center">Brochures & Resources</h2>
             <div className="flex justify-center gap-6 mb-12">
-              {[1, 2, 3].map((i) => (
-                <a
-                  key={i}
-                  href="#"
-                  className="flex items-center gap-2 px-6 py-3 bg-background rounded-lg shadow-sm hover:shadow-md transition-all"
-                >
-                  <FileText className="w-5 h-5 text-destructive" />
-                  <span className="font-medium text-destructive">PDF</span>
-                </a>
-              ))}
+              <a
+                href="/pdfs/strautmann/product-catalog.pdf"
+                download
+                className="flex items-center gap-2 px-6 py-3 bg-background rounded-lg shadow-sm hover:shadow-md transition-all"
+              >
+                <FileText className="w-5 h-5 text-destructive" />
+                <span className="font-medium text-foreground">Product Catalog</span>
+              </a>
+              <a
+                href="/pdfs/strautmann/feeding-technology.pdf"
+                download
+                className="flex items-center gap-2 px-6 py-3 bg-background rounded-lg shadow-sm hover:shadow-md transition-all"
+              >
+                <FileText className="w-5 h-5 text-destructive" />
+                <span className="font-medium text-foreground">Feeding Tech</span>
+              </a>
+              <a
+                href="/pdfs/strautmann/mixer-wagons.pdf"
+                download
+                className="flex items-center gap-2 px-6 py-3 bg-background rounded-lg shadow-sm hover:shadow-md transition-all"
+              >
+                <FileText className="w-5 h-5 text-destructive" />
+                <span className="font-medium text-foreground">Mixer Wagons</span>
+              </a>
             </div>
 
             {/* Gallery */}
