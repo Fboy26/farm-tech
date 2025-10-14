@@ -32,6 +32,7 @@ import News from "./pages/News";
 import Contact from "./pages/Contact";
 import Dealers from "./pages/Dealers";
 import NotFound from "./pages/NotFound";
+import Brands from "./pages/Brands";
 import StrautmannBrand from "./pages/brands/StrautmannBrand";
 import TeagleBrand from "./pages/brands/TeagleBrand";
 import SipBrand from "./pages/brands/SipBrand";
@@ -80,6 +81,7 @@ const App = () => (
             <Route path="/news" element={<News />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/dealers" element={<Dealers />} />
+            <Route path="/brands" element={<Brands />} />
             <Route path="/brands/strautmann" element={<StrautmannBrand />} />
             <Route path="/brands/teagle" element={<TeagleBrand />} />
             <Route path="/brands/sip" element={<SipBrand />} />

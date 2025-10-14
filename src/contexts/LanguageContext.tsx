@@ -31,6 +31,7 @@ const translations = {
     'header.quote': 'Cerere Ofertă',
     'header.home': 'Acasă',
     'header.loaders': 'Încărcătoare',
+    'header.brands': 'Branduri',
     'header.accessories': 'Accesorii',
     'header.brochures': 'Brosuri / Produse',
     'header.company': 'Companie',
@@ -38,6 +39,12 @@ const translations = {
     'header.careers': 'Cariere',
     'header.photos': 'Poze',
     'header.used': 'Utilaje Second-Hand',
+    
+    // Brands Page
+    'brands.specialty': 'Specialitate',
+    'brands.view_details': 'Vezi Detalii',
+    'brands.cta.title': 'Aveți nevoie de ajutor în alegerea brandului potrivit?',
+    'brands.cta.subtitle': 'Echipa noastră de experți vă poate ghida spre soluția perfectă pentru nevoile dumneavoastră.',
     
     // Poze Page
     'poze.title': 'POZE',
@@ -400,6 +407,7 @@ const translations = {
     'header.quote': 'Request Quote',
     'header.home': 'Home',
     'header.loaders': 'Loaders',
+    'header.brands': 'Brands',
     'header.accessories': 'Accessories',
     'header.brochures': 'Brochures / Products',
     'header.company': 'Company',
@@ -407,6 +415,12 @@ const translations = {
     'header.careers': 'Careers',
     'header.photos': 'Photos',
     'header.used': 'Used Equipment',
+    
+    // Brands Page
+    'brands.specialty': 'Specialty',
+    'brands.view_details': 'View Details',
+    'brands.cta.title': 'Need help choosing the right brand?',
+    'brands.cta.subtitle': 'Our team of experts can guide you to the perfect solution for your needs.',
     
     // Poze Page
     'poze.title': 'PHOTOS',

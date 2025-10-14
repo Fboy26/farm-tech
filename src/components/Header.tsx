@@ -18,6 +18,7 @@ const Header = () => {
   const navigation = [
     { key: "header.home", href: "/" },
     { key: "header.loaders", href: "/incarcatoare" },
+    { key: "header.brands", href: "/brands" },
     { key: "header.accessories", href: "/accesorii" },
     { key: "header.brochures", href: "/brosuri" },
     { key: "header.company", href: "/companie" },
