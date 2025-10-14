@@ -32,6 +32,16 @@ import News from "./pages/News";
 import Contact from "./pages/Contact";
 import Dealers from "./pages/Dealers";
 import NotFound from "./pages/NotFound";
+import StrautmannBrand from "./pages/brands/StrautmannBrand";
+import TeagleBrand from "./pages/brands/TeagleBrand";
+import SipBrand from "./pages/brands/SipBrand";
+import GoweilBrand from "./pages/brands/GoweilBrand";
+import GarantKotteBrand from "./pages/brands/GarantKotteBrand";
+import McConnelBrand from "./pages/brands/McConnelBrand";
+import MurskaBrand from "./pages/brands/MurskaBrand";
+import TehnosBrand from "./pages/brands/TehnosBrand";
+import ChiodaBrand from "./pages/brands/ChiodaBrand";
+import SchaefferBrand from "./pages/brands/SchaefferBrand";
 
 const queryClient = new QueryClient();
 
@@ -70,6 +80,16 @@ const App = () => (
             <Route path="/news" element={<News />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/dealers" element={<Dealers />} />
+            <Route path="/brands/strautmann" element={<StrautmannBrand />} />
+            <Route path="/brands/teagle" element={<TeagleBrand />} />
+            <Route path="/brands/sip" element={<SipBrand />} />
+            <Route path="/brands/goweil" element={<GoweilBrand />} />
+            <Route path="/brands/garant-kotte" element={<GarantKotteBrand />} />
+            <Route path="/brands/mcconnel" element={<McConnelBrand />} />
+            <Route path="/brands/murska" element={<MurskaBrand />} />
+            <Route path="/brands/tehnos" element={<TehnosBrand />} />
+            <Route path="/brands/chioda" element={<ChiodaBrand />} />
+            <Route path="/brands/schaeffer" element={<SchaefferBrand />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </BrowserRouter>
