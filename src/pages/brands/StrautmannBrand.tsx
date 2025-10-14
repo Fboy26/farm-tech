@@ -220,11 +220,11 @@ const StrautmannBrand = () => {
 
             {/* Gallery */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              {[1, 2, 3].map((i) => (
+              {["https://farmtech.ro/img/strautmann/image1.jpg", "https://farmtech.ro/img/strautmann/image2.jpg", "https://farmtech.ro/img/strautmann/image3.jpg"].map((img, i) => (
                 <div key={i} className="aspect-[4/3] bg-muted rounded-lg overflow-hidden shadow-card hover:shadow-elegant transition-all">
                   <img
-                    src={`https://farmtech.ro/img/strautmann/image${i}.jpg`}
-                    alt={`Strautmann Machine ${i}`}
+                    src={img}
+                    alt={`Strautmann Machine ${i + 1}`}
                     className="w-full h-full object-cover"
                     onError={(e) => {
                       e.currentTarget.src = "/placeholder.svg";
