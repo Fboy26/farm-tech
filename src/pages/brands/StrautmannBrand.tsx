@@ -9,6 +9,9 @@ import { Textarea } from "@/components/ui/textarea";
 import { ArrowLeft, Tractor, Truck, FileText, ExternalLink } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { toast } from "sonner";
+import telescopicLoader from "@/assets/telescopic-loader.jpg";
+import multiuseLoader from "@/assets/multiuse-loader.jpg";
+import equipmentShowcase from "@/assets/equipment-showcase.jpg";
 
 const StrautmannBrand = () => {
   const navigate = useNavigate();
@@ -220,15 +223,12 @@ const StrautmannBrand = () => {
 
             {/* Gallery */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              {["https://farmtech.ro/img/strautmann/image1.jpg", "https://farmtech.ro/img/strautmann/image2.jpg", "https://farmtech.ro/img/strautmann/image3.jpg"].map((img, i) => (
+              {[telescopicLoader, multiuseLoader, equipmentShowcase].map((img, i) => (
                 <div key={i} className="aspect-[4/3] bg-muted rounded-lg overflow-hidden shadow-card hover:shadow-elegant transition-all">
                   <img
                     src={img}
                     alt={`Strautmann Machine ${i + 1}`}
                     className="w-full h-full object-cover"
-                    onError={(e) => {
-                      e.currentTarget.src = "/placeholder.svg";
-                    }}
                   />
                 </div>
               ))}

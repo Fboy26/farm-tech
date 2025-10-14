@@ -7,6 +7,9 @@ import { Input } from "@/components/ui/input";
 import { ArrowLeft, Tractor, Truck, FileText, ExternalLink } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { toast } from "sonner";
+import johnDeere from "@/assets/john-deere-6420.jpg";
+import caseIH from "@/assets/case-ih-mx270.jpg";
+import telescopicLoader from "@/assets/telescopic-loader.jpg";
 
 const GoweilBrand = () => {
   const navigate = useNavigate();
@@ -212,15 +215,12 @@ const GoweilBrand = () => {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              {["https://farmtech.ro/img/goweil/image1.jpg", "https://farmtech.ro/img/goweil/image2.jpg", "https://farmtech.ro/img/goweil/image3.jpg"].map((img, i) => (
+              {[johnDeere, caseIH, telescopicLoader].map((img, i) => (
                 <div key={i} className="aspect-[4/3] bg-muted rounded-lg overflow-hidden shadow-card hover:shadow-elegant transition-all">
                   <img
                     src={img}
                     alt={`Göweil Machine ${i + 1}`}
                     className="w-full h-full object-cover"
-                    onError={(e) => {
-                      e.currentTarget.src = "/placeholder.svg";
-                    }}
                   />
                 </div>
               ))}
