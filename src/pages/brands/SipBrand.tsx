@@ -7,6 +7,9 @@ import { Input } from "@/components/ui/input";
 import { ArrowLeft, Tractor, Truck, FileText, ExternalLink } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { toast } from "sonner";
+import hayEquipment from "@/assets/hay-equipment.jpg";
+import servicesMaintenace from "@/assets/services-maintenance.jpg";
+import heroFarmingEquipment from "@/assets/hero-farming-equipment.jpg";
 
 const SipBrand = () => {
   const navigate = useNavigate();
@@ -212,15 +215,12 @@ const SipBrand = () => {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              {["disc_mower.jpg", "spider_1500.jpg", "star.jpg"].map((img, i) => (
+              {[hayEquipment, servicesMaintenace, heroFarmingEquipment].map((img, i) => (
                 <div key={i} className="aspect-[4/3] bg-muted rounded-lg overflow-hidden shadow-card hover:shadow-elegant transition-all">
                   <img
-                    src={`https://farmtech.ro/img/sip/${img}`}
+                    src={img}
                     alt={`SIP Machine ${i + 1}`}
                     className="w-full h-full object-cover"
-                    onError={(e) => {
-                      e.currentTarget.src = "/placeholder.svg";
-                    }}
                   />
                 </div>
               ))}
