@@ -83,7 +83,7 @@ const Brands = () => {
       specialty: "Agricultural Equipment",
       country: "Italy",
       route: "/brands/chioda",
-      logo: "https://farmtech.ro/promotion/offetta/Chioda.webp",
+      logo: "https://farmtech.ro/promotion/offerta/Chioda.webp",
     },
     {
       name: "SCHAEFFER",
