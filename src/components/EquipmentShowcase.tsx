@@ -65,7 +65,7 @@ const EquipmentShowcase = () => {
                 <Button 
                   variant="modern" 
                   className="w-full group justify-start"
-                  onClick={() => navigate('/utilaje-second-hand')}
+                  onClick={() => window.open('https://buyback22.ro', '_blank')}
                 >
                   {t('showcase.tractors.btn')}
                   <ArrowRight className="w-4 h-4 ml-auto group-hover:translate-x-1 transition-transform" />
