@@ -120,14 +120,7 @@ const TehnosBrand = () => {
               <div>
                 <div className="bg-background rounded-lg p-6 shadow-card">
                   <div className="space-y-4 mb-6">
-                    <Button 
-                      variant="modern" 
-                      className="w-full"
-                      onClick={() => navigate('/utilaje-second-hand')}
-                    >
-                      Check Stock Machines
-                    </Button>
-                    <Button 
+                    <Button
                       variant="outline" 
                       className="w-full border-destructive text-destructive hover:bg-destructive hover:text-white"
                     >
