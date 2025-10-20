@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { ArrowRight } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
+import farmtechLogo from "@/assets/farmtech-logo-red.png";
 
 const Brands = () => {
   const navigate = useNavigate();
@@ -18,7 +19,6 @@ const Brands = () => {
       specialty: "Compactaders, Mixers, Balers, Indirts",
       country: "Germany",
       route: "/brands/strautmann",
-      logo: "https://farmtech.ro/promotion/offerta/Strautmann.webp",
     },
     {
       name: "TEAGLE",
@@ -26,7 +26,6 @@ const Brands = () => {
       specialty: "Spreaders, Grain Baggers, Mixer Wagons",
       country: "United Kingdom",
       route: "/brands/teagle",
-      logo: "https://farmtech.ro/promotion/offerta/Teagle.webp",
     },
     {
       name: "SIP",
@@ -34,7 +33,6 @@ const Brands = () => {
       specialty: "Disc Mowers, Tedders, Rakes, Spreaders",
       country: "Slovenia",
       route: "/brands/sip",
-      logo: "https://farmtech.ro/promotion/offerta/SIP.webp",
     },
     {
       name: "GÖWEIL",
@@ -42,7 +40,6 @@ const Brands = () => {
       specialty: "Round Balers, Square Balers, Bale Wrappers",
       country: "Austria",
       route: "/brands/goweil",
-      logo: "https://farmtech.ro/promotion/offerta/Goweil.webp",
     },
     {
       name: "GARANT KOTTE",
@@ -50,7 +47,6 @@ const Brands = () => {
       specialty: "Slurry Tankers, Vacuum Tankers, Spreaders",
       country: "Germany",
       route: "/brands/garant-kotte",
-      logo: "https://farmtech.ro/promotion/offerta/Garant.webp",
     },
     {
       name: "MCCONNEL",
@@ -58,7 +54,6 @@ const Brands = () => {
       specialty: "Hedge Cutters, Topper Mowers, Verge Mowers",
       country: "United Kingdom",
       route: "/brands/mcconnel",
-      logo: "https://farmtech.ro/promotion/offerta/McConnel.webp",
     },
     {
       name: "MURSKA",
@@ -66,7 +61,6 @@ const Brands = () => {
       specialty: "Grain Mills, Crushers",
       country: "Finland",
       route: "/brands/murska",
-      logo: "https://farmtech.ro/promotion/offerta/Murska.webp",
     },
     {
       name: "TEHNOS",
@@ -74,7 +68,6 @@ const Brands = () => {
       specialty: "Agricultural Attachments",
       country: "Slovenia",
       route: "/brands/tehnos",
-      logo: "https://farmtech.ro/promotion/offerta/Tehnos.webp",
     },
     {
       name: "CHIODA",
@@ -82,7 +75,6 @@ const Brands = () => {
       specialty: "Agricultural Equipment",
       country: "Italy",
       route: "/brands/chioda",
-      logo: "https://farmtech.ro/promotion/offerta/Chioda.webp",
     },
     {
       name: "SCHAEFFER",
@@ -90,7 +82,6 @@ const Brands = () => {
       specialty: "Compact Loaders, Wheel Loaders, Telescopic Loaders",
       country: "Germany",
       route: "/brands/schaeffer",
-      logo: "https://farmtech.ro/promotion/offerta/Schaeffer.webp",
     },
   ];
 
@@ -135,8 +126,8 @@ const Brands = () => {
                       </div>
                       <div className="w-16 h-16 flex items-center justify-center bg-white rounded-lg p-2 shadow-sm">
                         <img 
-                          src={brand.logo} 
-                          alt={`${brand.name} logo`}
+                          src={farmtechLogo} 
+                          alt="FarmTech Romania logo"
                           className="w-full h-full object-contain"
                         />
                       </div>
