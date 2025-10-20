@@ -35,9 +35,10 @@ const buttonVariants = cva(
 );
 
 export interface ButtonProps
-  extends React.ButtonHTMLAttributes<HTMLButtonElement>,
-    VariantProps<typeof buttonVariants> {
+  extends Omit<React.ButtonHTMLAttributes<HTMLButtonElement>, 'size'> {
   asChild?: boolean;
+  variant?: "default" | "destructive" | "outline" | "secondary" | "ghost" | "link" | "hero" | "modern" | "premium";
+  size?: "default" | "sm" | "lg" | "xl" | "icon";
 }
 
 const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
