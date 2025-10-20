@@ -212,9 +212,11 @@ const TeagleBrand = () => {
                     <a
                       key={brochure.id}
                       href={brochure.file_path}
-                      download
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="flex items-center gap-2 px-6 py-3 bg-background rounded-lg shadow-sm hover:shadow-md transition-all"
                       title={brochure.description || brochure.title}
+                      aria-label={`Open brochure: ${brochure.title}`}
                     >
                       <FileText className="w-5 h-5 text-destructive" />
                       <span className="font-medium text-foreground">{brochure.title}</span>
