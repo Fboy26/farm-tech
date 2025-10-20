@@ -210,12 +210,14 @@ const StrautmannBrand = () => {
             <h2 className="text-3xl font-bold text-foreground mb-8 text-center">Brochures & Resources</h2>
             <div className="flex justify-center mb-12">
               <a
-                href="/pdfs/strautmann/brochure.pdf"
-                download
+                href="/pdfs/strautmann/eVerti-Feed_DE_10.2024.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center gap-2 px-6 py-3 bg-background rounded-lg shadow-sm hover:shadow-md transition-all"
+                aria-label="Open Strautmann brochure"
               >
                 <FileText className="w-5 h-5 text-destructive" />
-                <span className="font-medium text-foreground">Download Brochure</span>
+                <span className="font-medium text-foreground">eVerti-Feed Brochure</span>
               </a>
             </div>
 
