@@ -19,7 +19,7 @@ const Brands = () => {
       specialty: "Compactaders, Mixers, Balers, Indirts",
       country: "Germany",
       route: "/brands/strautmann",
-      logo: "https://farmtech.ro/promotion/offerta/Strautmann.webp",
+      logo: "https://www.strautmann.com/sites/default/files/styles/16_9/public/2021-12/logo_strautmann_-_strautmann_gelb_-_gruen_8_5_2.jpg?itok=kkb70yXK",
     },
     {
       name: "TEAGLE",
@@ -27,7 +27,7 @@ const Brands = () => {
       specialty: "Spreaders, Grain Baggers, Mixer Wagons",
       country: "United Kingdom",
       route: "/brands/teagle",
-      logo: "https://farmtech.ro/promotion/offerta/Teagle.webp",
+      logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXQ9tcB-OQuOtbjIx9WbWXpEqmSgcRAOvJrQ&s",
     },
     {
       name: "SIP",
@@ -35,7 +35,7 @@ const Brands = () => {
       specialty: "Disc Mowers, Tedders, Rakes, Spreaders",
       country: "Slovenia",
       route: "/brands/sip",
-      logo: "https://farmtech.ro/promotion/offerta/SIP.webp",
+      logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ1KkclN3bo5SmYf9ZJX0BSq10CEEPRpXhTuOtPLrILoCjDrJC5kimpZmuU05zQu8IGV4&usqp=CAU",
     },
     {
       name: "GÖWEIL",
@@ -43,7 +43,7 @@ const Brands = () => {
       specialty: "Round Balers, Square Balers, Bale Wrappers",
       country: "Austria",
       route: "/brands/goweil",
-      logo: "https://farmtech.ro/promotion/offerta/Goweil.webp",
+      logo: "https://www.goeweil.com/fileadmin/user_upload/Bilder/Downloads/Logo/logo_BG-Blue_RGB_goeweil-bnl.jpg",
     },
     {
       name: "GARANT KOTTE",
@@ -51,7 +51,7 @@ const Brands = () => {
       specialty: "Slurry Tankers, Vacuum Tankers, Spreaders",
       country: "Germany",
       route: "/brands/garant-kotte",
-      logo: "https://farmtech.ro/promotion/offerta/Garant.webp",
+      logo: "https://www.continentalsoiltechnology.com/wp-content/uploads/2015/03/Logo_garant_CMYK.gif",
     },
     {
       name: "MCCONNEL",
@@ -59,7 +59,7 @@ const Brands = () => {
       specialty: "Hedge Cutters, Topper Mowers, Verge Mowers",
       country: "United Kingdom",
       route: "/brands/mcconnel",
-      logo: "https://farmtech.ro/promotion/offerta/McConnel.webp",
+      logo: "https://cdn.prod.website-files.com/675027751293b80b8adb9f0d/6760528d7623048bcd55099a_McConnel_logo_large.jpg",
     },
     {
       name: "MURSKA",
@@ -67,7 +67,7 @@ const Brands = () => {
       specialty: "Grain Mills, Crushers",
       country: "Finland",
       route: "/brands/murska",
-      logo: "https://farmtech.ro/promotion/offerta/Murska.webp",
+      logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzJJ5_qqJX_2ppWvElm0qHWvyN2roZqkqltg&s",
     },
     {
       name: "TEHNOS",
@@ -75,7 +75,7 @@ const Brands = () => {
       specialty: "Agricultural Attachments",
       country: "Slovenia",
       route: "/brands/tehnos",
-      logo: "https://farmtech.ro/promotion/offerta/Tehnos.webp",
+      logo: "https://getlogo.net/wp-content/uploads/2020/07/tehnos-d-o-o-logo-vector.png",
     },
     {
       name: "CHIODA",
@@ -83,7 +83,7 @@ const Brands = () => {
       specialty: "Agricultural Equipment",
       country: "Italy",
       route: "/brands/chioda",
-      logo: "https://farmtech.ro/promotion/offerta/Chioda.webp",
+      logo: "https://chioda-italy.com/wp-content/uploads/2023/10/chioda-italy-logo-new.png",
     },
     {
       name: "SCHAEFFER",
@@ -91,7 +91,7 @@ const Brands = () => {
       specialty: "Compact Loaders, Wheel Loaders, Telescopic Loaders",
       country: "Germany",
       route: "/brands/schaeffer",
-      logo: "https://farmtech.ro/promotion/offerta/Schaeffer.webp",
+      logo: "https://www.ezagrar.at/static/9621915ce823350f9005d9448d9abcfc/65dc7a1b9ed01Schffer-Logo-3C-RGB.png",
     },
   ];
 
