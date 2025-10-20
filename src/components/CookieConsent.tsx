@@ -140,8 +140,8 @@ const CookieConsent = () => {
             
             <div className="flex flex-col sm:flex-row gap-3 justify-center pt-2">
               <Button
-                variant="outline"
-                size="sm"
+                variant={"outline" as const}
+                size={"sm" as const}
                 onClick={() => setShowSettings(true)}
                 className="text-xs order-3 sm:order-1"
               >
@@ -149,16 +149,16 @@ const CookieConsent = () => {
                 Setări Cookie
               </Button>
               <Button
-                variant="default"
-                size="sm"
+                variant={"default" as const}
+                size={"sm" as const}
                 onClick={handleAcceptAll}
                 className="text-xs bg-foreground text-background hover:bg-foreground/90 order-1 sm:order-2"
               >
                 Accept și merg mai departe
               </Button>
               <Button
-                variant="outline"
-                size="sm"
+                variant={"outline" as const}
+                size={"sm" as const}
                 onClick={handleDecline}
                 className="text-xs order-2 sm:order-3"
               >
@@ -206,7 +206,7 @@ const CookieConsent = () => {
                           <CardTitle className="text-base flex items-center space-x-2">
                             <span>{type.title}</span>
                             {type.required && (
-                              <Badge variant="secondary" className="text-xs">
+                              <Badge variant={"secondary" as const} className="text-xs">
                                 Necesar
                               </Badge>
                             )}
@@ -234,21 +234,21 @@ const CookieConsent = () => {
 
             <div className="flex flex-col sm:flex-row gap-3 pt-4">
               <Button
-                variant="outline"
+                variant={"outline" as const}
                 onClick={() => setShowSettings(false)}
                 className="flex-1"
               >
                 Anulează
               </Button>
               <Button
-                variant="ghost"
+                variant={"ghost" as const}
                 onClick={handleAcceptNecessary}
                 className="flex-1"
               >
                 Doar necesare
               </Button>
               <Button
-                variant="modern"
+                variant={"default" as const}
                 onClick={handleSavePreferences}
                 className="flex-1"
               >
