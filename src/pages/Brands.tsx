@@ -114,18 +114,13 @@ const Brands = () => {
                   onClick={() => navigate(brand.route)}
                 >
                   <CardContent className="p-6">
-                    <div className="flex items-start justify-between mb-4">
-                      <div>
-                        <h3 className="text-2xl font-bold text-foreground group-hover:text-primary transition-smooth mb-2">
-                          {brand.name}
-                        </h3>
-                        <p className="text-sm text-muted-foreground font-medium">
-                          {brand.country}
-                        </p>
-                      </div>
-                      <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-smooth">
-                        <span className="text-xl font-bold">{brand.name.charAt(0)}</span>
-                      </div>
+                    <div className="mb-4">
+                      <h3 className="text-2xl font-bold text-foreground group-hover:text-primary transition-smooth mb-2">
+                        {brand.name}
+                      </h3>
+                      <p className="text-sm text-muted-foreground font-medium">
+                        {brand.country}
+                      </p>
                     </div>
 
                     <p className="text-muted-foreground mb-4 line-clamp-2">
