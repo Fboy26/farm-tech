@@ -7,6 +7,7 @@ import { Input } from "@/components/ui/input";
 import { ArrowLeft, Tractor, Truck, FileText, ExternalLink } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { toast } from "sonner";
+import { useBrochures } from "@/hooks/useBrochures";
 import hayEquipment from "@/assets/hay-equipment.jpg";
 import cerealEquipment from "@/assets/cereal-equipment.jpg";
 import constructionEquipment from "@/assets/construction-equipment.jpg";
@@ -14,6 +15,7 @@ import constructionEquipment from "@/assets/construction-equipment.jpg";
 const TeagleBrand = () => {
   const navigate = useNavigate();
   const { t } = useLanguage();
+  const { data: brochures, isLoading: brochuresLoading } = useBrochures('teagle');
   const [formData, setFormData] = useState({
     name: "",
     company: "",
@@ -202,14 +204,26 @@ const TeagleBrand = () => {
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-bold text-foreground mb-8 text-center">Brochures & Resources</h2>
             <div className="flex justify-center mb-12">
-              <a
-                href="/pdfs/teagle/brochure.pdf"
-                download
-                className="flex items-center gap-2 px-6 py-3 bg-background rounded-lg shadow-sm hover:shadow-md transition-all"
-              >
-                <FileText className="w-5 h-5 text-destructive" />
-                <span className="font-medium text-foreground">Download Brochure</span>
-              </a>
+              {brochuresLoading ? (
+                <div className="text-muted-foreground">Loading brochures...</div>
+              ) : brochures && brochures.length > 0 ? (
+                <div className="flex flex-wrap gap-4 justify-center">
+                  {brochures.map((brochure) => (
+                    <a
+                      key={brochure.id}
+                      href={brochure.file_path}
+                      download
+                      className="flex items-center gap-2 px-6 py-3 bg-background rounded-lg shadow-sm hover:shadow-md transition-all"
+                      title={brochure.description || brochure.title}
+                    >
+                      <FileText className="w-5 h-5 text-destructive" />
+                      <span className="font-medium text-foreground">{brochure.title}</span>
+                    </a>
+                  ))}
+                </div>
+              ) : (
+                <div className="text-muted-foreground">No brochures available</div>
+              )}
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
