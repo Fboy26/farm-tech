@@ -235,7 +235,7 @@ const MurskaBrand = () => {
           </div>
         </section>
       </main>
-      <Footer />
+      <Footer brandName="Murska" />
     </div>
   );
 };

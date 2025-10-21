@@ -235,7 +235,7 @@ const McConnelBrand = () => {
           </div>
         </section>
       </main>
-      <Footer />
+      <Footer brandName="McConnel" />
     </div>
   );
 };

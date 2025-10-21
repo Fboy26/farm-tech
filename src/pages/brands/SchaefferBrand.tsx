@@ -249,7 +249,7 @@ const SchaefferBrand = () => {
           </div>
         </section>
       </main>
-      <Footer />
+      <Footer brandLogo="https://www.schaffer-loaders.com/typo3conf/ext/schaffer_template/Resources/Public/Images/schaffer-logo.png" brandName="Schaffer" />
     </div>
   );
 };

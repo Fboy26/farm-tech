@@ -235,7 +235,7 @@ const ChiodaBrand = () => {
           </div>
         </section>
       </main>
-      <Footer />
+      <Footer brandLogo="https://www.chiodi.it/images/logo-chiodi.png" brandName="Chiodi" />
     </div>
   );
 };

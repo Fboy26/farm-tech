@@ -223,7 +223,7 @@ const TehnosBrand = () => {
           </div>
         </section>
       </main>
-      <Footer />
+      <Footer brandName="Tehnos" />
     </div>
   );
 };

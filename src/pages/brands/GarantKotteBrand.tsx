@@ -223,7 +223,7 @@ const GarantKotteBrand = () => {
           </div>
         </section>
       </main>
-      <Footer />
+      <Footer brandLogo="https://kotte-landtechnik.de/wp-content/uploads/2021/03/kotte-logo.png" brandName="Kotte Garant" />
     </div>
   );
 };

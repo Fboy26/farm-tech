@@ -244,7 +244,7 @@ const StrautmannBrand = () => {
           </div>
         </section>
       </main>
-      <Footer />
+      <Footer brandLogo="https://www.strautmann.com/typo3conf/ext/strautmann_template/Resources/Public/Images/strautmann-logo.svg" brandName="Strautmann" />
     </div>
   );
 };

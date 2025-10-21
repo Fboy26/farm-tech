@@ -223,7 +223,7 @@ const GoweilBrand = () => {
           </div>
         </section>
       </main>
-      <Footer />
+      <Footer brandLogo="https://www.goweil.com/typo3conf/ext/goweil_template/Resources/Public/Images/goweil-logo.svg" brandName="Goweil" />
     </div>
   );
 };

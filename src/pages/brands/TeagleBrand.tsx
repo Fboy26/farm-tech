@@ -249,7 +249,7 @@ const TeagleBrand = () => {
           </div>
         </section>
       </main>
-      <Footer />
+      <Footer brandLogo="https://www.teagle.co.uk/wp-content/uploads/2021/03/teagle-logo.png" brandName="Teagle" />
     </div>
   );
 };

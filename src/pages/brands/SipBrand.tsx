@@ -223,7 +223,7 @@ const SipBrand = () => {
           </div>
         </section>
       </main>
-      <Footer />
+      <Footer brandName="SIP" />
     </div>
   );
 };
