@@ -31,29 +31,11 @@ const Header = () => {
   return (
     <header className="bg-background/95 backdrop-blur-sm border-b border-border sticky top-0 z-50 shadow-sm">
       {/* Full width red top bar */}
-      <div className="hidden md:block py-1.5 border-b border-border/50 bg-primary w-full">
+      <div className="hidden md:block py-3 border-b border-border/50 bg-primary w-full">
         <div className="container mx-auto px-4">
-          <div className="flex items-center justify-center gap-3 mb-1.5">
-            {/* Left Logo - Wider */}
-            <div className="bg-white rounded-sm px-6 py-1.5 shadow-lg">
-              <img 
-                src={farmtechLogo} 
-                alt="Farm Tech Romania" 
-                className="h-12 w-auto"
-              />
-            </div>
-            
+          <div className="flex items-center justify-center mb-1.5">
             {/* Center Text */}
-            <span className="text-3xl font-bold text-white tracking-wider drop-shadow-lg px-6">Schäffer</span>
-            
-            {/* Right Logo - Wider */}
-            <div className="bg-white rounded-sm px-6 py-1.5 shadow-lg">
-              <img 
-                src={farmtechLogo} 
-                alt="Farm Tech Romania" 
-                className="h-12 w-auto"
-              />
-            </div>
+            <span className="text-3xl font-bold text-white tracking-wider drop-shadow-lg">Schäffer</span>
           </div>
           
           {/* Bottom info bar */}
