@@ -57,18 +57,7 @@ const Header = () => {
           </div>
           
           {/* Bottom info bar */}
-          <div className="flex items-center justify-between max-w-4xl mx-auto px-4 pb-1">
-            <div className="flex items-center gap-6 text-sm text-white/95">
-              <a href="tel:+40727554554" className="flex items-center gap-2 hover:text-white transition-colors font-medium">
-                <Phone className="w-4 h-4" />
-                <span>{t('header.phone')}</span>
-              </a>
-              <a href="mailto:office@farmtech.ro" className="flex items-center gap-2 hover:text-white transition-colors font-medium">
-                <Mail className="w-4 h-4" />
-                <span>{t('header.email')}</span>
-              </a>
-            </div>
-            
+          <div className="flex items-center justify-end max-w-4xl mx-auto px-4 pb-1">
             <div className="flex items-center gap-2">
               <Button 
                 variant={language === "RO" ? "secondary" : "ghost"} 

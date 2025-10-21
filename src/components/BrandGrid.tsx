@@ -116,13 +116,11 @@ const BrandGrid = () => {
                 className="relative p-6 text-center hover:shadow-lg transition-all duration-300 hover:-translate-y-1 h-full flex flex-col items-center justify-center overflow-hidden bg-cover bg-center bg-no-repeat"
                 style={{ backgroundImage: `url(${brand.image})` }}
               >
-                <div className="absolute inset-0 bg-background/30"></div>
+                <div className="absolute inset-0 bg-black/20"></div>
                 <div className="relative z-10 flex flex-col items-center">
-                  <button className={`${brand.badgeColor} text-white px-4 py-2 rounded font-semibold text-sm uppercase mb-4 transition-colors`}>
+                  <button className={`${brand.badgeColor} text-white px-6 py-3 rounded font-bold text-base uppercase shadow-lg transition-colors`}>
                     {brand.name}
                   </button>
-                  <h3 className="text-xl font-bold mb-2">{brand.name}</h3>
-                  <p className="text-muted-foreground text-sm">{brand.category}</p>
                 </div>
               </Card>
             </a>
