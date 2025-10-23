@@ -97,8 +97,8 @@ const Incarcatoare = () => {
           <div className="container mx-auto px-4">
             <Tabs defaultValue="agricultural" className="w-full">
               <TabsList className="grid w-full max-w-md mx-auto grid-cols-2 mb-12">
-                <TabsTrigger value="agricultural" className="text-base">Echipamente Agricole</TabsTrigger>
-                <TabsTrigger value="construction" className="text-base">Echipamente Construcții</TabsTrigger>
+                <TabsTrigger value="agricultural" className="text-base">Încărcătoare Agricole</TabsTrigger>
+                <TabsTrigger value="construction" className="text-base">Încărcătoare Construcții</TabsTrigger>
               </TabsList>
 
               <TabsContent value="agricultural" className="mt-0">
