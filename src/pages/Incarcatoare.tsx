@@ -11,6 +11,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import compactLoader from "@/assets/compact-loader-nav.jpg";
 import wheelLoader from "@/assets/wheel-loader-nav.jpg";
 import telescopicLoader from "@/assets/telescopic-loader-nav.jpg";
+import constructionImage from "@/assets/construction-equipment.jpg";
 
 const Incarcatoare = () => {
   const navigate = useNavigate();
@@ -43,63 +44,6 @@ const Incarcatoare = () => {
       features: [t('loaders.feature7'), t('loaders.feature8'), t('loaders.feature9')],
       models: ["2345 T", "2345 T SLT", "3550 T", "3550 T SLT", "+5 altele"],
       route: "/incarcatoare/telescopice"
-    }
-  ];
-
-  const constructionLoaders = [
-    {
-      model: "2345 T",
-      power: "33 kW (45 CP)",
-      weight: "3300kg / cab 3600kg",
-      height: "2.880 mm"
-    },
-    {
-      model: "2345 T SLT",
-      power: "33 KW (45 CP)",
-      weight: "3300 KG",
-      height: "3750 mm"
-    },
-    {
-      model: "3550 T",
-      power: "37 KW (50 CP)",
-      weight: "4200 kg / cab 4400 kg",
-      height: "3850 mm"
-    },
-    {
-      model: "3550 T SLT",
-      power: "37 kW (50 CP)",
-      weight: "4200 kg",
-      height: "3850 mm"
-    },
-    {
-      model: "5680 T",
-      power: "55 kW (75 CP)",
-      weight: "4900kg / cab 5100kg",
-      height: "4250 MM"
-    },
-    {
-      model: "6680 T",
-      power: "55 kW (75 CP)",
-      weight: "6000 kg",
-      height: "4900 mm"
-    },
-    {
-      model: "8620 T",
-      power: "75 kW (102 CP)",
-      weight: "7050 kg / 7950 kg",
-      height: "5200 mm"
-    },
-    {
-      model: "9640 T",
-      power: "100 kW (136 CP)",
-      weight: "9700 kg",
-      height: "5400 MM"
-    },
-    {
-      model: "9660 T",
-      power: "115 kW (157 CP)",
-      weight: "13000 kg",
-      height: "6100 MM"
     }
   ];
 
@@ -220,61 +164,37 @@ const Incarcatoare = () => {
               </TabsContent>
 
               <TabsContent value="construction" className="mt-0">
-                <div className="mb-12 text-center">
-                  <h2 className="text-3xl font-bold mb-4 text-foreground">Încărcătoare Telescopice pentru Construcții</h2>
-                  <p className="text-muted-foreground max-w-2xl mx-auto">
-                    Încărcătoare articulate telescopice SCHÄFFER pentru aplicații intensive în construcții
-                  </p>
-                </div>
-
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                  {constructionLoaders.map((loader, index) => (
-                    <Card key={loader.model} className="shadow-card hover:shadow-elegant transition-smooth group animate-slide-up" style={{ animationDelay: `${index * 0.1}s` }}>
-                      <CardContent className="p-6">
-                        <Badge className="mb-4 bg-destructive text-destructive-foreground font-semibold">
-                          {loader.model}
-                        </Badge>
-                        
-                        <h3 className="text-xl font-bold mb-4 text-foreground group-hover:text-primary transition-smooth">
-                          Încărcător Telescopic {loader.model}
+                <div className="max-w-2xl mx-auto">
+                  <Card className="shadow-card hover:shadow-elegant transition-smooth group cursor-pointer" onClick={() => navigate('/incarcatoare/constructii')}>
+                    <CardContent className="p-0">
+                      <div className="relative h-64 overflow-hidden">
+                        <img 
+                          src={constructionImage} 
+                          alt="Sectorul Construcțiilor"
+                          className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
+                      </div>
+                      <div className="p-8 text-center">
+                        <h3 className="text-3xl font-bold mb-4 text-foreground group-hover:text-primary transition-smooth">
+                          SECTORUL CONSTRUCȚIILOR
                         </h3>
-                        
-                        <div className="space-y-3">
-                          <div className="flex items-start gap-2">
-                            <div className="w-2 h-2 bg-primary rounded-full mt-1.5" />
-                            <div>
-                              <span className="font-semibold text-foreground">Motor:</span>
-                              <span className="text-muted-foreground ml-2">{loader.power}</span>
-                            </div>
-                          </div>
-                          
-                          <div className="flex items-start gap-2">
-                            <div className="w-2 h-2 bg-primary rounded-full mt-1.5" />
-                            <div>
-                              <span className="font-semibold text-foreground">Masă utilaj:</span>
-                              <span className="text-muted-foreground ml-2">{loader.weight}</span>
-                            </div>
-                          </div>
-                          
-                          <div className="flex items-start gap-2">
-                            <div className="w-2 h-2 bg-primary rounded-full mt-1.5" />
-                            <div>
-                              <span className="font-semibold text-foreground">Înălțime de ridicare:</span>
-                              <span className="text-muted-foreground ml-2">{loader.height}</span>
-                            </div>
-                          </div>
-                        </div>
-                        
+                        <p className="text-muted-foreground mb-6">
+                          Încărcătoare articulate telescopice SCHÄFFER pentru aplicații intensive în construcții
+                        </p>
                         <Button 
-                          variant="outline" 
-                          className="w-full mt-6"
-                          onClick={() => navigate('/contact')}
+                          variant="modern" 
+                          className="w-full"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            navigate('/incarcatoare/constructii');
+                          }}
                         >
-                          Solicită Ofertă
+                          Vezi Toate Modelele
                         </Button>
-                      </CardContent>
-                    </Card>
-                  ))}
+                      </div>
+                    </CardContent>
+                  </Card>
                 </div>
               </TabsContent>
             </Tabs>
