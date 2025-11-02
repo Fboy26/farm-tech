@@ -12,13 +12,17 @@ const TelescopicLoaders = () => {
   const navigate = useNavigate();
 
   const models = [
-    { name: "2345 T", power: "45 CP", reach: "3.4 m", capacity: "2300 kg", description: "Model compact cu înălțime medie de ridicare" },
-    { name: "2345 T SLT", power: "45 CP", reach: "3.4 m", capacity: "2300 kg", description: "Versiune SLT cu echipament premium" },
-    { name: "3550 T", power: "50 CP", reach: "5.5 m", capacity: "3500 kg", description: "Înălțime mare pentru aplicații versatile" },
-    { name: "3550 T SLT", power: "50 CP", reach: "5.5 m", capacity: "3500 kg", description: "Model SLT cu funcții avansate" },
-    { name: "5070 T", power: "70 CP", reach: "7.0 m", capacity: "5000 kg", description: "Putere și înălțime pentru aplicații industriale" },
-    { name: "5570 T", power: "70 CP", reach: "7.5 m", capacity: "5500 kg", description: "Capacitate mare pentru sarcini grele" },
-    { name: "9660 T", power: "100 CP", reach: "9.0 m", capacity: "6600 kg", description: "Cel mai puternic încărcător telescopic" }
+    { name: "Teleradlader 2630 T SLT", power: "30 CP", reach: "4.2 m", capacity: "2600 kg", description: "Model compact cu echipament extins" },
+    { name: "Elektro-Teleradlader 23e T", power: "23 CP", reach: "3.8 m", capacity: "2000 kg", description: "Încărcător telescopic electric ecologic" },
+    { name: "Teleradlader 3650 T", power: "50 CP", reach: "5.5 m", capacity: "3600 kg", description: "Înălțime mare pentru aplicații versatile" },
+    { name: "Teleradlader 3650 T SLT", power: "50 CP", reach: "5.5 m", capacity: "3600 kg", description: "Model SLT cu funcții avansate" },
+    { name: "Teleradlader 4670 T-3", power: "70 CP", reach: "6.5 m", capacity: "4600 kg", description: "Putere sporită pentru sarcini grele" },
+    { name: "Teleradlader 5680 T-3", power: "80 CP", reach: "7.2 m", capacity: "5600 kg", description: "Model avansat pentru aplicații profesionale" },
+    { name: "Teleradlader 6680 T-3", power: "100 CP", reach: "7.8 m", capacity: "6600 kg", description: "Capacitate maximă pentru lucrări intensive" },
+    { name: "Teleradlader 8620 T-2", power: "120 CP", reach: "8.5 m", capacity: "8600 kg", description: "Înălțime excepțională pentru aplicații industriale" },
+    { name: "Teleradlader 8620 T-3", power: "120 CP", reach: "8.5 m", capacity: "8600 kg", description: "Versiune îmbunătățită pentru performanță maximă" },
+    { name: "Teleradlader 9640 T-3", power: "140 CP", reach: "9.2 m", capacity: "9600 kg", description: "Putere și înălțime pentru proiecte complexe" },
+    { name: "Teleradlader 9660 T-2", power: "160 CP", reach: "9.5 m", capacity: "9600 kg", description: "Cel mai puternic încărcător telescopic" }
   ];
 
   const features = [
@@ -75,7 +79,7 @@ const TelescopicLoaders = () => {
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div className="animate-fade-in">
                 <Badge className="mb-4 bg-destructive text-destructive-foreground">
-                  2345 T - 9660 T
+                  2630 T SLT - 9660 T-2
                 </Badge>
                 <h1 className="text-4xl md:text-6xl font-bold mb-6 text-foreground">
                   Încărcătoare Telescopice SCHÄFFER

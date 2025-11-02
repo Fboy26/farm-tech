@@ -12,10 +12,9 @@ const WheelLoaders = () => {
   const navigate = useNavigate();
 
   const models = [
-    { name: "4350 Z", power: "50 CP", capacity: "3500 kg", description: "Încărcător versatil pentru aplicații medii" },
-    { name: "5650 Z", power: "65 CP", capacity: "5000 kg", description: "Putere și eficiență pentru sarcini mari" },
-    { name: "5680 Z", power: "80 CP", capacity: "5500 kg", description: "Model de top pentru operațiuni intensive" },
-    { name: "6680 Z", power: "100 CP", capacity: "6500 kg", description: "Cel mai puternic încărcător cu roți" }
+    { name: "Radlader 4670 Z-2", power: "70 CP", capacity: "4500 kg", description: "Încărcător puternic pentru aplicații agricole" },
+    { name: "Radlader 5680 Z", power: "80 CP", capacity: "5500 kg", description: "Model de top pentru operațiuni intensive" },
+    { name: "Radlader 6680 Z-3", power: "100 CP", capacity: "6500 kg", description: "Cel mai puternic încărcător cu roți" }
   ];
 
   const features = [
@@ -67,7 +66,7 @@ const WheelLoaders = () => {
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div className="animate-fade-in">
                 <Badge className="mb-4 bg-destructive text-destructive-foreground">
-                  4350 Z - 6680 Z
+                  4670 Z-2 - 6680 Z-3
                 </Badge>
                 <h1 className="text-4xl md:text-6xl font-bold mb-6 text-foreground">
                   Încărcătoare cu Roți SCHÄFFER
