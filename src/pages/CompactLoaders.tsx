@@ -12,14 +12,20 @@ const CompactLoaders = () => {
   const navigate = useNavigate();
 
   const models = [
-    { name: "2024", power: "24 CP", capacity: "1200 kg", description: "Model compact pentru spații reduse" },
-    { name: "2024 SLT", power: "24 CP", capacity: "1200 kg", description: "Versiune SLT cu echipament extins" },
-    { name: "2032", power: "32 CP", capacity: "1500 kg", description: "Putere sporită pentru sarcini mai mari" },
-    { name: "2034", power: "34 CP", capacity: "1600 kg", description: "Model versatil pentru aplicații multiple" },
-    { name: "2036", power: "36 CP", capacity: "1700 kg", description: "Performanță optimă în spații mici" },
-    { name: "2428", power: "28 CP", capacity: "1400 kg", description: "Echilibru ideal între putere și eficiență" },
-    { name: "3036", power: "36 CP", capacity: "1800 kg", description: "Model de top pentru cerințe intensive" },
-    { name: "4250", power: "50 CP", capacity: "2000 kg", description: "Cel mai puternic încărcător compact" }
+    { name: "Elektro-Lader 1Ge", power: "16 CP", capacity: "900 kg", description: "Încărcător electric pentru spații reduse" },
+    { name: "Hoflader 1G22", power: "22 CP", capacity: "1100 kg", description: "Model compact pentru manevrabilitate maximă" },
+    { name: "Hoflader 2024", power: "24 CP", capacity: "1200 kg", description: "Model compact pentru spații reduse" },
+    { name: "Hoflader 2028-2", power: "28 CP", capacity: "1350 kg", description: "Versiune îmbunătățită cu putere sporită" },
+    { name: "Hoflader 2028 SLT", power: "28 CP", capacity: "1350 kg", description: "Versiune SLT cu echipament extins" },
+    { name: "Hoflader 2628", power: "28 CP", capacity: "1400 kg", description: "Echilibru ideal între putere și eficiență" },
+    { name: "Hoflader 2630", power: "30 CP", capacity: "1450 kg", description: "Model versatil pentru aplicații diverse" },
+    { name: "Hoflader 2630-2", power: "30 CP", capacity: "1450 kg", description: "Versiune îmbunătățită a modelului 2630" },
+    { name: "Hoflader 2630 SLT", power: "30 CP", capacity: "1450 kg", description: "Performanță optimă în spații mici" },
+    { name: "Elektro-Lader 23e", power: "23 CP", capacity: "1250 kg", description: "Încărcător electric de putere medie" },
+    { name: "Hoflader 3630", power: "36 CP", capacity: "1800 kg", description: "Model de top pentru cerințe intensive" },
+    { name: "Hoflader 3650", power: "50 CP", capacity: "1950 kg", description: "Putere maximă pentru sarcini grele" },
+    { name: "Hoflader 3650 SLT", power: "50 CP", capacity: "1950 kg", description: "Versiune SLT cu echipament complet" },
+    { name: "Hoflader 4570", power: "70 CP", capacity: "2100 kg", description: "Cel mai puternic încărcător compact" }
   ];
 
   const features = [
@@ -71,7 +77,7 @@ const CompactLoaders = () => {
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div className="animate-fade-in">
                 <Badge className="mb-4 bg-destructive text-destructive-foreground">
-                  2024 - 4250
+                  1Ge - 4570
                 </Badge>
                 <h1 className="text-4xl md:text-6xl font-bold mb-6 text-foreground">
                   Încărcătoare Compacte SCHÄFFER
