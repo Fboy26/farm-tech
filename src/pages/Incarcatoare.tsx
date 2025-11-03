@@ -29,20 +29,20 @@ const Incarcatoare = () => {
     },
     {
       title: t('loaders.wheel.title'),
-      subtitle: "4350 Z - 6680 Z", 
+      subtitle: "4670 Z-2 - 6680 Z-3", 
       description: t('loaders.wheel.desc'),
       image: wheelLoader,
       features: [t('loaders.feature4'), t('loaders.feature5'), t('loaders.feature6')],
-      models: ["4350 Z", "5650 Z", "5680 Z", "6680 Z"],
+      models: ["Radlader 4670 Z-2", "Radlader 5680 Z", "Radlader 6680 Z-3"],
       route: "/incarcatoare/roti"
     },
     {
       title: t('loaders.telescopic.title'),
-      subtitle: "2345 T - 9660 T",
+      subtitle: "2630 T SLT - 9660 T-2",
       description: t('loaders.telescopic.desc'),
       image: telescopicLoader, 
       features: [t('loaders.feature7'), t('loaders.feature8'), t('loaders.feature9')],
-      models: ["2345 T", "2345 T SLT", "3550 T", "3550 T SLT", "+5 altele"],
+      models: ["Teleradlader 2630 T SLT", "Elektro-Teleradlader 23e T", "Teleradlader 3650 T", "Teleradlader 3650 T SLT", "+7 altele"],
       route: "/incarcatoare/telescopice"
     }
   ];
@@ -165,32 +165,70 @@ const Incarcatoare = () => {
 
               <TabsContent value="construction" className="mt-0">
                 <div className="max-w-2xl mx-auto">
-                  <Card className="shadow-card hover:shadow-elegant transition-smooth group cursor-pointer" onClick={() => navigate('/incarcatoare/constructii')}>
+                  <Card className="shadow-card hover:shadow-elegant transition-smooth group animate-slide-up">
                     <CardContent className="p-0">
-                      <div className="relative h-64 overflow-hidden">
-                        <img 
-                          src={constructionImage} 
+                      <div className="relative">
+                        <img
+                          src={constructionImage}
                           alt="Sectorul Construcțiilor"
-                          className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                          className="w-full h-56 object-cover rounded-t-lg"
                         />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
+                        <Badge className="absolute top-4 left-4 bg-destructive text-destructive-foreground font-semibold">
+                          Încărcătoare Construcții
+                        </Badge>
                       </div>
-                      <div className="p-8 text-center">
-                        <h3 className="text-3xl font-bold mb-4 text-foreground group-hover:text-primary transition-smooth">
-                          SECTORUL CONSTRUCȚIILOR
+                      
+                      <div className="p-6">
+                        <h3 className="text-2xl font-bold mb-2 text-foreground group-hover:text-primary transition-smooth">
+                          Sectorul Construcțiilor
                         </h3>
-                        <p className="text-muted-foreground mb-6">
+                        
+                        <p className="text-muted-foreground mb-4">
                           Încărcătoare articulate telescopice SCHÄFFER pentru aplicații intensive în construcții
                         </p>
+
+                        <div className="mb-4">
+                          <h4 className="font-semibold mb-2 text-foreground">Caracteristici:</h4>
+                          <ul className="space-y-1">
+                            <li className="text-sm text-muted-foreground flex items-center">
+                              <div className="w-2 h-2 bg-primary rounded-full mr-2" />
+                              Putere și stabilitate superioară
+                            </li>
+                            <li className="text-sm text-muted-foreground flex items-center">
+                              <div className="w-2 h-2 bg-primary rounded-full mr-2" />
+                              Ideal pentru terenuri dificile
+                            </li>
+                            <li className="text-sm text-muted-foreground flex items-center">
+                              <div className="w-2 h-2 bg-primary rounded-full mr-2" />
+                              Versatilitate maximă
+                            </li>
+                          </ul>
+                        </div>
+
+                        <div className="mb-4">
+                          <h4 className="font-semibold mb-2 text-foreground">Modele disponibile:</h4>
+                          <div className="flex flex-wrap gap-1.5">
+                            <Badge variant="outline" className="text-xs border-border/60">
+                              Teleradlader 2630 T SLT
+                            </Badge>
+                            <Badge variant="outline" className="text-xs border-border/60">
+                              Teleradlader 3650 T
+                            </Badge>
+                            <Badge variant="outline" className="text-xs border-border/60">
+                              Teleradlader 4670 T-3
+                            </Badge>
+                            <Badge variant="outline" className="text-xs border-border/60">
+                              +8 altele
+                            </Badge>
+                          </div>
+                        </div>
+                        
                         <Button 
-                          variant="modern" 
+                          variant="outline" 
                           className="w-full"
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            navigate('/incarcatoare/constructii');
-                          }}
+                          onClick={() => navigate('/incarcatoare/constructii')}
                         >
-                          Vezi Toate Modelele
+                          Vezi Detalii
                         </Button>
                       </div>
                     </CardContent>
