@@ -19,77 +19,77 @@ const BrandGrid = () => {
       category: t('brands.schaffer'),
       badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://www.schaeffer.de/",
-      image: "https://farmtech.ro/promotion/offerta/Schaeffer.webp"
+      image: "https://di9mr54a05a64.cloudfront.net/api-dlgservice.expoplatform.com/image/MTcxNTYxODI0MjY2NDI0MWMyZWUyOTI=.png"
     },
     {
       name: "Strautmann",
       category: t('brands.strautmann'),
       badgeColor: "bg-[#2e7d32] hover:bg-[#1b5e20]",
       link: "https://strautmann.com/",
-      image: "https://farmtech.ro/promotion/offerta/Strautmann.webp"
+      image: "https://www.strautmann.com/sites/default/files/styles/16_9/public/2021-12/logo_strautmann_-_strautmann_gelb_-_gruen_8_5_2.jpg?itok=kkb70yXK"
     },
     {
       name: "Teagle",
       category: t('brands.teagle'),
       badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://www.teagle.co.uk/en-us",
-      image: "https://farmtech.ro/promotion/offerta/Teagle.webp"
+      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXQ9tcB-OQuOtbjIx9WbWXpEqmSgcRAOvJrQ&s"
     },
     {
       name: "Kotte Garant",
       category: t('brands.kotte'),
       badgeColor: "bg-[#1565c0] hover:bg-[#0d47a1]",
       link: "https://www.garant-kotte.de/",
-      image: "https://farmtech.ro/promotion/offerta/Garant.webp"
+      image: "https://www.continentalsoiltechnology.com/wp-content/uploads/2015/03/Logo_garant_CMYK.gif"
     },
     {
       name: "Chiodi",
       category: t('brands.chiodi'),
       badgeColor: "bg-[#212121] hover:bg-[#000000]",
       link: "https://chioda-italy.com/",
-      image: "https://farmtech.ro/promotion/offerta/Chioda.webp"
+      image: "https://chioda-italy.com/wp-content/uploads/2023/10/chioda-italy-logo-new.png"
     },
     {
       name: "Goweil",
       category: t('brands.goweil'),
       badgeColor: "bg-[#1565c0] hover:bg-[#0d47a1]",
       link: "https://www.goeweil.com/en/product-world/",
-      image: "https://farmtech.ro/promotion/offerta/Goweil.webp"
+      image: "https://www.goeweil.com/fileadmin/user_upload/Bilder/Downloads/Logo/logo_BG-Blue_RGB_goeweil-bnl.jpg"
     },
     {
       name: "STP",
       category: t('brands.stp'),
       badgeColor: "bg-[#c62828] hover:bg-[#b71c1c]",
       link: "https://www.sip.si/",
-      image: "https://farmtech.ro/promotion/offerta/SIP.webp"
+      image: "https://www.zonna.nl/wp-content/uploads/2017/03/SIP-logo-e1489741482827.png"
     },
     {
       name: "Tehnos",
       category: t('brands.tehnos'),
       badgeColor: "bg-[#212121] hover:bg-[#000000]",
       link: "https://www.tehnos.si/en",
-      image: "https://farmtech.ro/promotion/offerta/Tehnos.webp"
+      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWL-JL3VMtKuIx7oyUyZRznvzZ-TCcxbhQUQ&s"
     },
     {
       name: "Tuchel",
       category: t('brands.tuchel'),
       badgeColor: "bg-[#1565c0] hover:bg-[#0d47a1]",
       link: "https://www.tuchel.com/en/company/philosophie",
-      image: "https://farmtech.ro/promotion/offerta/tuchel.webp"
+      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuOXtF0yhALfQxeXN9rlv2qQ6PaxcxrUaVUw&s"
     },
     {
       name: "McConnel",
       category: t('brands.mcconnel'),
       badgeColor: "bg-[#212121] hover:bg-[#000000]",
       link: "https://www.mcconnel.com/",
-      image: "https://farmtech.ro/promotion/offerta/McConnel.webp"
+      image: "https://cdn.prod.website-files.com/675027751293b80b8adb9f0d/6760528d7623048bcd55099a_McConnel_logo_large.jpg"
     },
     {
       name: "Murska",
       category: t('brands.murska'),
       badgeColor: "bg-[#f9a825] hover:bg-[#f57f17]",
       link: "https://murska.fi/en/",
-      image: "https://farmtech.ro/promotion/offerta/Murska.webp"
+      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzJJ5_qqJX_2ppWvElm0qHWvyN2roZqkqltg&s"
     }
   ];
 
